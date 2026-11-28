@@ -394,7 +394,33 @@ function readEnriched() {
 function slimUploaded(entry) {
   return entry.ownStillVerified
     ? { name: entry.name, at: entry.at, ownStillVerified: true }
-    : { name: entry.name, at: entry.at, ownStillVerified: false, own: entry.own, best: entry.best }
+    : { name: entry.name, at: entry.at, ownStillVerified: false, own: entry.own, best: entry.best, ...(entry.handChecked ? { handChecked: entry.handChecked } : {}) }
+}
+
+/**
+ * Everything read and not yet on the site, in batches. A batch the site
+ * does not take (no network, a deploy in flight) stays pending for the
+ * next upload — never a crash that loses the run's work (Nov 28 2026: a
+ * run that ended offline died on its upload).
+ */
+async function uploadEnriched(state) {
+  const pending = Object.entries(state.done).filter(([mbid, entry]) => !state.uploaded.includes(mbid) && entry.more)
+  for (let i = 0; i < pending.length; i += ENRICH_BATCH) {
+    const batch = pending.slice(i, i + ENRICH_BATCH)
+    try {
+      const result = await site('POST', {
+        action: 'enrich',
+        entries: batch.map(([mbid, entry]) => ({ mbid, more: entry.more, services: entry.services })),
+      })
+      state.uploaded.push(...batch.map(([mbid]) => mbid))
+      for (const [mbid] of batch) state.done[mbid] = slimUploaded(state.done[mbid])
+      writeJson(ENRICHED, state)
+      log(`uploaded ${batch.length} artists (${result.enriched} stocked picks enriched)`)
+    } catch (error) {
+      log(`upload of ${batch.length} artists did not go through (${error.message}) — kept for the next upload`)
+      return
+    }
+  }
 }
 
 /** MusicBrainz id → position on All past picks (owner's view, newest first). */
@@ -469,6 +495,7 @@ async function enrich(minutes, uploadOnly) {
         at: new Date().toISOString(),
       }
       writeJson(ENRICHED, state)
+      if (n % ENRICH_BATCH === 0) await uploadEnriched(state)
       log(
         `[${n}/${todo.length}] ${entry.name}: +${result.more.length} songs, ${Object.keys(result.services).length} services` +
           (result.ownStillVerified ? '' : ' — its stocked song no longer passes; listed for a hand-check'),
@@ -477,19 +504,9 @@ async function enrich(minutes, uploadOnly) {
     if (todo.some((entry) => !state.done[entry.mbid])) log('not every artist was read — run `enrich` again to continue')
   }
 
-  const pending = Object.entries(state.done).filter(([mbid]) => !state.uploaded.includes(mbid))
-  for (let i = 0; i < pending.length; i += ENRICH_BATCH) {
-    const batch = pending.slice(i, i + ENRICH_BATCH)
-    const result = await site('POST', {
-      action: 'enrich',
-      entries: batch.map(([mbid, entry]) => ({ mbid, more: entry.more, services: entry.services })),
-    })
-    state.uploaded.push(...batch.map(([mbid]) => mbid))
-    for (const [mbid] of batch) state.done[mbid] = slimUploaded(state.done[mbid])
-    writeJson(ENRICHED, state)
-    log(`uploaded ${batch.length} artists (${result.enriched} stocked picks enriched)`)
-  }
-  const stale = Object.entries(state.done).filter(([, entry]) => !entry.ownStillVerified)
+  await uploadEnriched(state)
+  // Hand-checked entries (`handChecked` set by the session) are not listed again.
+  const stale = Object.entries(state.done).filter(([, entry]) => !entry.ownStillVerified && !entry.handChecked)
   if (stale.length > 0) {
     log(`${stale.length} stocked songs no longer pass today's rules — hand-check, then replace-songs:`)
     for (const [mbid, entry] of stale) {
