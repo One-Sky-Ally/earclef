@@ -184,3 +184,19 @@ test('the weekly re-check refreshes the upload title and channel kept from YouTu
   // Nothing new from YouTube: nothing counted, nothing to write.
   assert.equal(refreshSongFacts(picks, new Map([['aaaaaaaaaaa', { uploadTitle: 'Rhye - Open (Official Audio)', uploader: 'Rhye Official' }]])).refreshed, 0)
 })
+
+test('a dead pick song proposes the next verified song that still plays; nothing left, nothing proposed', async () => {
+  const { promotions } = await import('./stock.ts')
+  const song = (videoId: string) => ({ videoId, title: videoId, uploadTitle: videoId, kind: 'audio', source: 'channel', uploader: 'Rhye - Topic' }) as const
+  const pick = (mbid: string, own: string, more: string[]) => ({
+    name: 'Rhye', why: '', knownFor: 'Woman', knownForVerified: true, mbid,
+    play: null, read: { kind: 'musicbrainz', url: 'https://musicbrainz.org/artist/x' }, listenHref: 'https://musicbrainz.org/artist/x',
+    song: song(own), more: more.map(song), bandcamp: null,
+  }) as const
+  const alive = new Set(['ccccccccccc', 'zzzzzzzzzzz'])
+  const out = promotions(
+    [pick('m1', 'aaaaaaaaaaa', ['bbbbbbbbbbb', 'ccccccccccc']), pick('m2', 'ddddddddddd', ['eeeeeeeeeee']), pick('m3', 'zzzzzzzzzzz', [])],
+    alive,
+  )
+  assert.deepEqual(out.map((entry) => [entry.mbid, entry.dead.videoId, entry.next.videoId]), [['m1', 'aaaaaaaaaaa', 'ccccccccccc']])
+})

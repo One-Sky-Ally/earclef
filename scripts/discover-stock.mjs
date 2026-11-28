@@ -12,6 +12,9 @@
  *   npm run discover-stock -- recheck   drops stocked songs whose video died and
  *                                       refreshes what YouTube says about the
  *                                       rest (the 30-day rule)
+ *   npm run discover-stock -- promote   a pick whose own video died: its next
+ *                                       verified song, proposed by `recheck`;
+ *                                       hand-check, then `promote --apply`
  *   npm run discover-stock -- enrich    "more from this artist" + "Listen on"
  *                                       links for stocked picks (resumable;
  *                                       --minutes 90; --upload-only)
@@ -31,7 +34,7 @@
  * Needs OWNER_KEY, DISCOGS_TOKEN and YOUTUBE_API_KEY in .env.local.
  * EARCLEF_URL overrides https://earclef.com (e.g. a local dev server).
  */
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -48,6 +51,8 @@ const PROGRESS = join(DIR, 'verified.json')
 const ENRICHED = join(DIR, 'enriched.json')
 const ENRICH_FRESH_DAYS = 21
 const ENRICH_BATCH = 100
+/** Proposed song swaps for picks whose own video died (YouTube data: deleted once applied). */
+const PROMOTE = join(DIR, 'promote.json')
 const KINDS = ['shared', 'owner']
 /** Candidates written per needed pick: some fail verification or have no playable song. */
 const CANDIDATE_MARGIN = 1.5
@@ -279,7 +284,7 @@ async function recheck() {
   readEnriched() // old enrich entries leave the disk on every weekly run too
   const youtube = env('YOUTUBE_API_KEY')
   if (!youtube) throw new Error('YOUTUBE_API_KEY missing from .env.local')
-  const status = await site('GET')
+  const status = await site('GET', undefined, '?songs=1')
   const ids = status.videos
   const alive = new Set()
   // What YouTube says today about every video still playing: the stored
@@ -305,9 +310,19 @@ async function recheck() {
     }
   }
   const dead = ids.filter((id) => !alive.has(id))
+  // A pick whose own video died moves its next verified song up — after a
+  // hand-check (owner, Nov 28 2026), so its dead song waits for `promote`.
+  const { promotions } = await import('../lib/discover/stock.ts')
+  const proposals = promotions(status.songs.map((entry) => ({ ...entry, more: entry.more ?? [] })), alive)
+  const waiting = new Set(proposals.map((proposal) => proposal.dead.videoId))
+  if (proposals.length > 0) {
+    writeJson(PROMOTE, { at: new Date().toISOString(), proposals })
+    log(`${proposals.length} picks lost their own video; their next verified song is proposed — hand-check with \`promote\`, then \`promote --apply\``)
+  }
+  const drop = dead.filter((id) => !waiting.has(id))
   if (dead.length === 0) log(`all ${ids.length} stocked videos still play (${Math.ceil(ids.length / 50)} units)`)
-  else {
-    const result = await site('POST', { action: 'drop-songs', videoIds: dead })
+  else if (drop.length > 0) {
+    const result = await site('POST', { action: 'drop-songs', videoIds: drop })
     log(
       `${dead.length} of ${ids.length} videos gone — ${result.songsDropped} pick songs dropped (their picks stay, with their links), ${result.moreDropped ?? 0} taken out of "more from this artist"`,
     )
@@ -318,6 +333,44 @@ async function recheck() {
     refreshed += result.refreshed
   }
   log(`refreshed what YouTube says about ${facts.length} videos (${refreshed} stored songs updated)`)
+}
+
+/**
+ * The songs `recheck` proposed for picks whose own video died. Without
+ * --apply: each proposal with what YouTube says about it today (oEmbed,
+ * no quota) for the hand-check — take out of data/discover-stock/
+ * promote.json any that is not the artist's own song. With --apply: the
+ * rest go up through `replace-songs`, and the file is deleted.
+ */
+async function promote(apply) {
+  const file = readJson(PROMOTE, null)
+  if (!file || file.proposals.length === 0) {
+    log('nothing proposed — `recheck` lists a pick here when its own video dies')
+    return
+  }
+  if (!apply) {
+    for (const proposal of file.proposals) {
+      let said = 'YouTube did not answer'
+      try {
+        const res = await fetch(`https://www.youtube.com/oembed?format=json&url=${encodeURIComponent(`https://www.youtube.com/watch?v=${proposal.next.videoId}`)}`)
+        if (res.ok) {
+          const body = await res.json()
+          said = `"${body.title}" by ${body.author_name}`
+        }
+      } catch {
+        // Said as it is: no answer is not a pass.
+      }
+      log(`${proposal.name}: "${proposal.dead.title}" died → "${proposal.next.title}" (${proposal.next.videoId}) · YouTube says ${said}`)
+    }
+    log('hand-check each line: the uploader is the artist, their Topic/VEVO channel or a label, and the title is the song. Remove any that fail from promote.json, then `promote --apply`')
+    return
+  }
+  const result = await site('POST', {
+    action: 'replace-songs',
+    replacements: file.proposals.map((proposal) => ({ mbid: proposal.mbid, videoId: proposal.dead.videoId, song: proposal.next })),
+  })
+  rmSync(PROMOTE)
+  log(`${result.replaced} picks now play their next verified song`)
 }
 
 /** The enrich file with old entries gone — from disk too, at once. */
@@ -485,11 +538,12 @@ const commands = {
   upload,
   recheck,
   enrich: () => enrich(minutes, rest.includes('--upload-only')),
+  promote: () => promote(rest.includes('--apply')),
   status,
   why: () => why(rest[0], rest[1]),
 }
 if (!commands[command]) {
-  console.error('usage: npm run discover-stock -- plan | verify [--minutes 90] | upload | recheck | enrich [--minutes 90] [--upload-only] | status | why "<artist>"')
+  console.error('usage: npm run discover-stock -- plan | verify [--minutes 90] | upload | recheck | promote [--apply] | enrich [--minutes 90] [--upload-only] | status | why "<artist>"')
   process.exit(1)
 }
 commands[command]().catch((error) => {

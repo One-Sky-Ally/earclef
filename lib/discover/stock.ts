@@ -294,3 +294,29 @@ export function refreshSongFacts(
   }))
   return { picks: next, refreshed }
 }
+
+/** A pick whose own video died, and the verified song proposed to take its place. */
+export interface Promotion {
+  mbid: string
+  name: string
+  dead: NonNullable<DiscoverPick['song']>
+  next: NonNullable<DiscoverPick['song']>
+}
+
+/**
+ * When a pick's own video dies, its next verified song that still plays
+ * is proposed in its place (owner, Nov 28 2026: "move its next verified
+ * song up after a hand-check") — proposed only: the refresh session
+ * checks each one and applies it with `replace-songs`. A pick with no
+ * live song left is not here (its song is dropped as before).
+ */
+export function promotions(picks: readonly DiscoverPick[], alive: ReadonlySet<string>): Promotion[] {
+  const seen = new Set<string>()
+  return picks.flatMap((pick) => {
+    if (!pick.song || alive.has(pick.song.videoId) || seen.has(pick.mbid)) return []
+    const next = pick.more?.find((song) => alive.has(song.videoId))
+    if (!next) return []
+    seen.add(pick.mbid)
+    return [{ mbid: pick.mbid, name: pick.name, dead: pick.song, next }]
+  })
+}

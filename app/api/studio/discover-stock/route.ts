@@ -107,6 +107,7 @@ export async function GET(request: Request) {
             mbid: pick.mbid,
             knownFor: pick.knownFor,
             song: pick.song,
+            more: pick.more ?? [],
             enriched: Array.isArray(pick.more),
           })),
         }

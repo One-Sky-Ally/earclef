@@ -120,7 +120,14 @@ Phase A's miss list — so they run while you write blurbs.
    leaves "more from this artist"), and refreshes the upload title and
    channel kept for every other stocked video, so nothing stored from
    the YouTube API is older than 30 days. ~25 units per 1,250 videos.
-   Never skip it.
+   Never skip it. A pick whose OWN video died and that still has a live
+   "more" song is not dropped: recheck proposes its next verified song
+   (owner, Nov 28 2026: "move its next verified song up after a
+   hand-check"). Run `npm run discover-stock -- promote` — it prints
+   each proposal with what YouTube says (oEmbed); check the uploader is
+   the artist, their Topic/VEVO channel or a label and the title is the
+   song, delete any that fail from data/discover-stock/promote.json,
+   then `promote --apply`. Log "N promoted, M refused".
 1b. `npm run discover-stock -- enrich` in the BACKGROUND (owner, Nov 28
    2026: "more from this artist" + the "Listen on" links). New picks
    get both at `verify`; this reads any stocked artist still without
