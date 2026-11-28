@@ -349,3 +349,10 @@ test("an untrusted channel's official video plays only when it names the artist 
   assert.equal(uploadNamesArtist('Mew - "Special" Live from Copenhagen', 'Mew', aliasKeysOf(['Mew'])), true)
   assert.equal(uploadNamesArtist('Mewtwo Theme (Official Video)', 'Mew', aliasKeysOf(['Mew'])), false)
 })
+
+test('a song titled like a length is still a song (Global Communication "4:02", Nov 28 2026)', () => {
+  const four = base({ videoId: 'fffffffffff', uploadTitle: '4:02', songTitle: '4:02', uploader: 'Global Communication - Topic' })
+  const seven = base({ videoId: 'sssssssssss', uploadTitle: '7:39', songTitle: '7:39', uploader: 'Global Communication - Topic' })
+  const gc = { name: 'Global Communication', aliases: aliasKeysOf(['Global Communication']), knownFor: '4:02', labels: [] }
+  assert.deepEqual(rankSongs([four, seven], gc).map((song) => song.videoId), ['fffffffffff', 'sssssssssss'])
+})

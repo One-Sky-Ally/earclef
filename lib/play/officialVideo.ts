@@ -44,8 +44,10 @@ export const AUDIO_MARKERS =
  * bar (the record's title is on the record) and every content gate (it
  * IS music) — this is the one place the card's own meaning rules.
  */
+// `full film`, `concert film`, `tiny desk concert` added Nov 28 2026: The
+// Antlers' own "Green To Gold (Full Film)" came up as a song.
 export const WHOLE_RECORD_MARKERS =
-  /(?<![\p{L}\p{N}])(full ?album|full ?ep|full ?lp|complete album|album completo|[áa]lbum completo|full set|full concert|full show|full live|full performance|full session|entire album|whole album|album stream|mixtape|discografia|discography)(?![\p{L}\p{N}])/iu
+  /(?<![\p{L}\p{N}])(full ?album|full ?ep|full ?lp|full film|concert film|tiny desk concert|complete album|album completo|[áa]lbum completo|full set|full concert|full show|full live|full performance|full session|entire album|whole album|album stream|mixtape|discografia|discography)(?![\p{L}\p{N}])/iu
 
 const TOPIC_CHANNEL = /\s-\s*topic$/i
 

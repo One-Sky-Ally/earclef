@@ -74,3 +74,7 @@ test('a bare "music video" is official only from a trusted uploader (Zager & Eva
   // Said "official", it stays official whoever uploaded it.
   assert.equal(uploadKindOf('Mipso - Edges Run (Official Music Video)', 'Edges Run', 'Mipso', 'Someone'), 'official-video')
 })
+
+test('a full film is a whole record, not a song (The Antlers, Nov 28 2026)', () => {
+  assert.equal(isWholeRecordUpload('The Antlers - Green To Gold (Full Film)', 'Green To Gold', 'The Antlers'), true)
+})

@@ -410,9 +410,10 @@ export function rankSongs(candidates: readonly RankedInput[], context: RankConte
     .sort((a, b) => a.tier - b.tier || a.known - b.known || a.order - b.order)
   const listed: Set<string>[] = []
   return ranked.flatMap(({ entry, kind }) => {
+    // A title with no variants ("4:02" reads as a length) is still a song: kept, never merged.
     const variants = titleVariants(entry.songTitle, context.aliases)
-    if (variants.size === 0 || listed.some((seen) => variantsIntersect(seen, variants))) return []
-    listed.push(variants)
+    if (variants.size > 0 && listed.some((seen) => variantsIntersect(seen, variants))) return []
+    if (variants.size > 0) listed.push(variants)
     return [
       {
         videoId: entry.videoId,
