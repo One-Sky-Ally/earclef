@@ -162,19 +162,39 @@ A famously exhaustive dimension list (100+ musical attributes: instrumentation, 
   - **HAND-CHECK SO FAR:**
     - 80 random `more` songs checked by oEmbed: 80 of 80 are the right artist (own channel, Topic/VEVO, or labels such as Domino, ANTI-, Lusafrica, Triple Crown, Flightless, Warner Music Spain).
     - Four channel-path faults were found and fixed before anything uploaded: the behind-camera clip, the whole EP, album titles as song titles, and the unlabelled "en vivo".
-  - **ENRICH RUNS (Nov 28):**
-    - **Run 1:** 347 artists, uploaded.
-    - **Run 2:** 243 artists. The Mac slept for hours, so the run hit its deadline offline and crashed on the upload. They were uploaded afterwards. Since 1884939, enrich uploads every 100 artists and a failed batch stays pending.
-    - **Result so far:** ALL 538 already-shown picks are enriched. In total 590 of 1,248 stocked picks carry `more` (3,920 songs) and `services`.
-    - **Run 3:** started 22:40 UTC Nov 28 with `--minutes 170` for the 654 upcoming picks, nearest days first. RESUME: `npm run discover-stock -- enrich` continues where it stopped; refresh Phase E step 1b does the same weekly.
+  - **ENRICH — DONE (Nov 28–29):**
+    - **The runs:** 4 passes.
+      - Run 2 crashed on its upload after the Mac slept. Since 1884939, enrich uploads every 100 artists and a failed batch stays pending.
+      - Reading speed is ~10 s an artist while awake; the Mac sleeping (lid closed) pauses everything.
+    - **FINAL:**
+      - 1,244 of 1,248 stocked picks enriched. The other 4 have no song.
+      - 1,242 play a song.
+      - 1,168 carry at least one more song: 8,271 extra songs, 7.1 on average.
+      - All 478 past picks shown: 458 have more songs, 456 have the artist's page on at least one service (Spotify 438, Deezer 423, TIDAL 396, Apple 312, YouTube Music 70, Amazon 28).
     - **HAND-CHECK of stocked songs that no longer pass:**
-      - 64 listed in total. Run 1 listed 35 and run 2 listed 29. Each was checked with oEmbed and marked `handChecked` in data/discover-stock/enriched.json.
-      - KEPT 54: the current song is from the artist's own, Topic or VEVO channel or their label. Most were flagged only because the run picked a different video of the same song; `ownStillVerified` compares video ids.
-      - REPLACED 9 (fan or director "music video" uploads): Matt Costa → "Witchcraft" (VEVO); KMD → "Peachfuzz (Official Video)"; Regina Spektor → "Us" (own channel); Phantogram → "Fall In Love Again" (own); Blockhead → "Carnivores Unite" (Topic); Faith and the Muse → "The Burning Season" (Topic); Squirrel Nut Zippers → "Got My Own Thing Now" (Topic); Spank Rock → "What It Look Like" (Topic; the proposed instrumental was refused).
-      - Earlier the same day, Zager & Evans → Topic audio.
-      - DROPPED 1: The Antlers. Their song was a fan "music video", and the only alternative was "Green To Gold (Full Film)". `full film`, `concert film` and `tiny desk concert` are whole records now (b01f827). Their pick is hidden.
-    - **Random "more" samples:** 120 of 120 by the right artist (three samples of 40, oEmbed uploader and title). A scan of all 3,920 uploaded songs for film, set, interview and behind-the-scenes words found only the Antlers film, already removed.
-    - **Fixed from these checks:** a song titled like a length ("4:02") was dropped from the ranking (b01f827).
+      - 107 listed across the passes. Each was checked with oEmbed and marked `handChecked` in data/discover-stock/enriched.json; 0 remain open.
+      - KEPT 91: the artist's own, Topic or VEVO channel, or their label. Most were flagged only because the pass chose a different video of the same song; `ownStillVerified` compares video ids.
+      - REPLACED 14, all fan or director "music video" uploads, each replacement checked:
+        - Matt Costa → "Witchcraft" (VEVO)
+        - KMD → "Peachfuzz (Official Video)"
+        - Regina Spektor → "Us" (own channel)
+        - Phantogram → "Fall In Love Again" (own channel)
+        - Blockhead → "Carnivores Unite" (Topic)
+        - Faith and the Muse → "The Burning Season" (Topic)
+        - Squirrel Nut Zippers → "Got My Own Thing Now" (Topic)
+        - Spank Rock → "What It Look Like" (Topic; the proposed instrumental was refused)
+        - Starsailor → "Four To The Floor" (own channel)
+        - Grant Lee Buffalo → "Fuzzy" (Chrysalis)
+        - Laura Marling → "Song For Our Daughter" (own channel)
+        - Bowery Electric → "Floating World" (Topic)
+        - Lykke Li → "hard rain" (VEVO)
+        - KAYTRANADA → "Twin Flame" (VEVO)
+        - Plus Zager & Evans → Topic audio earlier the same day.
+      - DROPPED 2 (fan clip and nothing else verified, so the pick is hidden): The Antlers (the only alternative was "Green To Gold (Full Film)"; `full film`, `concert film` and `tiny desk concert` are whole records since b01f827) and What Is This?.
+    - **Random "more" samples:** 160 of 160 by the right artist (four samples of 40; oEmbed uploader and title; the outside uploaders were all labels — Domino, ANTI-, Sub Pop, Ghostly, Lusafrica, Triple Crown, Flightless, Warner Music Spain).
+    - **Word scan:** all 8,271 extra songs were scanned for film, set, interview and behind-the-scenes words. The only real hit was the Antlers film (removed). "Trailer Ras" and "Movie Star" are song titles.
+    - **Fixed from these checks (b01f827):** a song titled like a length ("4:02") had been dropped from the ranking.
+    - **Scratch copies:** of YouTube data were deleted after the checks.
   - **NOT DONE / NOTES:**
     - A refreshed upload title that drops "Official Video" does not re-derive `kind` (low).
     - The Songs-about stage 2 passes no trust flag, so a rebuild would label an untrusted "music video" as plain video. That is honest; it only matters if the owner asks for a rebuild.
