@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "slug": "balmorhea",
+  "tier": "on-the-radar",
+  "meta": {
+    "title": "Balmorhea — Ear Clef",
+    "description": "Rob Lowe and Michael A. Muller's wordless Texas minimalism — piano, guitar and open space, from Austin to Deutsche Grammophon.",
+    "ogImage": "",
+    "canonicalUrl": "https://earclef.com/balmorhea"
+  },
+  "integrations": {
+    "spotify": {
+      "artistId": "1U0FaHAc4fcwQcYEJFgkm9"
+    },
+    "youtube": {
+      "channelId": "UC2WD3nmVTw3sRN8uG_9sMvw"
+    },
+    "setlistfm": {
+      "mbid": "1507b368-e660-4c15-af94-3f5603561045"
+    },
+    "itunes": {
+      "artistId": "250672319"
+    },
+    "deezer": {
+      "artistIds": [
+        "423397"
+      ]
+    }
+  },
+  "hero": {
+    "name": "Balmorhea",
+    "identity": "Wordless Texas minimalism from Rob Lowe and Michael A. Muller — piano, guitar and open space, music that moves like weather over a landscape.",
+    "tagline": "Hear here!",
+    "location": "Austin, Texas, USA",
+    "image": {
+      "src": "/images/hero-placeholder.svg",
+      "alt": "Placeholder artwork"
+    },
+    "socials": [
+      {
+        "platform": "website",
+        "url": "https://balmorheamusic.com/"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/balmorheamusic/"
+      },
+      {
+        "platform": "x",
+        "url": "https://twitter.com/balmorheamusic"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/@balmorheamusic"
+      }
+    ]
+  },
+  "listen": {
+    "enabled": true,
+    "platforms": [
+      {
+        "platform": "appleMusic",
+        "url": "https://music.apple.com/us/artist/balmorhea/250672319"
+      },
+      {
+        "platform": "bandcamp",
+        "url": "https://balmorhea.bandcamp.com/"
+      }
+    ],
+    "featuredAlbums": [
+      {
+        "title": "All Is Wild, All Is Silent",
+        "year": "2009",
+        "mbReleaseGroupId": "f7052b55-3ba5-36ba-802d-9bc9684f0c52"
+      },
+      {
+        "title": "The Wind",
+        "year": "2021",
+        "mbReleaseGroupId": "f27ad7d5-3ea9-4df4-b765-8d05c039cb4a"
+      },
+      {
+        "title": "Pendant World",
+        "year": "2023",
+        "mbReleaseGroupId": "6dc09c80-67d6-414f-adde-f77e7c958c93"
+      }
+    ]
+  },
+  "watch": {
+    "enabled": true,
+    "videos": [
+      {
+        "youtubeId": "LpiyPymhj3w",
+        "title": "The Myth (Official Music Video)"
+      },
+      {
+        "youtubeId": "nd4HRUET-fU",
+        "title": "Step Step Step"
+      },
+      {
+        "youtubeId": "U2fFtMLQmcU",
+        "title": "New Conditions (ft. Joseph Shabason and Jason Treuting)"
+      },
+      {
+        "youtubeId": "fs_93hPBk20",
+        "title": "Range (ft. Sam Gendel and Jason Treuting)"
+      }
+    ]
+  },
+  "story": {
+    "enabled": true,
+    "heading": "The Story",
+    "paragraphs": [
+      "Rob Lowe and Michael A. Muller first met as kids at a summer camp outside Leakey, in the Texas Hill Country, and in 2006 they began making music together in Austin as Balmorhea — named for the small West Texas town and its state park, close to where Lowe grew up. Their pieces layer guitar and piano into wordless music that seems to carry the landscapes of their home state.",
+      "Over the next years the project grew into a rotating ensemble of cellists, violinists and drummers, and records like All Is Wild, All Is Silent (2009, on Western Vinyl), Constellations (2010) and Stranger (2012) took them to rooms across the US and Europe. In 2017, five years after Stranger, Clear Language stripped the sound back toward the slow, unwinding tones of their earliest work.",
+      "Signing to Deutsche Grammophon, they made The Wind (2021), shaped at the Lowe family house on the Llano River and recorded in Saal 3 of Berlin's Funkhaus with co-producer Jonathan Low. Pendant World (2023), their second record for the label, takes its name from a line in Shakespeare's Measure for Measure and widens the circle, with saxophonist Sam Gendel, violinist Aisha Burns, cellist Clarice Jensen and percussionist Jason Treuting among the players.",
+      "From gothic cathedrals to rock clubs, Mexico City to Moscow, Balmorhea's music has worked the same way for two decades: patient, spacious, and entirely without words."
+    ]
+  },
+  "shows": {
+    "enabled": true,
+    "upcomingNote": "Tour dates appear at balmorheamusic.com.",
+    "upcoming": [],
+    "past": [
+      {
+        "date": "2024-11-23",
+        "venue": "Meguro Persimmon Hall",
+        "city": "Tokyo, Japan",
+        "setlistUrl": "https://www.setlist.fm/setlist/balmorhea/2024/meguro-persimmon-hall-tokyo-japan-7b5e6ab8.html"
+      },
+      {
+        "date": "2025-05-21",
+        "venue": "Sala dei Giganti",
+        "city": "Padua, Italy",
+        "setlistUrl": "https://www.setlist.fm/setlist/balmorhea/2025/sala-dei-giganti-padua-italy-347212b.html"
+      }
+    ]
+  },
+  "merch": {
+    "enabled": false,
+    "items": []
+  },
+  "press": {
+    "enabled": true,
+    "items": [
+      {
+        "title": "Space and Distance: A Joint Interview With Balmorhea and Explosions in the Sky",
+        "outlet": "The Austin Chronicle",
+        "url": "https://www.austinchronicle.com/music/space-and-distance-a-joint-interview-with-balmorhea-and-explosions-in-the-sky-12124874"
+      },
+      {
+        "title": "Balmorhea Creates Cinematic Texas Sounds",
+        "outlet": "Texas Public Radio",
+        "url": "https://www.tpr.org/arts-culture/2021-04-26/balmorhea-creates-cinematic-texas-sounds"
+      },
+      {
+        "title": "Balmorhea: Pendant World review — growth and ambition lead the way",
+        "outlet": "The Line of Best Fit",
+        "url": "https://www.thelineofbestfit.com/albums/balmorhea-pendant-world-increased-musical-ambition"
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Music in balance",
+    "attribution": "A One Sky Ally project"
+  }
+}

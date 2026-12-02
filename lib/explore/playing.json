@@ -944,7 +944,7 @@
       "era": "The chart at feed speed",
       "kind": "charted",
       "basis": "Anchored to the Billboard Hot 100 archive, documented week by week through the present.",
-      "story": "The 2020s Hot 100 moves at the speed of the feed. [[The Weeknd]]'s Blinding Lights opened the decade and never seemed to leave the chart, [[Olivia Rodrigo]]'s Drivers License made her a star overnight, and K-pop planted its flag — [[BTS]]'s Butter held ten weeks in 2021, and in 2025 Golden, sung by [[HUNTR/X]], the fictional trio from KPop Demon Hunters, topped the real chart for eight. [[Shaboozey]]'s A Bar Song (Tipsy) tied the all-time nineteen-week record, and [[Kendrick Lamar]] and [[SZA]]'s Luther held on for thirteen. In 2026 the long run came from Nashville again: [[Ella Langley]]'s Choosin' Texas kept returning to the Hot 100 summit — breaking the all-time record with its twenty-third week in September and back on top from the 31 October chart, twenty-eight weeks in all by 21 November — while [[Taylor Swift]]'s I Knew It, I Knew You, from Toy Story 5, became her fifteenth #1, more than any artist this century.",
+      "story": "The 2020s Hot 100 moves at the speed of the feed. [[The Weeknd]]'s Blinding Lights opened the decade and never seemed to leave the chart, [[Olivia Rodrigo]]'s Drivers License made her a star overnight, and K-pop planted its flag — [[BTS]]'s Butter held ten weeks in 2021, and in 2025 Golden, sung by [[HUNTR/X]], the fictional trio from KPop Demon Hunters, topped the real chart for eight. [[Shaboozey]]'s A Bar Song (Tipsy) tied the all-time nineteen-week record, and [[Kendrick Lamar]] and [[SZA]]'s Luther held on for thirteen. In 2026 the long run came from Nashville again: [[Ella Langley]]'s Choosin' Texas kept returning to the Hot 100 summit — breaking the all-time record with its twenty-third week in September and back on top from the 31 October chart, thirty weeks in all by the 5 December chart, the most any artist has spent at #1 in a single year, and Billboard's No. 1 song of 2026 — while [[Taylor Swift]]'s I Knew It, I Knew You, from Toy Story 5, became her fifteenth #1, more than any artist this century.",
       "items": [
         {
           "artist": "The Weeknd",
@@ -979,7 +979,7 @@
         {
           "artist": "Ella Langley",
           "work": "Choosin' Texas",
-          "note": "Hot 100 #1 for 28 non-consecutive weeks by the 21 November 2026 chart — the longest run in Hot 100 history, passing Mariah Carey's All I Want for Christmas Is You"
+          "note": "Hot 100 #1 for 30 non-consecutive weeks by the 5 December 2026 chart — the longest run in Hot 100 history, passing Mariah Carey's All I Want for Christmas Is You — and Billboard's year-end No. 1 song of 2026"
         },
         {
           "artist": "Taylor Swift",
@@ -1000,10 +1000,18 @@
         {
           "label": "Wikipedia — 2020s Hot 100 number ones",
           "url": "https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_number-one_singles_of_the_2020s"
+        },
+        {
+          "label": "Billboard — Choosin' Texas, 30th week atop the Hot 100 (Nov 30, 2026)",
+          "url": "https://www.billboard.com/lists/ella-langley-choosin-texas-hot-100-number-one-30-weeks/"
+        },
+        {
+          "label": "Billboard — Choosin' Texas, No. 1 on the 2026 year-end Hot 100",
+          "url": "https://www.billboard.com/lists/ella-langley-choosin-texas-hot-100-year-end-2026/"
         }
       ],
       "model": "claude-fable-5 (in-session)",
-      "at": "2026-07-20T06:55:36.000Z"
+      "at": "2026-12-02T01:14:24.076Z"
     },
     {
       "country": "GB",
@@ -2436,6 +2444,169 @@
       ],
       "model": "claude-opus-5-5 (in-session, research agent + owner-gate verification)",
       "at": "2026-11-23"
+    },
+    {
+      "country": "BE",
+      "from": 1970,
+      "to": 1980,
+      "era": "From Spirit in the Sky to Bakske vol met stro — Flanders' BRT Top 30",
+      "kind": "charted",
+      "basis": "Every week count and date is read from the BRT Top 30 — the chart of Flanders, Belgium's Dutch-speaking north, not of Wallonia — in Radio 2's own week-by-week archive as kept by the Internet Archive, all 557 charts from 2 May 1970 to 27 December 1980, and cross-read against Dutch Wikipedia's year lists, which agree on every No. 1; there is no second compiler of this chart (the Humo list that Billboard printed for Belgium is a different chart), and Radio 2 says only that a court bailiff compiled it from weekly sales at 60 Flemish shops, without saying from when.",
+      "story": "Flanders' BRT Top 30 was first broadcast by the Flemish public broadcaster BRT on Saturday 2 May 1970, with Norman Greenbaum's Spirit in the Sky at No. 1. Radio 2 recalls that after attempts to sway the list by buying up records in the shops, its compilation was handed to a court bailiff, Jo Van Backlé, who rang 60 shops in Flanders every week. The first Belgian act at No. 1 was [[Jimmy Frey]], on 12 December 1970, with Rozen voor Sandra, a Dutch-language cover of Roses to Reno; the next week [[Tim Visterin]] replaced him with De vogel, a children's song translated from the French singer Jean-Claude Darnal's Dites-moi, Monsieur. [[Will Tura]], nicknamed the Emperor of the Flemish Song, followed with Zonneschijn in 1971, and [[Salim Seghers]], a teacher by training, had his first hit with Verlaat me nooit in 1972. That summer, as Flanders went on holiday to Spain en masse, Julio Iglesias's Un canto a Galicia — an ode to his father's home region, first sung in Galician — went on to hold No. 1 for eight weeks. In 1977 the Dutch-Belgian group [[Dream Express]] topped the chart with Belgium's Eurovision song, sung in English under a special dispensation, and Dutch singer Vader Abraham's 't Smurfenlied, about the Smurfs of the Belgian comic series, spent six weeks at No. 1. The run ends with comedian [[Urbanus]]'s Christmas song Bakske vol met stro, No. 1 for the first two weeks of 1980.",
+      "items": [
+        {
+          "artist": "Norman Greenbaum",
+          "work": "Spirit in the Sky",
+          "note": "No. 1 on the very first BRT Top 30, 2 May 1970, and 2 weeks at the top"
+        },
+        {
+          "artist": "Jimmy Frey",
+          "work": "Rozen voor Sandra",
+          "note": "BRT Top 30 #1 for 1 week, 12 December 1970 — the first Belgian act to top the chart"
+        },
+        {
+          "artist": "Tim Visterin",
+          "work": "De vogel",
+          "note": "BRT Top 30 #1 for 1 week, 19 December 1970, the week after Rozen voor Sandra"
+        },
+        {
+          "artist": "Will Tura",
+          "work": "Zonneschijn",
+          "note": "BRT Top 30 #1 for 3 weeks from 22 May 1971"
+        },
+        {
+          "artist": "Michel Delpech",
+          "work": "Pour un flirt",
+          "note": "BRT Top 30 #1 for 7 weeks from 10 July 1971"
+        },
+        {
+          "artist": "Salim Seghers",
+          "work": "Verlaat me nooit",
+          "note": "BRT Top 30 #1 for 6 weeks in two spells from 22 April 1972 — his first hit"
+        },
+        {
+          "artist": "Julio Iglesias",
+          "work": "Un canto a Galicia",
+          "note": "BRT Top 30 #1 for 8 weeks from 26 August 1972 — Radio 2's hit of the year for 1972"
+        },
+        {
+          "artist": "ABBA",
+          "work": "Dancing Queen",
+          "note": "BRT Top 30 #1 for 7 weeks in two spells from 4 September 1976 — one of ABBA's 14 number ones there from 1974 to 1980, more than any other act"
+        },
+        {
+          "artist": "Dream Express",
+          "work": "A Million in One, Two, Three",
+          "note": "BRT Top 30 #1 for 1 week, 9 April 1977 — Belgium's Eurovision song, 7th in London on 7 May"
+        },
+        {
+          "artist": "Vader Abraham",
+          "work": "'t Smurfenlied",
+          "note": "BRT Top 30 #1 for 6 weeks from 19 November 1977"
+        },
+        {
+          "artist": "John Travolta & Olivia Newton-John",
+          "work": "You're the One That I Want",
+          "note": "BRT Top 30 #1 for 8 weeks from 8 July 1978 — equalling the longest unbroken run at No. 1 of 1970–80, set in 1972 by Mouth & MacNeal's Hello-A and Un canto a Galicia"
+        },
+        {
+          "artist": "Urbanus",
+          "work": "Bakske vol met stro",
+          "note": "BRT Top 30 #1 for 2 weeks from 5 January 1980, up from No. 9 — first issued as the B-side of Als moeder zong"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Radio 2 Top 30 archive (Internet Archive copy of radio2.be) — 2 May 1970, the first chart",
+          "url": "https://web.archive.org/web/20160806180128/http://www.radio2.be/top-30/1970/05/02"
+        },
+        {
+          "label": "Radio 2 Top 30 archive — 12 December 1970 (Rozen voor Sandra at No. 1)",
+          "url": "https://web.archive.org/web/20150405235425/http://www.radio2.be/top-30/1970/12/12"
+        },
+        {
+          "label": "Radio 2 Top 30 archive — 19 December 1970 (De vogel at No. 1)",
+          "url": "https://web.archive.org/web/20150406050437/http://www.radio2.be/top-30/1970/12/19"
+        },
+        {
+          "label": "Radio 2 Top 30 archive — 22 May 1971 (Zonneschijn at No. 1)",
+          "url": "https://web.archive.org/web/20150914164631/http://www.radio2.be/top-30/1971/05/22"
+        },
+        {
+          "label": "Radio 2 Top 30 archive — 22 April 1972 (Verlaat me nooit at No. 1)",
+          "url": "https://web.archive.org/web/20141024161351/http://www.radio2.be/top-30/1972/04/22"
+        },
+        {
+          "label": "Radio 2 Top 30 archive — 9 April 1977 (A Million in One, Two, Three at No. 1)",
+          "url": "https://web.archive.org/web/20150518075543/http://www.radio2.be/top-30/1977/04/09"
+        },
+        {
+          "label": "Radio 2 Top 30 archive — 5 January 1980 (Bakske vol met stro at No. 1)",
+          "url": "https://web.archive.org/web/20141024072229/http://www.radio2.be/top-30/1980/01/05"
+        },
+        {
+          "label": "Radio 2 — De eerste jaren van de Radio 2 Top 30 waren vernieuwend en rebels (Internet Archive copy)",
+          "url": "https://web.archive.org/web/20201205063130/https://radio2.be/0-jaar-radio-2-top-30/de-eerste-jaren-van-de-radio-2-top-30-waren-vernieuwend-en-rebels"
+        },
+        {
+          "label": "Radio 2 — Hit van het jaar 1972: Un canto a Galicia (Internet Archive copy)",
+          "url": "https://web.archive.org/web/20210608143505/https://radio2.be/klassiekers-van-de-jaren-70/1972-un-canto-a-galicia-hit-van-het-jaar"
+        },
+        {
+          "label": "Wikipedia (nl) — Radio 2 Top 30",
+          "url": "https://nl.wikipedia.org/wiki/Radio_2_Top_30"
+        },
+        {
+          "label": "Wikipedia (nl) — Lijst van nummer 1-hits in de Radio 2 Top 30 in 1970",
+          "url": "https://nl.wikipedia.org/wiki/Lijst_van_nummer_1-hits_in_de_Radio_2_Top_30_in_1970"
+        },
+        {
+          "label": "Wikipedia (nl) — Rozen voor Sandra",
+          "url": "https://nl.wikipedia.org/wiki/Rozen_voor_Sandra"
+        },
+        {
+          "label": "Wikipedia (nl) — Tim Visterin",
+          "url": "https://nl.wikipedia.org/wiki/Tim_Visterin"
+        },
+        {
+          "label": "Wikipedia — Will Tura",
+          "url": "https://en.wikipedia.org/wiki/Will_Tura"
+        },
+        {
+          "label": "Wikipedia (nl) — Salim Seghers",
+          "url": "https://nl.wikipedia.org/wiki/Salim_Seghers"
+        },
+        {
+          "label": "Wikipedia — Belgium in the Eurovision Song Contest 1977",
+          "url": "https://en.wikipedia.org/wiki/Belgium_in_the_Eurovision_Song_Contest_1977"
+        },
+        {
+          "label": "Wikipedia (nl) — Eurovisiesongfestival 1977",
+          "url": "https://nl.wikipedia.org/wiki/Eurovisiesongfestival_1977"
+        },
+        {
+          "label": "Wikipedia — Hearts of Soul (Dream Express)",
+          "url": "https://en.wikipedia.org/wiki/Hearts_of_Soul"
+        },
+        {
+          "label": "Wikipedia (nl) — 't Smurfenlied",
+          "url": "https://nl.wikipedia.org/wiki/%27t_Smurfenlied"
+        },
+        {
+          "label": "Wikipedia (nl) — Pierre Kartner (Vader Abraham)",
+          "url": "https://nl.wikipedia.org/wiki/Pierre_Kartner"
+        },
+        {
+          "label": "Wikipedia (nl) — Urbanus (artiest)",
+          "url": "https://nl.wikipedia.org/wiki/Urbanus_(artiest)"
+        },
+        {
+          "label": "Wikipedia (nl) — Bakske vol met stro",
+          "url": "https://nl.wikipedia.org/wiki/Bakske_vol_met_stro"
+        }
+      ],
+      "model": "claude-opus-5-5 (in-session, research agent + session re-count)",
+      "at": "2026-12-02"
     }
   ]
 }

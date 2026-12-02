@@ -846,6 +846,108 @@
       "at": "2026-07-20T01:20:41.000Z"
     },
     {
+      "id": "balmorhea-77bf8d0e",
+      "slug": "balmorhea",
+      "artistName": "Balmorhea",
+      "type": "era",
+      "hook": "Two kids from a Texas Hill Country summer camp grew up to make wordless music for Deutsche Grammophon",
+      "story": "Rob Lowe and Michael A. Muller met as kids at a summer camp outside Leakey, in the Texas Hill Country. In 2006 they started Balmorhea in Austin, naming it after a small West Texas town and its state park, near where Lowe grew up. Fifteen years later their wordless, landscape-minded music arrived on Deutsche Grammophon's Yellow Label with The Wind, their first album for the label.",
+      "media": [
+        {
+          "label": "Balmorhea — The Myth (Official Music Video)",
+          "url": "https://www.youtube.com/watch?v=LpiyPymhj3w"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Balmorhea Creates Cinematic Texas Sounds",
+          "publisher": "Texas Public Radio",
+          "url": "https://www.tpr.org/arts-culture/2021-04-26/balmorhea-creates-cinematic-texas-sounds"
+        },
+        {
+          "title": "Acclaimed Texas duo Balmorhea sign to Deutsche Grammophon",
+          "publisher": "Deutsche Grammophon",
+          "url": "https://www.deutschegrammophon.com/en/artists/balmorhea/news/acclaimed-texas-duo-balmorhea-sign-to-deutsche-grammophon-260905"
+        },
+        {
+          "title": "About",
+          "publisher": "Balmorhea (official site)",
+          "url": "https://balmorheamusic.com/about"
+        },
+        {
+          "title": "Balmorhea (band)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Balmorhea_(band)"
+        }
+      ],
+      "status": "published",
+      "model": "claude-opus-5-5 (in-session)",
+      "at": "2026-12-02T01:23:01.586Z"
+    },
+    {
+      "id": "balmorhea-93bdf916",
+      "slug": "balmorhea",
+      "artistName": "Balmorhea",
+      "type": "collab",
+      "hook": "Austin's two landmark instrumental bands shared one interview, and a Balmorhea founder reviewed the other's record",
+      "story": "In December 2021 The Austin Chronicle ran a joint interview with Balmorhea's Rob Lowe and Explosions in the Sky drummer Chris Hrasky on how their wordless music soundtracks Texas. Balmorhea's The Wind had come out that April on Deutsche Grammophon, recorded in Saal 3 of Nils Frahm's Funkhaus studio in Berlin. In the same feature, Balmorhea's Michael A. Muller reviewed Explosions in the Sky's new Big Bend soundtrack.",
+      "media": [
+        {
+          "label": "Explosions in the Sky — Big Bend",
+          "url": "https://www.youtube.com/results?search_query=Explosions%20in%20the%20Sky%20Big%20Bend%20soundtrack"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Space and Distance: A Joint Interview With Balmorhea and Explosions in the Sky",
+          "publisher": "The Austin Chronicle",
+          "url": "https://www.austinchronicle.com/music/space-and-distance-a-joint-interview-with-balmorhea-and-explosions-in-the-sky-12124874"
+        },
+        {
+          "title": "Balmorhea look back to their roots for upcoming album The Wind, debut release with Deutsche Grammophon",
+          "publisher": "Deutsche Grammophon",
+          "url": "https://www.deutschegrammophon.com/en/artists/balmorhea/news/balmorhea-look-back-to-their-roots-for-upcoming-album-the-wind-debut-release-with-deutsche-grammophon-261443"
+        },
+        {
+          "title": "Balmorhea Creates Cinematic Texas Sounds",
+          "publisher": "Texas Public Radio",
+          "url": "https://www.tpr.org/arts-culture/2021-04-26/balmorhea-creates-cinematic-texas-sounds"
+        }
+      ],
+      "status": "published",
+      "model": "claude-opus-5-5 (in-session)",
+      "at": "2026-12-02T01:23:01.586Z"
+    },
+    {
+      "id": "balmorhea-49e3c9e8",
+      "slug": "balmorhea",
+      "artistName": "Balmorhea",
+      "type": "song",
+      "hook": "Balmorhea found the title Pendant World in Shakespeare, then widened the band with two saxophonists",
+      "story": "Pendant World (2023), Balmorhea's second album for Deutsche Grammophon, takes its title from a line in Shakespeare's Measure for Measure that Rob Lowe came across while reading Lyall Watson's natural history of the wind. Recorded in rural Vermont with producer Jonathan Low, it widened the circle: Sam Gendel's saxophone runs through Step Step Step, Joseph Shabason plays tenor saxophone and flute, and regular collaborators Aisha Burns and Clarice Jensen return on violin and cello.",
+      "media": [
+        {
+          "label": "Balmorhea — Step Step Step",
+          "url": "https://www.youtube.com/watch?v=nd4HRUET-fU"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Balmorhea unveil their second album for Deutsche Grammophon: 'Pendant World'",
+          "publisher": "Deutsche Grammophon",
+          "url": "https://www.deutschegrammophon.com/en/artists/balmorhea/news/balmorhea-unveil-their-second-album-for-deutsche-grammophon-pendant-world-270120"
+        },
+        {
+          "title": "Balmorhea: Pendant World review — growth and ambition lead the way",
+          "publisher": "The Line of Best Fit",
+          "url": "https://www.thelineofbestfit.com/albums/balmorhea-pendant-world-increased-musical-ambition"
+        }
+      ],
+      "status": "published",
+      "model": "claude-opus-5-5 (in-session)",
+      "at": "2026-12-02T01:23:01.586Z"
+    },
+    {
       "id": "beats-antique-96b99ed0",
       "slug": "beats-antique",
       "artistName": "Beats Antique",

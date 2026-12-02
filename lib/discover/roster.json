@@ -154,6 +154,19 @@
     "membership": false
   },
   {
+    "slug": "balmorhea",
+    "name": "Balmorhea",
+    "identity": "Wordless Texas minimalism from Rob Lowe and Michael A. Muller — piano, guitar and open space, music that moves like weather over a landscape.",
+    "tier": "on-the-radar",
+    "mbid": "1507b368-e660-4c15-af94-3f5603561045",
+    "channelId": "UC2WD3nmVTw3sRN8uG_9sMvw",
+    "itunesId": "250672319",
+    "deezerIds": [
+      "423397"
+    ],
+    "membership": false
+  },
+  {
     "slug": "beats-antique",
     "name": "Beats Antique",
     "identity": "A traveling mechanical circus of Turkish banjo, marching drums, and glitching bass.",
