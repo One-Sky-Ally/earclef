@@ -37,6 +37,7 @@ import {
   type GroupRef,
   type ReleaseKind,
 } from './releaseConfirm'
+import { userAgent } from '../userAgent'
 
 export {
   BACKGROUND_FUNCTION_PATH,
@@ -114,8 +115,7 @@ export interface BuildProgress {
 
 const SNAPSHOT_KEY = 'snapshot/v1'
 const PROGRESS_KEY = 'build-progress/v1'
-const USER_AGENT =
-  'EarClefFeed/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const USER_AGENT = userAgent('EarClefFeed/0.1')
 const VIDEOS_PER_ARTIST = 8
 const MAX_ITEMS = 600
 /**

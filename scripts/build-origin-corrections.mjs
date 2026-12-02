@@ -24,12 +24,12 @@
  * Resumable via data/origin-corrections-work.json.
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { userAgent } from './lib/userAgent.mjs'
 
 const WORK_PATH = 'data/origin-corrections-work.json'
 const OUT_PATH = 'lib/explore/origin-corrections.json'
 const REPORT_PATH = 'data/origin-corrections-report.json'
-const USER_AGENT =
-  'EarClefExplore/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const USER_AGENT = userAgent('EarClefExplore/0.1')
 const DELAY_MS = 1100
 const PAGE_SIZE = 100
 /** Mirrors the panel route: two pages, tag-weight ranked. */

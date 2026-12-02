@@ -31,11 +31,11 @@
  */
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { userAgent } from './lib/userAgent.mjs'
 
 const EVIDENCE_DIR = 'data/rg-dating-evidence'
 const OUT_PATH = 'data/rg-dating-profiles.json'
-const USER_AGENT =
-  'EarClefExplore/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const USER_AGENT = userAgent('EarClefExplore/0.1')
 const DELAY_MS = 1050
 const MAX_RETRIES = 4
 

@@ -4,6 +4,7 @@ import type {
   ArtistEraRelease,
 } from '@/lib/explore/panelData'
 import { rgDatingFor, rgDatingTitleKey } from '@/lib/explore/rgDating'
+import { userAgent } from '@/lib/userAgent'
 
 /**
  * What an artist put out WITHIN an era: their MusicBrainz release
@@ -19,8 +20,7 @@ import { rgDatingFor, rgDatingTitleKey } from '@/lib/explore/rgDating'
  * still does not leak back.
  */
 
-const USER_AGENT =
-  'EarClefExplore/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const USER_AGENT = userAgent('EarClefExplore/0.1')
 const PAGE_SIZE = 100
 /** Two pages = 200 release groups; beyond that we say so honestly. */
 const MAX_PAGES = 2

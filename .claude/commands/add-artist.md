@@ -17,7 +17,9 @@ verify EVERYTHING yourself against live sources:
 
 - MusicBrainz MBID: MB API search + disambiguation check (watch namesakes —
   the Burial/Queen problem). 1.1s pacing, UA
-  "EarClefResearch/0.1 (fiohmemorial@gmail.com)".
+  "EarClefResearch/0.1 (https://earclef.com)" — the client and the site,
+  never an email address (scripts add the owner's EARCLEF_CONTACT from
+  .env.local themselves via scripts/lib/userAgent.mjs).
 - Official YouTube channel (UC…): feeds/videos.xml title check + handle
   canonical. No fan channels, ever. Tier order: the artist's own channel →
   label/estate channel → "- Topic" channel (say in the content when it is

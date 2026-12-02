@@ -47,8 +47,9 @@ import { eraOfYear, rankEraTitles, type DatedTitle, type EraTitle } from './eraT
 import { learnedChannelFor, saveLearnedChannel } from './learnedChannel'
 import { recordSearch, type SearchKind } from './searchBudget'
 import type { QueueTrack, TrackEraRating } from './types'
+import { userAgent } from '../../userAgent'
 
-const USER_AGENT = 'EarClefExplore/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const USER_AGENT = userAgent('EarClefExplore/0.1')
 const MB = 'https://musicbrainz.org/ws/2'
 const MB_DELAY_MS = 1100
 /** Songs kept per artist (owner-approved Aug 31, 2026). */

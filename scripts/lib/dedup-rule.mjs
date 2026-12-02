@@ -38,11 +38,11 @@ import { normalizeName } from './normalizeName.mjs'
 import { artistsNamed, nameIndexAvailable } from './mbNameIndex.mjs'
 import { areaChain, areaIndexAvailable } from './mbAreaIndex.mjs'
 import { dumpIndexAvailable, releaseGroupsFor } from './mbDumpIndex.mjs'
+import { userAgent } from './userAgent.mjs'
 
 export { normalizeName }
 
-const MB_UA =
-  'EarClefDedup/0.3 (https://earclef.com; fiohmemorial@gmail.com)'
+const MB_UA = userAgent('EarClefDedup/0.3')
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
 
 const FORCE_API = process.env.EARCLEF_MB_SOURCE === 'api'

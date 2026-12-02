@@ -31,6 +31,9 @@ import { execFileSync } from 'node:child_process'
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync, appendFileSync } from 'node:fs'
 import { join } from 'node:path'
 import Anthropic from '@anthropic-ai/sdk'
+import { userAgent } from './lib/userAgent.mjs'
+
+const USER_AGENT = userAgent('EarClefStories/0.1')
 
 const ROOT = process.cwd()
 const CONTENT_DIR = join(ROOT, 'content')
@@ -355,7 +358,7 @@ async function wikiExtract(title) {
   // Rendered HTML, not the extracts API: extracts drop TABLES, and award/
   // chart facts live in tables. Stripped HTML keeps them as text.
   const api = `https://en.wikipedia.org/w/api.php?action=parse&prop=text&redirects=1&format=json&page=${encodeURIComponent(title)}`
-  const res = await fetch(api, { headers: { 'User-Agent': 'EarClefStories/0.1 (fiohmemorial@gmail.com)' } })
+  const res = await fetch(api, { headers: { 'User-Agent': USER_AGENT } })
   if (!res.ok) return null
   const body = await res.json()
   const html = body?.parse?.text?.['*']
@@ -384,7 +387,7 @@ async function fetchSourceText(url) {
         await sleep(400)
         const search = await fetch(
           `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=${encodeURIComponent(title)}&srlimit=1&format=json`,
-          { headers: { 'User-Agent': 'EarClefStories/0.1 (fiohmemorial@gmail.com)' } },
+          { headers: { 'User-Agent': USER_AGENT } },
         )
         if (search.ok) {
           const found = (await search.json())?.query?.search?.[0]?.title
@@ -436,7 +439,7 @@ async function mbStructured(artist) {
     try {
       const res = await fetch(
         `https://musicbrainz.org/ws/2/artist/${mbid}?inc=release-groups+url-rels+artist-rels+aliases&fmt=json`,
-        { headers: { 'User-Agent': 'EarClefStories/0.1 (fiohmemorial@gmail.com)' } },
+        { headers: { 'User-Agent': USER_AGENT } },
       )
       if (res.status === 503 || res.status === 429) {
         await sleep(2500 * attempt)

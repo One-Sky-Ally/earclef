@@ -83,12 +83,12 @@ import {
   dumpSnapshot,
   releaseGroupsFor,
 } from './lib/mbDumpIndex.mjs'
+import { userAgent } from './lib/userAgent.mjs'
 
 const ROSTER_DIR = 'lib/explore/country-artists'
 const OUT_DIR = 'data/rg-dating-sweep'
 const CENSUS_PATH = 'data/rg-dating-census.json'
-const USER_AGENT =
-  'EarClefExplore/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const USER_AGENT = userAgent('EarClefExplore/0.1')
 
 /** Sweep population: began by this year… */
 const VINTAGE_CAREER_START = 1975

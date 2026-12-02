@@ -14,10 +14,10 @@
  */
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { dirname, join } from 'node:path'
+import { userAgent } from './lib/userAgent.mjs'
 
 const OUT_PATH = join(process.cwd(), 'public', 'data', 'genre-artist-emergence.json')
-const USER_AGENT =
-  'EarClefGenrePrecompute/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const USER_AGENT = userAgent('EarClefGenrePrecompute/0.1')
 
 const GENRES = [
   'jazz',

@@ -27,6 +27,7 @@
  * panel dataset (lib/explore), coverage report (data/).
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { userAgent } from './lib/userAgent.mjs'
 
 const REGIONS = {
   us: {
@@ -63,8 +64,7 @@ const MAX_RETRIES = 5
 const PAGE_SIZE = 100
 const DEFAULT_PAGES = 6
 const MAX_PARENT_HOPS = 5
-const USER_AGENT =
-  'EarClefExplore/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const USER_AGENT = userAgent('EarClefExplore/0.1')
 
 /** Live-route parity: a person's career starts ~15y after birth. */
 const PERSON_CAREER_OFFSET_YEARS = 15

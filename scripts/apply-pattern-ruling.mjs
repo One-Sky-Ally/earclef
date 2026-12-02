@@ -29,13 +29,14 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs'
 import { COUNTRIES } from './lib/gap-fill-countries.mjs'
 import { isMusicalProfession } from './lib/musicOccupations.mjs'
+import { userAgent } from './lib/userAgent.mjs'
 
 const WORK_PATH = 'data/extra-artists-work-v2.json'
 const RULE_WORK_PATH = 'data/pattern-ruling-work.json'
 const REPORT_PATH = 'data/pattern-ruling-report.json'
 const OVERRIDES_PATH = 'data/pattern-ruling-overrides.json'
 const DATASET_PATH = 'lib/explore/extra-artists.json'
-const UA = 'EarClefExplore/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const UA = userAgent('EarClefExplore/0.1')
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
 
 /** MB areas that count as this pool's parent-state/metropole/circuit. */

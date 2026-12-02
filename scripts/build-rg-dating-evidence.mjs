@@ -88,11 +88,11 @@ import {
   artistLinksAvailable,
   wikidataQidsFor,
 } from './lib/mbArtistLinks.mjs'
+import { userAgent } from './lib/userAgent.mjs'
 
 const SWEEP_DIR = 'data/rg-dating-sweep'
 const OUT_DIR = 'data/rg-dating-evidence'
-const USER_AGENT =
-  'EarClefExplore/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const USER_AGENT = userAgent('EarClefExplore/0.1')
 /** 60 req/min authenticated; 1050ms leaves headroom under the ceiling. */
 const DELAY_MS = 1050
 /** Release pages (100 each) per artist before we admit truncation. */

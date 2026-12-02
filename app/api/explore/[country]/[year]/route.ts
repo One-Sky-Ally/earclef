@@ -21,9 +21,9 @@ import type {
   PanelRelease,
   PoolArtist,
 } from '@/lib/explore/panelData'
+import { userAgent } from '@/lib/userAgent'
 
-const USER_AGENT =
-  'EarClefExplore/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const USER_AGENT = userAgent('EarClefExplore/0.1')
 // One page of 100 costs the same single MB request as 30 did, and it
 // feeds the credits list enough distinct artists for tiered digging.
 const RELEASE_LIMIT = 100

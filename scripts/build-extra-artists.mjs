@@ -73,6 +73,7 @@ import {
 } from './lib/musicOccupations.mjs'
 import { sameName } from './lib/normalizeName.mjs'
 import { classifyProfile } from './lib/profileOrigin.mjs'
+import { userAgent } from './lib/userAgent.mjs'
 
 /** Born-only profile cases, held for the owner (regenerated per run). */
 const PROFILE_HELD_PATH = 'data/profile-origin-held.json'
@@ -85,7 +86,7 @@ const WORK_PATH = 'data/extra-artists-work-v2.json'
 const OUT_PATH = 'lib/explore/extra-artists.json'
 const REPORT_PATH = 'data/extra-artists-report.json'
 
-const MB_UA = 'EarClefExplore/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const MB_UA = userAgent('EarClefExplore/0.1')
 const DG_UA = 'EarClef/0.1 +https://earclef.com'
 const MB_DELAY_MS = 1100
 /** Discogs authenticated ceiling is 60/min; stay under it. */

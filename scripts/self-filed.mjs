@@ -21,10 +21,10 @@
  */
 import { randomBytes } from 'node:crypto'
 import { readFileSync, writeFileSync } from 'node:fs'
+import { userAgent } from './lib/userAgent.mjs'
 
 const LIST_PATH = 'lib/explore/self-filed.json'
-const MB_USER_AGENT =
-  'EarClefExplore/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const MB_USER_AGENT = userAgent('EarClefExplore/0.1')
 /** Page fetches: some hosts serve a stub to unknown agents. */
 const PAGE_USER_AGENT =
   'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36'

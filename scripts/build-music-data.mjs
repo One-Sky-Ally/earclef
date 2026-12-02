@@ -9,6 +9,7 @@
  * so a full run takes ~4–5 hours. Run it overnight, commit the output.
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { userAgent } from './lib/userAgent.mjs'
 
 const GEOJSON_PATH = 'public/data/countries-110m.geojson'
 const OUTPUT_PATH = 'data/country-year-counts.json'
@@ -16,8 +17,7 @@ const START_YEAR = Number(process.argv[2] ?? 1950)
 const END_YEAR = Number(process.argv[3] ?? 2026)
 const DELAY_MS = 1100
 const MAX_RETRIES = 5
-const USER_AGENT =
-  'EarClefExplore/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const USER_AGENT = userAgent('EarClefExplore/0.1')
 
 // Natural Earth marks some territories -99; map the ones MusicBrainz knows.
 const ISO_FIXES = { France: 'FR', Norway: 'NO' }

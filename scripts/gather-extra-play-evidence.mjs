@@ -36,8 +36,9 @@ import {
   loadArtistsByKey, loadPlayEntries, discogsIdOf, channelIdsFromUrls,
 } from './lib/extraPlayIdentity.mjs'
 import { releaseGroupsFor, dumpSnapshot } from './lib/mbDumpIndex.mjs'
+import { userAgent } from './lib/userAgent.mjs'
 
-const UA = 'EarClefExtraPlay/0.2 (https://earclef.com; fiohmemorial@gmail.com)'
+const UA = userAgent('EarClefExtraPlay/0.2')
 const LOG_PATH = join(ROOT, 'data', 'extra-play-identity.log')
 const YT_CACHE_PATH = join(EVIDENCE_DIR, 'youtube.json')
 const LINKS_DIR = join(ROOT, 'data', 'mb-dump', 'artist-links')

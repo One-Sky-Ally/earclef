@@ -27,13 +27,14 @@
  */
 import { existsSync, readFileSync, writeFileSync, appendFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { userAgent } from './lib/userAgent.mjs'
 
 const ROOT = process.cwd()
 const DATASET_PATH = join(ROOT, 'lib', 'explore', 'extra-artists.json')
 const WORK_PATH = join(ROOT, 'data', 'extra-play-work.json')
 const OUT_PATH = join(ROOT, 'lib', 'explore', 'extra-play.json')
 const LOG_PATH = join(ROOT, 'data', 'extra-play.log')
-const UA = 'EarClefExtraPlay/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const UA = userAgent('EarClefExtraPlay/0.1')
 
 const DISCOGS_DELAY_MS = 1100
 const ARCHIVE_DELAY_MS = 700

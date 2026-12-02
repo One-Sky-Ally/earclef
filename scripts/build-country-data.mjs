@@ -51,6 +51,7 @@ import {
   writeFileSync,
 } from 'node:fs'
 import { join } from 'node:path'
+import { userAgent } from './lib/userAgent.mjs'
 
 const GEOJSON_PATH = 'public/data/countries-110m.geojson'
 /**
@@ -88,8 +89,7 @@ const KEEP_TOP_PER_DECADE = 60
 const KEEP_TAGS = 6
 /** Live-route parity: a person's career starts ~15y after birth. */
 const PERSON_CAREER_OFFSET_YEARS = 15
-const USER_AGENT =
-  'EarClefExplore/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const USER_AGENT = userAgent('EarClefExplore/0.1')
 
 // Natural Earth marks some territories -99; map the ones MB knows.
 const ISO_FIXES = { France: 'FR', Norway: 'NO' }

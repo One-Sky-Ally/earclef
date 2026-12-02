@@ -43,6 +43,7 @@
  */
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { userAgent } from './lib/userAgent.mjs'
 
 const ROOT = process.cwd()
 const US_PATH = join(ROOT, 'lib', 'hits', 'number-ones-us.json')
@@ -55,7 +56,7 @@ const LINKS_OUT = join(ROOT, 'lib', 'hits', 'hits-artists.json')
 const REPORT_OUT = join(ROOT, 'data', 'hits-play-report.json')
 const RULINGS_PATH = join(ROOT, 'lib', 'hits', 'identity-rulings.json')
 
-const UA = 'EarClefHitsPlay/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const UA = userAgent('EarClefHitsPlay/0.1')
 const MB_DELAY_MS = 1100
 const WD_DELAY_MS = 400
 /**

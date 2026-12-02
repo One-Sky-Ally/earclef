@@ -41,10 +41,11 @@ import {
   hostMatchesService,
   searchNamesArtist,
 } from './lib/serviceAbsenceVerdict.mjs'
+import { userAgent } from './lib/userAgent.mjs'
 
 const CONTENT_DIR = join(process.cwd(), 'content')
 const OUT_PATH = join(process.cwd(), 'lib', 'listen', 'service-absence.json')
-const USER_AGENT = 'EarClefServiceAbsence/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const USER_AGENT = userAgent('EarClefServiceAbsence/0.1')
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
 
 // --- args + env -----------------------------------------------------------

@@ -22,9 +22,9 @@
 import { getStore } from '@netlify/blobs'
 import { cachedTrackPasses } from './contentGates'
 import type { ArtistPlay, PlayKind, PlayLink, ReadLink } from './types'
+import { userAgent } from '../userAgent'
 
-const USER_AGENT =
-  'EarClefExplore/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const USER_AGENT = userAgent('EarClefExplore/0.1')
 
 interface MbUrlRelation {
   type?: string

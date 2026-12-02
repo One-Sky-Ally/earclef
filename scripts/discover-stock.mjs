@@ -75,6 +75,11 @@ function env(name) {
   return null
 }
 
+// lib/userAgent.ts reads EARCLEF_CONTACT from process.env only; hand it the
+// .env.local value before verify.ts (and its MusicBrainz UA) is imported.
+const CONTACT = env('EARCLEF_CONTACT')
+if (CONTACT) process.env.EARCLEF_CONTACT = CONTACT
+
 function log(line) {
   console.log(`${new Date().toISOString().slice(11, 19)} ${line}`)
 }

@@ -6,7 +6,9 @@
  * the key we are reading is NOT "no data" (lesson 5) — it is transient
  * and must be retried, never recorded as an absence.
  */
-const UA = 'EarClefHeldRerun/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+import { userAgent } from './userAgent.mjs'
+
+const UA = userAgent('EarClefHeldRerun/0.1')
 const MB_DELAY_MS = 1150
 
 export const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms))

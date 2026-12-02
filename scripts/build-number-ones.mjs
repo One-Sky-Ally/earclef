@@ -25,9 +25,9 @@
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { cellText } from './lib/wikiCell.mjs'
+import { userAgent } from './lib/userAgent.mjs'
 
-const USER_AGENT =
-  'EarClefExplore/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const USER_AGENT = userAgent('EarClefExplore/0.1')
 const API = 'https://en.wikipedia.org/w/api.php'
 const CACHE_DIR = 'data/wiki-cache'
 const OUT_DIR = 'lib/hits'

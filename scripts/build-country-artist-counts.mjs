@@ -40,6 +40,7 @@
  * with HTTP 200 and an error body) leaves gaps a second run fills.
  */
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
+import { userAgent } from './lib/userAgent.mjs'
 
 const GEOJSON_PATH = 'public/data/countries-110m.geojson'
 const OUTPUT_PATH = 'data/country-artist-counts.json'
@@ -47,8 +48,7 @@ const DELAY_MS = 1100
 const MAX_RETRIES = 5
 /** One page is plenty: the question is "any artists", not "how many". */
 const PAGE_SIZE = 25
-const USER_AGENT =
-  'EarClefExplore/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const USER_AGENT = userAgent('EarClefExplore/0.1')
 
 // Natural Earth marks some territories -99; map the ones MB knows.
 const ISO_FIXES = { France: 'FR', Norway: 'NO' }

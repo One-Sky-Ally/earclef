@@ -22,12 +22,13 @@
  */
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { userAgent } from './lib/userAgent.mjs'
 
 const ROOT = process.cwd()
 const GAPFILL_PATH = join(ROOT, 'lib', 'explore', 'extra-artists.json')
 const WORK_PATH = join(ROOT, 'data', 'gapfill-crosswalk-work.json')
 const REPORT_OUT = join(ROOT, 'data', 'gapfill-crosswalk-report.json')
-const UA = 'EarClefCrosswalk/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const UA = userAgent('EarClefCrosswalk/0.1')
 const MB_DELAY_MS = 1100
 
 const argOf = (flag, fallback) => {

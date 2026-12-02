@@ -20,10 +20,11 @@
  */
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { userAgent } from './lib/userAgent.mjs'
 
 const ROOT = process.cwd()
 const WORK = join(ROOT, 'data', 'dedup-drop-audit.json')
-const MB_UA = 'EarClefDedupAudit/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const MB_UA = userAgent('EarClefDedupAudit/0.1')
 const COUNTRY_NAMES = { LA: 'Laos', PY: 'Paraguay' }
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms))

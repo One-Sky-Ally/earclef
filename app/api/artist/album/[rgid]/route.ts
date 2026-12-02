@@ -1,8 +1,8 @@
 import { NextResponse } from 'next/server'
 import type { AlbumDetails } from '@/lib/artist/browserData'
+import { userAgent } from '@/lib/userAgent'
 
-const USER_AGENT =
-  'EarClefExplore/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const USER_AGENT = userAgent('EarClefExplore/0.1')
 const UUID_PATTERN = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/
 
 const memo = new Map<string, AlbumDetails>()

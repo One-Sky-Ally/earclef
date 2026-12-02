@@ -10,9 +10,9 @@ import {
   type RosterRow,
 } from '@/lib/explore/rosterMatch'
 import roster from '@/lib/discover/roster.json'
+import { userAgent } from '@/lib/userAgent'
 
-const USER_AGENT =
-  'EarClefExplore/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const USER_AGENT = userAgent('EarClefExplore/0.1')
 const MAX_PARENT_HOPS = 4
 /**
  * MusicBrainz normalizes scores so the TOP hit is always 100 — the old

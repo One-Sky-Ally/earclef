@@ -4,9 +4,9 @@
  * growing pause; a final failure comes back as `unavailable`, so callers
  * can tell "MusicBrainz did not answer" apart from "no such artist".
  */
+import { userAgent } from '../userAgent'
 
-const MB_USER_AGENT =
-  'EarClefDiscover/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const MB_USER_AGENT = userAgent('EarClefDiscover/0.1')
 
 const RETRY_STATUSES = new Set([429, 502, 503, 504])
 

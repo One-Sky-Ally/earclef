@@ -19,12 +19,13 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { classifyCategory, isListArticle, placeMaps } from './lib/songsAboutPlaces.mjs'
+import { userAgent } from './lib/userAgent.mjs'
 
 const ROOT = process.cwd()
 const CACHE = join(ROOT, 'data', 'songs-about-cache')
 const WORK = join(ROOT, 'data', 'songs-about-work.json')
 mkdirSync(CACHE, { recursive: true })
-const UA = 'EarClefSongsAbout/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const UA = userAgent('EarClefSongsAbout/0.1')
 const ROOTS = ['Category:Songs about places', 'Category:Songs about the United States', 'Category:Songs about the United Kingdom']
 const MAX_DEPTH = 6
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms))

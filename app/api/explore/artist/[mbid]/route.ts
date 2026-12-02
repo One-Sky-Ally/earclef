@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server'
+import { userAgent } from '@/lib/userAgent'
 
 /**
  * One artist's CORE FACTS from MusicBrainz — the spine of the archive
@@ -16,8 +17,7 @@ import { NextResponse } from 'next/server'
  * to roughly one request a second.
  */
 
-const USER_AGENT =
-  'EarClefExplore/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const USER_AGENT = userAgent('EarClefExplore/0.1')
 const UUID =
   /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/
 const MB_TIMEOUT_MS = 8000

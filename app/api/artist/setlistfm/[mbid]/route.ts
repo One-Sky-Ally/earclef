@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server'
 import { setlistFmArtistUrl } from '@/lib/artist/setlistfm'
+import { userAgent } from '@/lib/userAgent'
 
 /**
  * The artist's own setlist.fm page, from MusicBrainz's url relations for
@@ -9,8 +10,7 @@ import { setlistFmArtistUrl } from '@/lib/artist/setlistfm'
  * way, but only a real answer is cached.
  */
 
-const USER_AGENT =
-  'EarClefExplore/0.1 (https://earclef.com; fiohmemorial@gmail.com)'
+const USER_AGENT = userAgent('EarClefExplore/0.1')
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/
 
 // Warm-process memoization; the CDN Cache-Control header does the real work.
