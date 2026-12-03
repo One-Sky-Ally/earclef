@@ -31,16 +31,43 @@
  *
  * Idempotent: a case already on record is kept, not re-moved.
  *
+ * DEC 2, 2026 ROUND (owner: "Yes, clean up the artists filed under the
+ * wrong country, like Scorpions and Van Halen under Paraguay"). The
+ * evidence is re-derived over the CURRENT pool from the local dump
+ * (scripts/audit-gapfill-crosswalk-local.mjs → --crosswalk
+ * data/gapfill-crosswalk-local-report.json), which also resolves city
+ * areas ("Denver" → US) that the Aug 25 API pass left unplaced, and
+ * covers the entries added since. Two changes to who stays:
+ *   - `reinstatedBy: dedup-rule-v3` no longer counts as a ruling. It was
+ *     the Aug 9 rule's automatic verdict (no shared release title →
+ *     "collision, keep"), never a decision about origin — it is how
+ *     Scorpions and Van Halen stayed in Paraguay.
+ *   - An entry stays in its pool, listed under `keptOnEvidence` for the
+ *     owner, when the evidence itself points the other way: MB also files
+ *     the same Discogs page in the pool country; the entry came from the
+ *     Wikidata pass (admitted on its own country evidence — the Discogs
+ *     page MB links may be a namesake's); or MB's begin area (born or
+ *     formed) is in the pool country — an emigrant like Thanh Thúy, who
+ *     recorded in Saigon before settling in California, is no misfile;
+ *     or a hand-read case in data/origin-hold-keeps.json (the Discogs
+ *     profile places them there: Lord Creator, born in San Fernando).
+ * Soviet / Yugoslav / Czechoslovak / East German areas are never
+ * "another country" for a pool inside them (class historical-area).
+ *
+ * The local report is the default evidence since Dec 2; `--crosswalk
+ * data/gapfill-crosswalk-report.json` reads the Aug 25 API report (its
+ * rows carry no begin area, so the born-or-formed check cannot apply).
  *   node scripts/hold-origin-foreign-catalog.mjs            # dry run
  *   node scripts/hold-origin-foreign-catalog.mjs --write
  *   node scripts/hold-origin-foreign-catalog.mjs --release GH|dg|639889 --because "…" --write
  */
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { byDatedThenPressed } from './lib/gapFillMerge.mjs'
+import { keptOnEvidence } from './lib/originEvidence.mjs'
 
-const CROSSWALK_PATH = 'data/gapfill-crosswalk-report.json'
 const POOL_PATH = 'lib/explore/extra-artists.json'
 const HELD_PATH = 'data/origin-held.json'
+const KEEPS_PATH = 'data/origin-hold-keeps.json'
 const RULING_FILES = [
   'data/pattern-ruling-overrides.json',
   'data/pattern-ruling-report.json',
@@ -52,6 +79,17 @@ const RULING =
   'Owner, Sep 28 2026: the gap-fill entries MusicBrainz files in another country (crosswalk audit, class ' +
   'foreign-catalog) with no ruling are moved to this held list under the origin rule, until there is evidence ' +
   'they performed or were based in the pool country. Nothing gets deleted: each record is stored whole.'
+const LATER_RULINGS = [
+  {
+    ruledOn: '2026-12-02',
+    ruling:
+      'Owner, Dec 2 2026: "Yes, clean up the artists filed under the wrong country, like Scorpions and Van Halen ' +
+      'under Paraguay." Re-derived over the current pool from the local MusicBrainz dump (city areas resolved); an ' +
+      'automatic dedup-rule-v3 reinstatement no longer keeps an entry; entries the evidence itself places in the pool ' +
+      'country (MB begin area there, MB also filing it there, or admitted by the Wikidata pass) stay and are listed ' +
+      'under keptOnEvidence.',
+  },
+]
 
 const argv = process.argv.slice(2)
 const WRITE = argv.includes('--write')
@@ -59,6 +97,9 @@ const releaseAt = argv.indexOf('--release')
 const RELEASE = releaseAt === -1 ? null : argv[releaseAt + 1]
 const becauseAt = argv.indexOf('--because')
 const BECAUSE = becauseAt === -1 ? null : argv[becauseAt + 1]
+const crosswalkAt = argv.indexOf('--crosswalk')
+const CROSSWALK_PATH = crosswalkAt === -1 ? 'data/gapfill-crosswalk-local-report.json' : argv[crosswalkAt + 1]
+const TODAY = new Date().toISOString().slice(0, 10)
 
 const readJson = (path) => JSON.parse(readFileSync(path, 'utf8'))
 const caseKey = (code, id) => `${code}|dg|${id}`
@@ -69,15 +110,30 @@ function loadHeld() {
     : { generatedAt: null, ruledOn: RULED_ON, ruling: RULING, cases: [], released: [] }
 }
 
-/** Why an entry counts as already decided, or null when nothing has. */
+/**
+ * Why an entry counts as already decided, or null when nothing has. A
+ * `reinstatedBy` flag is NOT a ruling (owner, Dec 2 2026): dedup-rule-v3
+ * wrote it automatically on every candidate it could not corroborate.
+ */
 function ruledBasis(entry, key, rulingText) {
-  if (rulingText.includes(key)) return 'ruling-files'
+  // The whole id: PY|dg|635 is not ruled because a file names PY|dg|63552.
+  if (new RegExp(`${key.replace(/[|]/g, '\\|')}(?!\\d)`).test(rulingText)) return 'ruling-files'
   if (entry.presence) return 'presence'
   if (entry.note) return 'note'
   if (entry.retainedFrom) return 'retained'
-  if (entry.reinstatedBy) return 'reinstated'
   return null
 }
+
+const mbEvidence = (rows) =>
+  rows.map((row) => ({
+    mbid: row.mbid,
+    mbName: row.mbName,
+    mbArea: row.mbArea,
+    mbAreaCountry: row.mbAreaCountry,
+    mbBeginArea: row.mbBeginArea,
+    ...(row.mbBeginAreaCountry !== undefined ? { mbBeginAreaCountry: row.mbBeginAreaCountry } : {}),
+    mbDisambiguation: row.mbDisambiguation,
+  }))
 
 function hold() {
   const crosswalk = readJson(CROSSWALK_PATH)
@@ -87,23 +143,26 @@ function hold() {
     .map((path) => readFileSync(path, 'utf8'))
     .join('\n')
   const onRecord = new Set(held.cases.map((item) => item.caseKey))
+  const handKept = new Set(existsSync(KEEPS_PATH) ? readJson(KEEPS_PATH).cases.map((item) => item.caseKey) : [])
   const released = new Set((held.released ?? []).map((item) => item.caseKey))
 
   const countries = { ...pool.countries }
   const moved = []
-  const stats = { foreignCatalogRows: 0, entries: 0, alreadyHeld: 0, notInPool: 0, released: 0, ruled: {} }
-  // One ENTRY per pool + Discogs id. A few Discogs pages link two MB
+  const kept = []
+  const stats = { foreignCatalogRows: 0, entries: 0, alreadyHeld: 0, notInPool: 0, released: 0, ruled: {}, keptOnEvidence: {} }
+  // Every row per pool + Discogs id: a few Discogs pages link two MB
   // artists (African Fiesta National / Orchestre Afrisa International),
-  // so the report can carry two rows for one entry — both are evidence.
-  const byKey = new Map()
+  // and a row filing the page in the pool country is evidence too.
+  const rowsByKey = new Map()
   for (const leak of crosswalk.leaks) {
-    if (leak.class !== 'foreign-catalog') continue
-    stats.foreignCatalogRows++
     const key = caseKey(leak.pool, leak.discogsArtistId)
-    byKey.set(key, [...(byKey.get(key) ?? []), leak])
+    rowsByKey.set(key, [...(rowsByKey.get(key) ?? []), leak])
   }
-  for (const [key, rows] of byKey) {
-    const leak = rows[0]
+  for (const [key, rows] of rowsByKey) {
+    const foreign = rows.filter((row) => row.class === 'foreign-catalog')
+    if (foreign.length === 0) continue
+    stats.foreignCatalogRows += foreign.length
+    const leak = foreign[0]
     stats.entries++
     if (onRecord.has(key)) {
       stats.alreadyHeld++
@@ -127,24 +186,25 @@ function hold() {
       stats.ruled[basis] = (stats.ruled[basis] ?? 0) + 1
       continue
     }
+    const why = keptOnEvidence(entry, rows, handKept)
+    if (why) {
+      stats.keptOnEvidence[why] = (stats.keptOnEvidence[why] ?? 0) + 1
+      kept.push({ caseKey: key, country: leak.pool, name: entry.name, why, musicbrainz: mbEvidence(rows) })
+      continue
+    }
     countries[leak.pool] = list.filter((artist) => artist !== entry)
     moved.push({
       caseKey: key,
       country: leak.pool,
       name: entry.name,
       discogsArtistId: entry.discogsArtistId,
-      reason: 'foreign-catalog-unruled',
+      reason: entry.reinstatedBy ? 'foreign-catalog-auto-reinstated' : 'foreign-catalog-unruled',
+      ruledOn: LATER_RULINGS.at(-1).ruledOn,
+      heldOn: TODAY,
       evidence: {
         source: CROSSWALK_PATH,
         method: crosswalk.method,
-        musicbrainz: rows.map((row) => ({
-          mbid: row.mbid,
-          mbName: row.mbName,
-          mbArea: row.mbArea,
-          mbAreaCountry: row.mbAreaCountry,
-          mbBeginArea: row.mbBeginArea,
-          mbDisambiguation: row.mbDisambiguation,
-        })),
+        musicbrainz: mbEvidence(foreign),
       },
       edgeNeeded: 'performed or based in the pool country',
       movedRecord: entry,
@@ -155,12 +215,16 @@ function hold() {
   for (const item of moved) byCountry[item.country] = (byCountry[item.country] ?? 0) + 1
   console.log(
     `foreign-catalog ${stats.foreignCatalogRows} rows = ${stats.entries} entries: already held ${stats.alreadyHeld}, released ${stats.released}, ` +
-      `no longer in pool ${stats.notInPool}, ruled ${JSON.stringify(stats.ruled)}, TO MOVE ${moved.length}`,
+      `no longer in pool ${stats.notInPool}, ruled ${JSON.stringify(stats.ruled)}, kept on evidence ${JSON.stringify(stats.keptOnEvidence)}, TO MOVE ${moved.length}`,
   )
   console.log(`by pool: ${JSON.stringify(Object.entries(byCountry).sort((a, b) => b[1] - a[1]))}`)
 
   if (!WRITE) {
     console.log('dry run — nothing written (add --write)')
+    return
+  }
+  if (moved.length === 0 && JSON.stringify(kept) === JSON.stringify(held.keptOnEvidence ?? [])) {
+    console.log('nothing to move and the kept list is unchanged — nothing written')
     return
   }
   const before = Object.values(pool.countries).reduce((n, list) => n + list.length, 0)
@@ -169,22 +233,29 @@ function hold() {
   if (before - after !== moved.length) {
     throw new Error(`pool shrank by ${before - after} but ${moved.length} were moved — nothing written`)
   }
+  const laterRulings = [
+    ...(held.laterRulings ?? []),
+    ...LATER_RULINGS.filter((ruling) => !(held.laterRulings ?? []).some((known) => known.ruledOn === ruling.ruledOn)),
+  ]
   writeFileSync(POOL_PATH, `${JSON.stringify({ ...pool, countries }, null, 2)}\n`)
   writeFileSync(
     HELD_PATH,
     `${JSON.stringify(
       {
-        generatedAt: new Date().toISOString().slice(0, 10),
+        generatedAt: TODAY,
         ruledOn: RULED_ON,
         ruling: RULING,
+        laterRulings,
         cases: [...held.cases, ...moved],
         released: held.released ?? [],
+        // Re-derived on every run: flagged by the crosswalk, kept on evidence.
+        keptOnEvidence: kept,
       },
       null,
       1,
     )}\n`,
   )
-  console.log(`→ ${POOL_PATH}: ${before} → ${after}\n→ ${HELD_PATH}: ${held.cases.length + moved.length} held`)
+  console.log(`→ ${POOL_PATH}: ${before} → ${after}\n→ ${HELD_PATH}: ${held.cases.length + moved.length} held, ${kept.length} kept on evidence`)
 }
 
 function release(key) {

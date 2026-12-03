@@ -73,3 +73,27 @@ test('filters reach every release of the day', () => {
   const rock = applyFilters(items, { ...DEFAULT_FILTERS, genre: 'rock', sort: 'newest' })
   assert.deepEqual(rock.map((item) => item.y), [2015, 1965])
 })
+
+// The build writes each listed day's headline counts with this helper
+// (scripts/lib/onThisDay.mjs). It must count exactly what decodeDayFile
+// hands the filters, or "N releases" and "of all N" drift apart again.
+test('the build’s headline counts are what the filters count over', async () => {
+  const { headlineCounts } = (await import('../../scripts/lib/onThisDay.mjs')) as {
+    headlineCounts: (
+      dayFile: unknown,
+      listed: readonly OnThisDayItem[],
+    ) => { total: number; byDecade: Record<string, number>; byCountry: Record<string, number> }
+  }
+  // A listed release in another country than the file says, and one the file lacks.
+  const moved: OnThisDayItem = { ...listed, c: 'US' }
+  const extra: OnThisDayItem = { ...listed, y: 1970, t: 'Only Listed', v: undefined }
+  for (const shown of [[], [listed], [moved, extra]]) {
+    const items = decodeDayFile(file, '11-22', shown)?.items ?? []
+    const counts = headlineCounts(file, shown)
+    const tally = (keyOf: (item: OnThisDayItem) => string) =>
+      items.reduce<Record<string, number>>((out, item) => ({ ...out, [keyOf(item)]: (out[keyOf(item)] ?? 0) + 1 }), {})
+    assert.equal(counts.total, items.length)
+    assert.deepEqual(counts.byDecade, tally((item) => String(Math.floor(item.y / 10) * 10)))
+    assert.deepEqual(counts.byCountry, tally((item) => item.c))
+  }
+})

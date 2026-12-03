@@ -123,3 +123,111 @@ export function selectDay(items, { perDecade }) {
     items: chosen,
   }
 }
+
+/** The key the page gives a release (lib/explore/onThisDayAll.ts releaseKey). */
+export const releaseKey = (item) => `${item.a ?? item.dg}-${item.y}-${item.t}`
+
+/**
+ * A day's headline counts over EXACTLY the releases the page's filters
+ * count once the day's file has loaded (owner, Dec 2 2026: "make the
+ * filtered counts agree with the headline numbers"). Mirrors
+ * lib/explore/onThisDayAll.ts decodeDayFile: each release of the day file
+ * once per key, a listed release in its listed form (its own country),
+ * then any listed release the file lacks. So the "N releases" line, the
+ * decade counts and the number of countries agree with "of all N" and
+ * the Year and Country menus.
+ *   dayFile: { artists: [name, country, mbid, tags][], items: [year, title, kind, artist, dg][] }
+ *   listed:  the day's listed items as the shard holds them
+ */
+export function headlineCounts(dayFile, listed) {
+  const listedByKey = new Map(listed.map((item) => [releaseKey(item), item]))
+  const used = new Set()
+  const counted = []
+  for (const [y, t, , index, dg] of dayFile.items) {
+    const artist = dayFile.artists[index]
+    if (!artist) continue
+    const [, c, mbid] = artist
+    const item = { y, t, c, ...(mbid ? { a: mbid } : {}), ...(dg ? { dg } : {}) }
+    const key = releaseKey(item)
+    if (used.has(key)) continue
+    used.add(key)
+    counted.push(listedByKey.get(key) ?? item)
+  }
+  for (const item of listed) if (!used.has(releaseKey(item))) counted.push(item)
+  return {
+    total: counted.length,
+    byDecade: tally(counted, (entry) => decadeOf(entry.y)),
+    byCountry: tally(counted, (entry) => entry.c),
+  }
+}
+
+/**
+ * Is a listed release's artist still on the site? A MusicBrainz release
+ * by its artist id (the country files); a gap-fill release by its
+ * credited Discogs id (any pool). A gap-fill release with no `ga` cannot
+ * be judged and is kept.
+ */
+export function stillOnSite(item, mbArtistIds, poolArtistIds) {
+  if (item.gapFill) return item.ga == null || poolArtistIds.has(item.ga)
+  return item.a == null || mbArtistIds.has(item.a)
+}
+
+/** The release a listed item stands for: its MusicBrainz release group or its Discogs release. */
+export const releaseIdOf = (item) => (item.gapFill ? `dg:${item.dg}` : `rg:${item.rg}`)
+
+/** A pass item as the shards list it (no month-day, no weight). */
+export const listedForm = (item) =>
+  Object.fromEntries(Object.entries(item).filter(([field]) => field !== 'md' && field !== 'w'))
+
+const sameArtist = (listed, pass) => (listed.gapFill ? pass.ga === listed.ga : pass.a === listed.a)
+
+/**
+ * One listed day brought in line with the current pass, keeping every
+ * verified video that still belongs (owner, Dec 2 2026):
+ *   - the pass has the release under the SAME artist → kept; if the
+ *     artist's country moved, the item takes the new country and place;
+ *   - the pass has it under ANOTHER artist (the listed one left the site
+ *     but a co-credit is still on it) → the pass's item, without a
+ *     video — a play check anchors on the artist;
+ *   - the pass lacks it → kept only while its artist is on the site;
+ *   - two items with one page key (artist, year, title — two release
+ *     groups of one song) → one row, the verified one first.
+ * passByRelease: releaseIdOf(item) → pass item. Returns the day's items
+ * and what changed.
+ */
+export function reconcileListedDay(items, passByRelease, isOnSite) {
+  const changes = { recountried: 0, repointed: 0, dropped: [], merged: 0 }
+  const reconciled = []
+  for (const item of items) {
+    const pass = passByRelease.get(releaseIdOf(item))
+    if (!pass) {
+      if (isOnSite(item)) reconciled.push(item)
+      else changes.dropped.push(item)
+      continue
+    }
+    if (!sameArtist(item, pass)) {
+      changes.repointed++
+      reconciled.push(listedForm(pass))
+      continue
+    }
+    if (pass.c === item.c) {
+      reconciled.push(item)
+      continue
+    }
+    changes.recountried++
+    const placeless = Object.fromEntries(Object.entries(item).filter(([field]) => field !== 'h'))
+    reconciled.push({ ...placeless, c: pass.c, ...(pass.h ? { h: pass.h } : {}) })
+  }
+  const byKey = new Map()
+  for (const item of reconciled) {
+    const key = releaseKey(item)
+    const held = byKey.get(key)
+    if (!held) byKey.set(key, item)
+    else {
+      changes.merged++
+      if (!held.v && item.v) byKey.set(key, item)
+    }
+  }
+  const kept = new Set(byKey.values())
+  return { items: reconciled.filter((item) => kept.has(item)), changes }
+}

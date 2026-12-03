@@ -1,0 +1,61 @@
+{
+ "about": "Hand-read cases the Dec 2 2026 crosswalk flagged as foreign-catalog that stay in their pool because the Discogs profile places them in the pool country (born there, based there, or a nationality claim as the Sep 7 profile-origin ruling reads one). Read by scripts/hold-origin-foreign-catalog.mjs.",
+ "cases": [
+  {
+   "caseKey": "HT|dg|3582830",
+   "country": "HT",
+   "name": "Christopher Laroche",
+   "basis": "discogs-profile",
+   "evidence": "Discogs profile: “is a Haitian singer”",
+   "readOn": "2026-12-02"
+  },
+  {
+   "caseKey": "QA|dg|11804984",
+   "country": "QA",
+   "name": "Tough Stuff",
+   "basis": "discogs-profile",
+   "evidence": "Discogs profile: “based in Doha, Qatar”",
+   "readOn": "2026-12-02"
+  },
+  {
+   "caseKey": "ML|dg|1121237",
+   "country": "ML",
+   "name": "Amkoullel",
+   "basis": "discogs-profile",
+   "evidence": "Discogs profile: “Rapper from Bamako, Mali”",
+   "readOn": "2026-12-02"
+  },
+  {
+   "caseKey": "TT|dg|310507",
+   "country": "TT",
+   "name": "Kentrick Patrick",
+   "basis": "discogs-profile",
+   "evidence": "Discogs profile: “born c.1940 in San Fernando, Trinidad and Tobago”",
+   "readOn": "2026-12-02"
+  },
+  {
+   "caseKey": "CM|dg|6427581",
+   "country": "CM",
+   "name": "Amara Touré",
+   "basis": "discogs-profile",
+   "evidence": "Discogs profile: “played in various orchestras in Senegal, Cameroon and Gabon”",
+   "readOn": "2026-12-02"
+  },
+  {
+   "caseKey": "UG|dg|7366948",
+   "country": "UG",
+   "name": "Swordman Kitala",
+   "basis": "discogs-profile",
+   "evidence": "Discogs profile: “based in Kampala, Uganda”",
+   "readOn": "2026-12-02"
+  },
+  {
+   "caseKey": "PS|dg|3151201",
+   "country": "PS",
+   "name": "فرقة العاشقين",
+   "basis": "discogs-profile",
+   "evidence": "Discogs profile: “is a Palestinian vocal group”",
+   "readOn": "2026-12-02"
+  }
+ ]
+}

@@ -2093,23 +2093,6 @@
         ]
       },
       {
-        "name": "Radek Kopel",
-        "source": "discogs",
-        "firstYear": 2022,
-        "lastYear": 2026,
-        "styles": [
-          "Noise",
-          "Harsh Noise Wall",
-          "Electronic"
-        ],
-        "releaseCount": 7,
-        "discogsArtistId": 589134,
-        "wikidataId": null,
-        "aliases": [
-          "RDKPL"
-        ]
-      },
-      {
         "name": "Rage Mob",
         "source": "discogs",
         "firstYear": 2016,
@@ -3203,21 +3186,6 @@
         "wikidataId": null
       },
       {
-        "name": "Ray Conniff",
-        "source": "discogs",
-        "firstYear": 1983,
-        "lastYear": 1983,
-        "styles": [
-          "Light Music",
-          "Pop",
-          "Easy Listening"
-        ],
-        "releaseCount": 3,
-        "discogsArtistId": 281994,
-        "wikidataId": null,
-        "reinstatedBy": "dedup-rule-v3"
-      },
-      {
         "name": "Rekarga",
         "source": "discogs",
         "firstYear": 2019,
@@ -3230,20 +3198,6 @@
         "releaseCount": 3,
         "discogsArtistId": 14689146,
         "wikidataId": null
-      },
-      {
-        "name": "Sal'm Raisov",
-        "source": "discogs",
-        "firstYear": 2015,
-        "lastYear": 2015,
-        "styles": [
-          "House",
-          "Electronic"
-        ],
-        "releaseCount": 3,
-        "discogsArtistId": 4807207,
-        "wikidataId": null,
-        "reinstatedBy": "dedup-rule-v3"
       },
       {
         "name": "Sepulchral Throne",
@@ -3286,21 +3240,6 @@
         ],
         "releaseCount": 3,
         "discogsArtistId": 8137328,
-        "wikidataId": null,
-        "reinstatedBy": "dedup-rule-v3"
-      },
-      {
-        "name": "The Honeys",
-        "source": "discogs",
-        "firstYear": 1977,
-        "lastYear": 1977,
-        "styles": [
-          "Surf",
-          "Vocal",
-          "Rock"
-        ],
-        "releaseCount": 3,
-        "discogsArtistId": 520695,
         "wikidataId": null,
         "reinstatedBy": "dedup-rule-v3"
       },
@@ -3878,20 +3817,6 @@
         "wikidataId": null
       },
       {
-        "name": "Enanitos Verdes",
-        "source": "discogs",
-        "firstYear": 1992,
-        "lastYear": 1992,
-        "styles": [
-          "Pop Rock",
-          "Rock",
-          "Pop"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 885069,
-        "wikidataId": null
-      },
-      {
         "name": "Ensamble Palito Miranda",
         "source": "discogs",
         "firstYear": 2023,
@@ -3989,21 +3914,6 @@
         "releaseCount": 2,
         "discogsArtistId": 4839900,
         "wikidataId": null
-      },
-      {
-        "name": "José Luis Rodríguez",
-        "source": "discogs",
-        "firstYear": 1983,
-        "lastYear": 1984,
-        "styles": [
-          "Vocal",
-          "Ballad",
-          "Pop"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 455765,
-        "wikidataId": null,
-        "reinstatedBy": "dedup-rule-v3"
       },
       {
         "name": "Keber",
@@ -4369,21 +4279,6 @@
         "retainedFrom": "2026-08-07"
       },
       {
-        "name": "Os Paralamas Do Sucesso",
-        "source": "discogs",
-        "firstYear": 1992,
-        "lastYear": 1995,
-        "styles": [
-          "Rock",
-          "Reggae",
-          "Latin"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 360329,
-        "wikidataId": null,
-        "reinstatedBy": "dedup-rule-v3"
-      },
-      {
         "name": "Oscar Mendoza",
         "source": "discogs",
         "firstYear": 1976,
@@ -4601,21 +4496,6 @@
         "reinstatedBy": "dedup-rule-v3"
       },
       {
-        "name": "Sepulchral Voices",
-        "source": "discogs",
-        "firstYear": 2025,
-        "lastYear": 2025,
-        "styles": [
-          "Black Metal",
-          "Thrash",
-          "Death Metal"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 4050642,
-        "wikidataId": null,
-        "reinstatedBy": "dedup-rule-v3"
-      },
-      {
         "name": "Sergio Azcona Y Los Triunfadores Del Paraguay",
         "source": "discogs",
         "firstYear": 1988,
@@ -4778,21 +4658,6 @@
         "wikidataId": null
       },
       {
-        "name": "Zeitgeist",
-        "source": "discogs",
-        "firstYear": 2010,
-        "lastYear": 2017,
-        "styles": [
-          "Gothic Metal",
-          "Rock",
-          "Industrial Metal"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 2327232,
-        "wikidataId": null,
-        "reinstatedBy": "dedup-rule-v3"
-      },
-      {
         "name": "A Prueba de Balas",
         "source": "discogs",
         "firstYear": 2012,
@@ -4819,20 +4684,6 @@
         "discogsArtistId": 6206428,
         "wikidataId": null,
         "retainedFrom": "2026-08-07"
-      },
-      {
-        "name": "Alejandro Sanz",
-        "source": "discogs",
-        "firstYear": 2001,
-        "lastYear": 2001,
-        "styles": [
-          "Nueva Trova",
-          "Latin"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 217655,
-        "wikidataId": null,
-        "reinstatedBy": "dedup-rule-v3"
       },
       {
         "name": "Alfonso González Y Su Conjunto",
@@ -5133,19 +4984,6 @@
         ]
       },
       {
-        "name": "Desangre",
-        "source": "discogs",
-        "firstYear": 2014,
-        "lastYear": 2014,
-        "styles": [
-          "Thrash",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 3772755,
-        "wikidataId": null
-      },
-      {
         "name": "Descontrolarius",
         "source": "discogs",
         "firstYear": 2015,
@@ -5375,36 +5213,6 @@
         "wikidataId": null
       },
       {
-        "name": "Enrique Iglesias",
-        "source": "discogs",
-        "firstYear": 2000,
-        "lastYear": 2000,
-        "styles": [
-          "Ballad",
-          "Romantic",
-          "Latin"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 87582,
-        "wikidataId": null,
-        "reinstatedBy": "dedup-rule-v3"
-      },
-      {
-        "name": "Eurythmics",
-        "source": "discogs",
-        "firstYear": 1991,
-        "lastYear": 1991,
-        "styles": [
-          "Pop Rock",
-          "Synth-pop",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 13911,
-        "wikidataId": null,
-        "reinstatedBy": "dedup-rule-v3"
-      },
-      {
         "name": "Eyesight",
         "source": "discogs",
         "firstYear": 2019,
@@ -5500,18 +5308,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 9838846,
-        "wikidataId": null
-      },
-      {
-        "name": "Git",
-        "source": "discogs",
-        "firstYear": 1992,
-        "lastYear": 1992,
-        "styles": [
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 2988748,
         "wikidataId": null
       },
       {
@@ -5687,18 +5483,6 @@
         "reinstatedBy": "dedup-rule-v3"
       },
       {
-        "name": "Hugo Bistolfi",
-        "source": "discogs",
-        "firstYear": 2018,
-        "lastYear": 2018,
-        "styles": [
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 2562988,
-        "wikidataId": null
-      },
-      {
         "name": "IANS",
         "source": "discogs",
         "firstYear": 2015,
@@ -5754,36 +5538,6 @@
         "wikidataId": null
       },
       {
-        "name": "Jimmy Page",
-        "source": "discogs",
-        "firstYear": 1994,
-        "lastYear": 1994,
-        "styles": [
-          "Electric Blues",
-          "Acoustic",
-          "Classic Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 180585,
-        "wikidataId": null,
-        "reinstatedBy": "dedup-rule-v3"
-      },
-      {
-        "name": "Joe Cocker",
-        "source": "discogs",
-        "firstYear": 1990,
-        "lastYear": 1990,
-        "styles": [
-          "Blues Rock",
-          "Pop Rock",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 124497,
-        "wikidataId": null,
-        "reinstatedBy": "dedup-rule-v3"
-      },
-      {
         "name": "Jorge Zelada",
         "source": "discogs",
         "firstYear": 1989,
@@ -5810,21 +5564,6 @@
         "releaseCount": 1,
         "discogsArtistId": 15307929,
         "wikidataId": null
-      },
-      {
-        "name": "José Luis Perales",
-        "source": "discogs",
-        "firstYear": 2001,
-        "lastYear": 2001,
-        "styles": [
-          "Trova",
-          "Ballad",
-          "Latin"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 314766,
-        "wikidataId": null,
-        "reinstatedBy": "dedup-rule-v3"
       },
       {
         "name": "Joshua Dietrich",
@@ -5985,21 +5724,6 @@
         "reinstatedBy": "dedup-rule-v3"
       },
       {
-        "name": "Lionel Richie",
-        "source": "discogs",
-        "firstYear": 1992,
-        "lastYear": 1992,
-        "styles": [
-          "Soul",
-          "Disco",
-          "Ballad"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 69722,
-        "wikidataId": null,
-        "reinstatedBy": "dedup-rule-v3"
-      },
-      {
         "name": "Lorenzo Perez",
         "source": "discogs",
         "firstYear": 1978,
@@ -6155,20 +5879,6 @@
         ]
       },
       {
-        "name": "Los Hobbies",
-        "source": "discogs",
-        "firstYear": 1981,
-        "lastYear": 1981,
-        "styles": [
-          "Rock",
-          "Pop"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 5888517,
-        "wikidataId": null,
-        "reinstatedBy": "dedup-rule-v3"
-      },
-      {
         "name": "Los Niños Cantores De Asunción",
         "source": "discogs",
         "firstYear": 1988,
@@ -6252,21 +5962,6 @@
         "releaseCount": 1,
         "discogsArtistId": 5273709,
         "wikidataId": null
-      },
-      {
-        "name": "María Martha Serra Lima",
-        "source": "discogs",
-        "firstYear": 1985,
-        "lastYear": 1985,
-        "styles": [
-          "Ballad",
-          "Vocal",
-          "Pop"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 3005848,
-        "wikidataId": null,
-        "reinstatedBy": "dedup-rule-v3"
       },
       {
         "name": "Mariví Vargas",
@@ -6448,20 +6143,6 @@
         "discogsArtistId": null,
         "wikidataId": null,
         "retainedFrom": "2026-08-07"
-      },
-      {
-        "name": "Nothingness",
-        "source": "discogs",
-        "firstYear": 2019,
-        "lastYear": 2019,
-        "styles": [
-          "Ambient",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 7378083,
-        "wikidataId": null,
-        "reinstatedBy": "dedup-rule-v3"
       },
       {
         "name": "Nuclear Resistance",
@@ -6709,39 +6390,6 @@
         "reinstatedBy": "dedup-rule-v3"
       },
       {
-        "name": "Peter Gabriel",
-        "source": "discogs",
-        "firstYear": 1992,
-        "lastYear": 1992,
-        "styles": [
-          "Downtempo",
-          "Art Rock",
-          "Pop Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 11136,
-        "wikidataId": null,
-        "reinstatedBy": "dedup-rule-v3"
-      },
-      {
-        "name": "Pope Francis",
-        "source": "discogs",
-        "firstYear": 2015,
-        "lastYear": 2015,
-        "styles": [
-          "Religious",
-          "Sermon",
-          "Speech"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 5247548,
-        "wikidataId": null,
-        "aliases": [
-          "Papa Francisco"
-        ],
-        "reinstatedBy": "dedup-rule-v3"
-      },
-      {
         "name": "Purahéi Soul",
         "source": "wikidata",
         "firstYear": 2014,
@@ -6856,19 +6504,6 @@
         "wikidataId": "Q7311563"
       },
       {
-        "name": "Reynaldo Jiménez",
-        "source": "discogs",
-        "firstYear": 2016,
-        "lastYear": 2016,
-        "styles": [
-          "Non-Music"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 2168509,
-        "wikidataId": null,
-        "reinstatedBy": "dedup-rule-v3"
-      },
-      {
         "name": "Rh Positivo",
         "source": "discogs",
         "firstYear": 1989,
@@ -6881,21 +6516,6 @@
         "releaseCount": 1,
         "discogsArtistId": 11552531,
         "wikidataId": null
-      },
-      {
-        "name": "Robert Plant",
-        "source": "discogs",
-        "firstYear": 1994,
-        "lastYear": 1994,
-        "styles": [
-          "Electric Blues",
-          "Acoustic",
-          "Classic Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 180586,
-        "wikidataId": null,
-        "reinstatedBy": "dedup-rule-v3"
       },
       {
         "name": "Robert_o",
@@ -6912,20 +6532,6 @@
         "wikidataId": null
       },
       {
-        "name": "Rod Stewart",
-        "source": "discogs",
-        "firstYear": 1993,
-        "lastYear": 1993,
-        "styles": [
-          "Acoustic",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 11012,
-        "wikidataId": null,
-        "reinstatedBy": "dedup-rule-v3"
-      },
-      {
         "name": "Rotten State",
         "source": "discogs",
         "firstYear": 2017,
@@ -6939,19 +6545,6 @@
         "discogsArtistId": 6651711,
         "wikidataId": null,
         "reinstatedBy": "dedup-rule-v3"
-      },
-      {
-        "name": "RRayen",
-        "source": "discogs",
-        "firstYear": 2019,
-        "lastYear": 2019,
-        "styles": [
-          "Chiptune",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 3918794,
-        "wikidataId": null
       },
       {
         "name": "Sajonia 4",
@@ -6981,21 +6574,6 @@
         "releaseCount": 1,
         "discogsArtistId": 12601337,
         "wikidataId": null
-      },
-      {
-        "name": "Scorpions",
-        "source": "discogs",
-        "firstYear": 1995,
-        "lastYear": 1995,
-        "styles": [
-          "Hard Rock",
-          "Heavy Metal",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 63552,
-        "wikidataId": null,
-        "reinstatedBy": "dedup-rule-v3"
       },
       {
         "name": "Sila Godoy",
@@ -7164,21 +6742,6 @@
         "wikidataId": null
       },
       {
-        "name": "Van Halen",
-        "source": "discogs",
-        "firstYear": 1996,
-        "lastYear": 1996,
-        "styles": [
-          "Hard Rock",
-          "Heavy Metal",
-          "Classic Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 94066,
-        "wikidataId": null,
-        "reinstatedBy": "dedup-rule-v3"
-      },
-      {
         "name": "Victor Band",
         "source": "discogs",
         "firstYear": 1950,
@@ -7225,20 +6788,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 6979685,
-        "wikidataId": null,
-        "reinstatedBy": "dedup-rule-v3"
-      },
-      {
-        "name": "Village People",
-        "source": "discogs",
-        "firstYear": 2005,
-        "lastYear": 2005,
-        "styles": [
-          "Disco",
-          "Funk / Soul"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 33196,
         "wikidataId": null,
         "reinstatedBy": "dedup-rule-v3"
       },
@@ -8732,37 +8281,6 @@
         "aliases": [
           "Orquesta Imperial Vienesa"
         ]
-      },
-      {
-        "name": "Inti Raymi",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Andean Music",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 2613760,
-        "wikidataId": null,
-        "reinstatedBy": "dedup-rule-v3"
-      },
-      {
-        "name": "Johann Strauss Jr.",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Romantic",
-          "Classical"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 1259101,
-        "wikidataId": null,
-        "aliases": [
-          "Johann Strauss"
-        ],
-        "reinstatedBy": "dedup-rule-v3"
       },
       {
         "name": "José L. Melgarejo Y Su Alegre Embajada Artística",
@@ -10369,24 +9887,6 @@
         "wikidataId": null
       },
       {
-        "name": "Los Hermanos Arriagada",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Bolero",
-          "Tango",
-          "Latin"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 2303277,
-        "wikidataId": null,
-        "aliases": [
-          "Hnos. Arriagada",
-          "Hermanos Arriagada"
-        ]
-      },
-      {
         "name": "Los Hidalgos",
         "source": "discogs",
         "firstYear": null,
@@ -11083,20 +10583,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 5324324,
-        "wikidataId": null
-      },
-      {
-        "name": "The Routers",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Instrumental",
-          "Surf",
-          "Rock & Roll"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 450676,
         "wikidataId": null
       },
       {
@@ -23201,20 +22687,6 @@
         "wikidataId": null
       },
       {
-        "name": "Slut Muncher",
-        "source": "discogs",
-        "firstYear": 2024,
-        "lastYear": 2024,
-        "styles": [
-          "Deathcore",
-          "Grindcore",
-          "Nintendocore"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 9230278,
-        "wikidataId": null
-      },
-      {
         "name": "Yonis Abdullahi",
         "source": "discogs",
         "firstYear": 1973,
@@ -26324,19 +25796,6 @@
         "wikidataId": null
       },
       {
-        "name": "Danny Serrano",
-        "source": "discogs",
-        "firstYear": 2016,
-        "lastYear": 2016,
-        "styles": [
-          "Tech House",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1589023,
-        "wikidataId": null
-      },
-      {
         "name": "Faraj",
         "source": "discogs",
         "firstYear": 2015,
@@ -26362,20 +25821,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 9098512,
-        "wikidataId": null
-      },
-      {
-        "name": "Jets To Zurich",
-        "source": "discogs",
-        "firstYear": 2011,
-        "lastYear": 2011,
-        "styles": [
-          "Alternative Rock",
-          "Grunge",
-          "Indie Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 5165971,
         "wikidataId": null
       },
       {
@@ -31167,19 +30612,6 @@
         "wikidataId": null
       },
       {
-        "name": "Vanguardist",
-        "source": "discogs",
-        "firstYear": 2021,
-        "lastYear": 2021,
-        "styles": [
-          "Tech House",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 6027445,
-        "wikidataId": null
-      },
-      {
         "name": "Freddy Will",
         "source": "wikidata",
         "firstYear": 1992,
@@ -31831,19 +31263,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 6829574,
-        "wikidataId": null
-      },
-      {
-        "name": "Diett Colaa",
-        "source": "discogs",
-        "firstYear": 2021,
-        "lastYear": 2021,
-        "styles": [
-          "Vaporwave",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 5727259,
         "wikidataId": null
       },
       {
@@ -42018,21 +41437,6 @@
         "wikidataId": null
       },
       {
-        "name": "Musique Des Gardiens De La Paix",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Brass & Military"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1787599,
-        "wikidataId": null,
-        "aliases": [
-          "Musique Des Gardiens De La Paix De Paris"
-        ]
-      },
-      {
         "name": "Mwamy Menghe",
         "source": "discogs",
         "firstYear": null,
@@ -42603,20 +42007,6 @@
         "wikidataId": null
       },
       {
-        "name": "Manila Ice",
-        "source": "discogs",
-        "firstYear": 2018,
-        "lastYear": 2021,
-        "styles": [
-          "Chiptune",
-          "Gabber",
-          "House"
-        ],
-        "releaseCount": 3,
-        "discogsArtistId": 6992540,
-        "wikidataId": null
-      },
-      {
         "name": "Rewasese Entertainment Group",
         "source": "discogs",
         "firstYear": 1991,
@@ -42907,19 +42297,6 @@
         "wikidataId": null
       },
       {
-        "name": "(青Tux)",
-        "source": "discogs",
-        "firstYear": 2022,
-        "lastYear": 2022,
-        "styles": [
-          "Dark Jazz",
-          "Jazz"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 5596628,
-        "wikidataId": null
-      },
-      {
         "name": "Ａ Ｌ Ｂ Ｅ Ｒ Ｔ マ サ ヰ ９ ５",
         "source": "discogs",
         "firstYear": 2018,
@@ -43072,33 +42449,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 8555925,
-        "wikidataId": null
-      },
-      {
-        "name": "Echo Beach",
-        "source": "discogs",
-        "firstYear": 2018,
-        "lastYear": 2018,
-        "styles": [
-          "Experimental",
-          "Vaporwave",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 5946776,
-        "wikidataId": null
-      },
-      {
-        "name": "Generaction X",
-        "source": "discogs",
-        "firstYear": 2020,
-        "lastYear": 2020,
-        "styles": [
-          "Vaporwave",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 6341124,
         "wikidataId": null
       },
       {
@@ -43880,22 +43230,6 @@
         "wikidataId": null
       },
       {
-        "name": "ヒキガエルtoadofsky",
-        "source": "discogs",
-        "firstYear": 2017,
-        "lastYear": 2017,
-        "styles": [
-          "Vaporwave",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 5163249,
-        "wikidataId": null,
-        "aliases": [
-          "toadofsky"
-        ]
-      },
-      {
         "name": "レディーフィンガー",
         "source": "discogs",
         "firstYear": 2017,
@@ -43951,19 +43285,6 @@
         "releaseCount": 0,
         "discogsArtistId": null,
         "wikidataId": "Q76792"
-      },
-      {
-        "name": "dystopian exoplanet",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Vaporwave",
-          "Electronic"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 12308935,
-        "wikidataId": null
       },
       {
         "name": "Eremonde And The Vonosalele String Band",
@@ -55075,19 +54396,6 @@
         ]
       },
       {
-        "name": "Thunderwar",
-        "source": "discogs",
-        "firstYear": 2015,
-        "lastYear": 2015,
-        "styles": [
-          "Death Metal",
-          "Rock"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 3542834,
-        "wikidataId": null
-      },
-      {
         "name": "Tibetan Institute Of Performing Arts",
         "source": "discogs",
         "firstYear": 1993,
@@ -55481,20 +54789,6 @@
         "wikidataId": null
       },
       {
-        "name": "Dáša Fon Fľaša",
-        "source": "discogs",
-        "firstYear": 2012,
-        "lastYear": 2012,
-        "styles": [
-          "Acoustic",
-          "Punk",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 2727322,
-        "wikidataId": null
-      },
-      {
         "name": "Deep Shrestha",
         "source": "discogs",
         "firstYear": 1965,
@@ -55640,23 +54934,6 @@
         "wikidataId": null
       },
       {
-        "name": "Hideki Mitsumori",
-        "source": "discogs",
-        "firstYear": 1990,
-        "lastYear": 1990,
-        "styles": [
-          "Ambient",
-          "New Age",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1241943,
-        "wikidataId": null,
-        "aliases": [
-          "光森英毅"
-        ]
-      },
-      {
         "name": "Inner Paradise",
         "source": "discogs",
         "firstYear": 2017,
@@ -55684,19 +54961,6 @@
         "aliases": [
           "J. N. Lama"
         ]
-      },
-      {
-        "name": "Jean-Philippe Rykiel",
-        "source": "discogs",
-        "firstYear": 1994,
-        "lastYear": 1994,
-        "styles": [
-          "Religious",
-          "Non-Music"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 179738,
-        "wikidataId": null
       },
       {
         "name": "John Oriniz",
@@ -55799,19 +55063,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 17424814,
-        "wikidataId": null
-      },
-      {
-        "name": "Lama Gyurme",
-        "source": "discogs",
-        "firstYear": 1994,
-        "lastYear": 1994,
-        "styles": [
-          "Religious",
-          "Non-Music"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 941417,
         "wikidataId": null
       },
       {
@@ -58801,20 +58052,6 @@
         "wikidataId": null
       },
       {
-        "name": "Dreamlogicc",
-        "source": "discogs",
-        "firstYear": 2019,
-        "lastYear": 2022,
-        "styles": [
-          "Drum n Bass",
-          "Rhythmic Noise",
-          "Techno"
-        ],
-        "releaseCount": 6,
-        "discogsArtistId": 1127844,
-        "wikidataId": null
-      },
-      {
         "name": "Odonbat & MO",
         "source": "discogs",
         "firstYear": 2017,
@@ -60048,19 +59285,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 16560008,
-        "wikidataId": null
-      },
-      {
-        "name": "K-Rad",
-        "source": "discogs",
-        "firstYear": 2020,
-        "lastYear": 2020,
-        "styles": [
-          "Techno",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 37258,
         "wikidataId": null
       },
       {
@@ -64793,19 +64017,6 @@
         ]
       },
       {
-        "name": "Sistersweet",
-        "source": "discogs",
-        "firstYear": 2023,
-        "lastYear": 2024,
-        "styles": [
-          "Progressive House",
-          "Electronic"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 8867128,
-        "wikidataId": null
-      },
-      {
         "name": "Somatilake Jayamaha",
         "source": "discogs",
         "firstYear": 1984,
@@ -64958,19 +64169,6 @@
         "releaseCount": 1,
         "discogsArtistId": 8049332,
         "wikidataId": "Q62709442"
-      },
-      {
-        "name": "Art Alien",
-        "source": "discogs",
-        "firstYear": 2019,
-        "lastYear": 2019,
-        "styles": [
-          "Psy-Trance",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 5631094,
-        "wikidataId": null
       },
       {
         "name": "Ashoka Peiris",
@@ -65657,20 +64855,6 @@
         "wikidataId": null
       },
       {
-        "name": "Juan Deminicis",
-        "source": "discogs",
-        "firstYear": 2020,
-        "lastYear": 2020,
-        "styles": [
-          "Progressive House",
-          "Minimal",
-          "Tech House"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1372316,
-        "wikidataId": null
-      },
-      {
         "name": "K. Thavamani Devi",
         "source": "discogs",
         "firstYear": 1942,
@@ -66116,19 +65300,6 @@
         "wikidataId": null
       },
       {
-        "name": "Nick Varon",
-        "source": "discogs",
-        "firstYear": 2019,
-        "lastYear": 2019,
-        "styles": [
-          "Progressive House",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 2112689,
-        "wikidataId": null
-      },
-      {
         "name": "Nihal Perera",
         "source": "discogs",
         "firstYear": 2008,
@@ -66209,19 +65380,6 @@
         "aliases": [
           "La Ceylonians"
         ]
-      },
-      {
-        "name": "Openmind",
-        "source": "discogs",
-        "firstYear": 2014,
-        "lastYear": 2014,
-        "styles": [
-          "Psy-Trance",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 3909077,
-        "wikidataId": null
       },
       {
         "name": "P.L.A & Chithra Somapala",
@@ -76660,20 +75818,6 @@
         "wikidataId": null
       },
       {
-        "name": "Maiko",
-        "source": "discogs",
-        "firstYear": 2024,
-        "lastYear": 2024,
-        "styles": [
-          "African",
-          "Singeli",
-          "Electronic"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 14565301,
-        "wikidataId": null
-      },
-      {
         "name": "Matia Kyakamara",
         "source": "discogs",
         "firstYear": 1970,
@@ -76916,20 +76060,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 6373366,
-        "wikidataId": null
-      },
-      {
-        "name": "Clube Tormenta",
-        "source": "discogs",
-        "firstYear": 2022,
-        "lastYear": 2022,
-        "styles": [
-          "Ambient",
-          "Experimental",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 11607032,
         "wikidataId": null
       },
       {
@@ -77326,19 +76456,6 @@
         "wikidataId": null
       },
       {
-        "name": "Lord Spikeheart",
-        "source": "discogs",
-        "firstYear": 2023,
-        "lastYear": 2023,
-        "styles": [
-          "Experimental",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 7832924,
-        "wikidataId": null
-      },
-      {
         "name": "Maddox",
         "source": "discogs",
         "firstYear": 2006,
@@ -77419,20 +76536,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 16300408,
-        "wikidataId": null
-      },
-      {
-        "name": "Nikita von Tiraspol",
-        "source": "discogs",
-        "firstYear": 2025,
-        "lastYear": 2025,
-        "styles": [
-          "House",
-          "Amapiano",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 5896619,
         "wikidataId": null
       },
       {
@@ -90333,23 +89436,6 @@
         "wikidataId": null
       },
       {
-        "name": "Amadou Balaké",
-        "source": "discogs",
-        "firstYear": 1975,
-        "lastYear": 1975,
-        "styles": [
-          "African",
-          "Afro-Cuban",
-          "Latin"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 627725,
-        "wikidataId": null,
-        "aliases": [
-          "Traore Amadou Dit Ballake Et Ses Dieux"
-        ]
-      },
-      {
         "name": "Ambroise Fidegnon",
         "source": "discogs",
         "firstYear": 1977,
@@ -92503,19 +91589,6 @@
         ]
       },
       {
-        "name": "Achille Johnny",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "African",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 4266717,
-        "wikidataId": null
-      },
-      {
         "name": "Adjakpon Rock Yves & L'Orchestre African Sunshine",
         "source": "discogs",
         "firstYear": null,
@@ -93477,21 +92550,6 @@
         "releaseCount": 1,
         "discogsArtistId": 6059946,
         "wikidataId": null
-      },
-      {
-        "name": "Itadi K. Bonney",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Funk / Soul"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 3364637,
-        "wikidataId": null,
-        "aliases": [
-          "Itadi"
-        ]
       },
       {
         "name": "Jackson Berry",
@@ -102346,23 +101404,6 @@
         "wikidataId": null
       },
       {
-        "name": "Pambou-Tchicaya Tchico",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Afro-Cuban",
-          "Soukous",
-          "Rumba"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 3696327,
-        "wikidataId": null,
-        "aliases": [
-          "Tchico"
-        ]
-      },
-      {
         "name": "Philippe Nko'o Nyatte",
         "source": "discogs",
         "firstYear": null,
@@ -106920,19 +105961,6 @@
         "wikidataId": null
       },
       {
-        "name": "Money Beezoe",
-        "source": "discogs",
-        "firstYear": 2020,
-        "lastYear": 2020,
-        "styles": [
-          "Trap",
-          "Hip Hop"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 10030429,
-        "wikidataId": null
-      },
-      {
         "name": "N'Diaxas Band",
         "source": "discogs",
         "firstYear": 1993,
@@ -107480,22 +106508,6 @@
         "releaseCount": 1,
         "discogsArtistId": 15877388,
         "wikidataId": null
-      },
-      {
-        "name": "Sekou Bembeya Diabate",
-        "source": "discogs",
-        "firstYear": 1997,
-        "lastYear": 1997,
-        "styles": [
-          "African",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1017937,
-        "wikidataId": null,
-        "aliases": [
-          "Sekou Diabate Bembeya"
-        ]
       },
       {
         "name": "Senemali",
@@ -109569,21 +108581,6 @@
         "releaseCount": 1,
         "discogsArtistId": 15720024,
         "wikidataId": null
-      },
-      {
-        "name": "Tata Dindin",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1135474,
-        "wikidataId": null,
-        "aliases": [
-          "Tata"
-        ]
       },
       {
         "name": "Touty Mbaye",
@@ -113050,23 +112047,6 @@
         "releaseCount": 1,
         "discogsArtistId": 6035400,
         "wikidataId": null
-      },
-      {
-        "name": "Tesfa Mariam Kidane",
-        "source": "discogs",
-        "firstYear": 1969,
-        "lastYear": 1969,
-        "styles": [
-          "African",
-          "Soul-Jazz",
-          "Rhythm & Blues"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 6034629,
-        "wikidataId": null,
-        "aliases": [
-          "Tesfamariam Kidane"
-        ]
       },
       {
         "name": "Tesfaye Belay",
@@ -118611,20 +117591,6 @@
         "wikidataId": null
       },
       {
-        "name": "Jizz",
-        "source": "discogs",
-        "firstYear": 2018,
-        "lastYear": 2018,
-        "styles": [
-          "Tech House",
-          "House",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 4924229,
-        "wikidataId": null
-      },
-      {
         "name": "Joaquin Orozco",
         "source": "discogs",
         "firstYear": 2025,
@@ -119279,19 +118245,6 @@
         "releaseCount": 0,
         "discogsArtistId": "4524008",
         "wikidataId": "Q2068562"
-      },
-      {
-        "name": "Alfredo Martínez",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Latin",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 4298804,
-        "wikidataId": null
       },
       {
         "name": "Clinton Gill",
@@ -120965,20 +119918,6 @@
         ]
       },
       {
-        "name": "Hot Rod All Stars",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Reggae",
-          "Ska",
-          "Rocksteady"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 411187,
-        "wikidataId": null
-      },
-      {
         "name": "Kali Sangeet Orchestra",
         "source": "discogs",
         "firstYear": null,
@@ -121431,20 +120370,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 6560644,
-        "wikidataId": null
-      },
-      {
-        "name": "Dropati",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Hindustani",
-          "Chutney",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1983591,
         "wikidataId": null
       },
       {
@@ -122068,20 +120993,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 7480154,
-        "wikidataId": null
-      },
-      {
-        "name": "The Gaylettes",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Soul",
-          "Reggae",
-          "Latin"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 378910,
         "wikidataId": null
       },
       {
@@ -123277,19 +122188,6 @@
         "wikidataId": null
       },
       {
-        "name": "Angel Costa",
-        "source": "discogs",
-        "firstYear": 2014,
-        "lastYear": 2014,
-        "styles": [
-          "Techno",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 250957,
-        "wikidataId": null
-      },
-      {
         "name": "Angel Isaac Chiriboga",
         "source": "discogs",
         "firstYear": 1975,
@@ -123717,19 +122615,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 6484136,
-        "wikidataId": null
-      },
-      {
-        "name": "DJ Ze Mig L",
-        "source": "discogs",
-        "firstYear": 2018,
-        "lastYear": 2018,
-        "styles": [
-          "Techno",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1894,
         "wikidataId": null
       },
       {
@@ -124686,19 +123571,6 @@
         "wikidataId": null
       },
       {
-        "name": "Monolyth",
-        "source": "discogs",
-        "firstYear": 2017,
-        "lastYear": 2017,
-        "styles": [
-          "Techno",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 5311519,
-        "wikidataId": null
-      },
-      {
         "name": "Nacida Marinakis",
         "source": "discogs",
         "firstYear": 1986,
@@ -124783,20 +123655,6 @@
         "wikidataId": null
       },
       {
-        "name": "Pedro Neira",
-        "source": "discogs",
-        "firstYear": 1989,
-        "lastYear": 1989,
-        "styles": [
-          "Ballad",
-          "Latin",
-          "Pop"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 3792341,
-        "wikidataId": null
-      },
-      {
         "name": "Pez Luna",
         "source": "discogs",
         "firstYear": 2016,
@@ -124852,19 +123710,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 13648138,
-        "wikidataId": null
-      },
-      {
-        "name": "Sandy Reyes Y Su Orquesta",
-        "source": "discogs",
-        "firstYear": 1986,
-        "lastYear": 1986,
-        "styles": [
-          "Merengue",
-          "Latin"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 4487163,
         "wikidataId": null
       },
       {
@@ -125058,19 +123903,6 @@
         "wikidataId": null
       },
       {
-        "name": "Tropicalisimo Apache",
-        "source": "discogs",
-        "firstYear": 1987,
-        "lastYear": 1987,
-        "styles": [
-          "Cumbia",
-          "Latin"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 2482622,
-        "wikidataId": null
-      },
-      {
         "name": "Urania",
         "source": "discogs",
         "firstYear": 2020,
@@ -125152,19 +123984,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 577319,
-        "wikidataId": null
-      },
-      {
-        "name": "Wganda Kenya",
-        "source": "discogs",
-        "firstYear": 1987,
-        "lastYear": 1987,
-        "styles": [
-          "Merengue",
-          "Latin"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 157217,
         "wikidataId": null
       },
       {
@@ -125406,19 +124225,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 7415901,
-        "wikidataId": null
-      },
-      {
-        "name": "Antidemon",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Death Metal",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1370100,
         "wikidataId": null
       },
       {
@@ -127405,18 +126211,6 @@
         "aliases": [
           "Jimmy Thurston And His Orchestra"
         ]
-      },
-      {
-        "name": "K.B.",
-        "source": "discogs",
-        "firstYear": 2000,
-        "lastYear": 2000,
-        "styles": [
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 276915,
-        "wikidataId": null
       },
       {
         "name": "Mickey Lester",
@@ -133533,20 +132327,6 @@
         "wikidataId": null
       },
       {
-        "name": "Is Haryanto",
-        "source": "discogs",
-        "firstYear": 1979,
-        "lastYear": 1979,
-        "styles": [
-          "Indo-Pop",
-          "Pop",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 3447292,
-        "wikidataId": null
-      },
-      {
         "name": "Iwan Rack",
         "source": "discogs",
         "firstYear": 1979,
@@ -134763,22 +133543,6 @@
         "releaseCount": 1,
         "discogsArtistId": 17424451,
         "wikidataId": null
-      },
-      {
-        "name": "Sylviane Cédia",
-        "source": "discogs",
-        "firstYear": 1974,
-        "lastYear": 1974,
-        "styles": [
-          "Latin",
-          "Funk / Soul"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1416437,
-        "wikidataId": null,
-        "aliases": [
-          "Sylvian Cedia"
-        ]
       },
       {
         "name": "T-Selection",
@@ -145605,19 +144369,6 @@
         "wikidataId": null
       },
       {
-        "name": "Los Darts",
-        "source": "discogs",
-        "firstYear": 1968,
-        "lastYear": 1968,
-        "styles": [
-          "Beat",
-          "Rock"
-        ],
-        "releaseCount": 3,
-        "discogsArtistId": 2223730,
-        "wikidataId": null
-      },
-      {
         "name": "Los Dioses De Fuego",
         "source": "discogs",
         "firstYear": 1971,
@@ -146101,20 +144852,6 @@
         ]
       },
       {
-        "name": "Mrs. Mills",
-        "source": "discogs",
-        "firstYear": 1966,
-        "lastYear": 1967,
-        "styles": [
-          "Light Music",
-          "Pop",
-          "Stage & Screen"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 566927,
-        "wikidataId": null
-      },
-      {
         "name": "Nahuatl",
         "source": "discogs",
         "firstYear": 1974,
@@ -146504,19 +145241,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 931068,
-        "wikidataId": null
-      },
-      {
-        "name": "Bo Donaldson & The Heywoods",
-        "source": "discogs",
-        "firstYear": 1974,
-        "lastYear": 1974,
-        "styles": [
-          "Pop Rock",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 510959,
         "wikidataId": null
       },
       {
@@ -146945,18 +145669,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 6561181,
-        "wikidataId": null
-      },
-      {
-        "name": "George Weldon",
-        "source": "discogs",
-        "firstYear": 1969,
-        "lastYear": 1969,
-        "styles": [
-          "Classical"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 867991,
         "wikidataId": null
       },
       {
@@ -147506,19 +146218,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 3990737,
-        "wikidataId": null
-      },
-      {
-        "name": "Los Kipus",
-        "source": "discogs",
-        "firstYear": 1964,
-        "lastYear": 1964,
-        "styles": [
-          "Música Criolla",
-          "Latin"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 3295142,
         "wikidataId": null
       },
       {
@@ -149495,18 +148194,6 @@
         "wikidataId": null
       },
       {
-        "name": "Igor Oistrach",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Classical"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 833068,
-        "wikidataId": null
-      },
-      {
         "name": "Ismania",
         "source": "discogs",
         "firstYear": null,
@@ -149992,19 +148679,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 2375247,
-        "wikidataId": null
-      },
-      {
-        "name": "Los Wawanco",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Salsa",
-          "Latin"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 510217,
         "wikidataId": null
       },
       {
@@ -152106,21 +150780,6 @@
         "wikidataId": null
       },
       {
-        "name": "فايزة أحمد",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 3507048,
-        "wikidataId": null,
-        "aliases": [
-          "فائزه احمد"
-        ]
-      },
-      {
         "name": "فرقة أنصار للفنون الشعبية",
         "source": "discogs",
         "firstYear": null,
@@ -152194,22 +150853,6 @@
         "releaseCount": 1,
         "discogsArtistId": 3160525,
         "wikidataId": null
-      },
-      {
-        "name": "فرقة ميراج",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 4012330,
-        "wikidataId": null,
-        "aliases": [
-          "Mirage",
-          "ميراج"
-        ]
       },
       {
         "name": "فرقة ناجي العلي",
@@ -153284,22 +151927,6 @@
         "releaseCount": 1,
         "discogsArtistId": 4103672,
         "wikidataId": null
-      },
-      {
-        "name": "Munma",
-        "source": "discogs",
-        "firstYear": 2013,
-        "lastYear": 2013,
-        "styles": [
-          "Hip Hop",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1814067,
-        "wikidataId": null,
-        "aliases": [
-          "مونما"
-        ]
       },
       {
         "name": "Nancy Zananiri",
@@ -154559,23 +153186,6 @@
         "aliases": [
           "حميده موسى",
           "حميدة موسى"
-        ]
-      },
-      {
-        "name": "أمين عبد القادر",
-        "source": "discogs",
-        "firstYear": 1970,
-        "lastYear": 1972,
-        "styles": [
-          "Shaabi",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 5,
-        "discogsArtistId": 3820391,
-        "wikidataId": null,
-        "aliases": [
-          "الشيخ أمين",
-          "الشيخ أمين عبد القادر"
         ]
       },
       {
@@ -157439,20 +156049,6 @@
         "wikidataId": null
       },
       {
-        "name": "Figure With Meat",
-        "source": "discogs",
-        "firstYear": 2018,
-        "lastYear": 2018,
-        "styles": [
-          "Abstract",
-          "Experimental",
-          "Sound Collage"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 4603079,
-        "wikidataId": null
-      },
-      {
         "name": "Geshtinanna",
         "source": "discogs",
         "firstYear": 2019,
@@ -157609,20 +156205,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 15821736,
-        "wikidataId": null
-      },
-      {
-        "name": "Maskinanlegg",
-        "source": "discogs",
-        "firstYear": 2017,
-        "lastYear": 2017,
-        "styles": [
-          "Experimental",
-          "Noise",
-          "Abstract"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 620635,
         "wikidataId": null
       },
       {
@@ -160791,22 +159373,6 @@
         "wikidataId": "Q12222983"
       },
       {
-        "name": "عبد المجيد عبد الله",
-        "source": "discogs",
-        "firstYear": 1991,
-        "lastYear": 1991,
-        "styles": [
-          "Khaliji",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 3123293,
-        "wikidataId": null,
-        "aliases": [
-          "عبدالمجيد عبدالله"
-        ]
-      },
-      {
         "name": "عقاب الذديدي",
         "source": "discogs",
         "firstYear": 2019,
@@ -163195,22 +161761,6 @@
         ]
       },
       {
-        "name": "فايزة أحمد",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 3507048,
-        "wikidataId": null,
-        "aliases": [
-          "فائزه احمد",
-          "فايذه احمد"
-        ]
-      },
-      {
         "name": "فتى جلاجل",
         "source": "discogs",
         "firstYear": null,
@@ -164168,23 +162718,6 @@
         ]
       },
       {
-        "name": "Nuclear Losь",
-        "source": "discogs",
-        "firstYear": 2023,
-        "lastYear": 2024,
-        "styles": [
-          "Trip Hop",
-          "Acid Jazz",
-          "Downtempo"
-        ],
-        "releaseCount": 3,
-        "discogsArtistId": 115581,
-        "wikidataId": null,
-        "aliases": [
-          "Nuclear Losb"
-        ]
-      },
-      {
         "name": "Sworn",
         "source": "discogs",
         "firstYear": 2005,
@@ -164255,20 +162788,6 @@
         ],
         "releaseCount": 3,
         "discogsArtistId": 14539435,
-        "wikidataId": null
-      },
-      {
-        "name": "Adiss Harmandian",
-        "source": "discogs",
-        "firstYear": 2025,
-        "lastYear": 2025,
-        "styles": [
-          "African",
-          "Ambient House",
-          "Deep House"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 3412161,
         "wikidataId": null
       },
       {
@@ -164939,19 +163458,6 @@
         "wikidataId": null
       },
       {
-        "name": "Bynomic",
-        "source": "discogs",
-        "firstYear": 2019,
-        "lastYear": 2019,
-        "styles": [
-          "Progressive House",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 6787711,
-        "wikidataId": null
-      },
-      {
         "name": "CEPH",
         "source": "discogs",
         "firstYear": 2026,
@@ -165122,19 +163628,6 @@
         "wikidataId": null
       },
       {
-        "name": "Dylan Deck",
-        "source": "discogs",
-        "firstYear": 2020,
-        "lastYear": 2020,
-        "styles": [
-          "Progressive House",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 5226876,
-        "wikidataId": null
-      },
-      {
         "name": "Edgar Gyanjumyan",
         "source": "discogs",
         "firstYear": 2004,
@@ -165277,20 +163770,6 @@
         "wikidataId": null
       },
       {
-        "name": "Gutenn",
-        "source": "discogs",
-        "firstYear": 2019,
-        "lastYear": 2019,
-        "styles": [
-          "Progressive House",
-          "Tech House",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 6495966,
-        "wikidataId": null
-      },
-      {
         "name": "Haik Shaqaryan",
         "source": "discogs",
         "firstYear": 2019,
@@ -165402,19 +163881,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 1293534,
-        "wikidataId": null
-      },
-      {
-        "name": "Hedström & Pflug",
-        "source": "discogs",
-        "firstYear": 2021,
-        "lastYear": 2021,
-        "styles": [
-          "Techno",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 9699919,
         "wikidataId": null
       },
       {
@@ -165712,19 +164178,6 @@
         ]
       },
       {
-        "name": "Mischa Meyer",
-        "source": "discogs",
-        "firstYear": 2019,
-        "lastYear": 2019,
-        "styles": [
-          "Romantic",
-          "Classical"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 5512484,
-        "wikidataId": null
-      },
-      {
         "name": "Mister X",
         "source": "discogs",
         "firstYear": 2004,
@@ -165759,19 +164212,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 6515274,
-        "wikidataId": null
-      },
-      {
-        "name": "Nicolas Leonelli",
-        "source": "discogs",
-        "firstYear": 2025,
-        "lastYear": 2025,
-        "styles": [
-          "Progressive House",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 7468964,
         "wikidataId": null
       },
       {
@@ -166100,20 +164540,6 @@
         "wikidataId": null
       },
       {
-        "name": "SevenEver",
-        "source": "discogs",
-        "firstYear": 2020,
-        "lastYear": 2020,
-        "styles": [
-          "Progressive House",
-          "Deep House",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 2651666,
-        "wikidataId": null
-      },
-      {
         "name": "Simon Dolmazyan",
         "source": "discogs",
         "firstYear": 2019,
@@ -166138,32 +164564,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 4302074,
-        "wikidataId": null
-      },
-      {
-        "name": "Sistersweet",
-        "source": "discogs",
-        "firstYear": 2025,
-        "lastYear": 2025,
-        "styles": [
-          "Progressive House",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 8867128,
-        "wikidataId": null
-      },
-      {
-        "name": "Sontraud Speidel",
-        "source": "discogs",
-        "firstYear": 2019,
-        "lastYear": 2019,
-        "styles": [
-          "Romantic",
-          "Classical"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 3620818,
         "wikidataId": null
       },
       {
@@ -171582,20 +169982,6 @@
         "wikidataId": null
       },
       {
-        "name": "Bovea Y Sus Vallenatos",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Vallenato",
-          "Merengue",
-          "Latin"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 2312994,
-        "wikidataId": null
-      },
-      {
         "name": "Forbidden Saints",
         "source": "discogs",
         "firstYear": null,
@@ -172893,26 +171279,6 @@
         "releaseCount": 10,
         "discogsArtistId": 4035873,
         "wikidataId": null,
-        "pressedAs": [
-          "USSR · Tashkent plant"
-        ]
-      },
-      {
-        "name": "Яшлик",
-        "source": "discogs",
-        "firstYear": 1976,
-        "lastYear": 2025,
-        "styles": [
-          "Folk Rock",
-          "Prog Rock",
-          "Psychedelic"
-        ],
-        "releaseCount": 10,
-        "discogsArtistId": 4773795,
-        "wikidataId": null,
-        "aliases": [
-          "Yashlik"
-        ],
         "pressedAs": [
           "USSR · Tashkent plant"
         ]
@@ -176565,19 +174931,6 @@
         "wikidataId": null
       },
       {
-        "name": "Carlos Casas",
-        "source": "discogs",
-        "firstYear": 2021,
-        "lastYear": 2021,
-        "styles": [
-          "Field Recording",
-          "Non-Music"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1022966,
-        "wikidataId": null
-      },
-      {
         "name": "Catpain",
         "source": "discogs",
         "firstYear": 2017,
@@ -178463,23 +176816,6 @@
         "releaseCount": 1,
         "discogsArtistId": 7031259,
         "wikidataId": null
-      },
-      {
-        "name": "Vla-D",
-        "source": "discogs",
-        "firstYear": 2017,
-        "lastYear": 2017,
-        "styles": [
-          "Trance",
-          "Progressive Trance",
-          "Psy-Trance"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 2617530,
-        "wikidataId": null,
-        "aliases": [
-          "Vlad"
-        ]
       },
       {
         "name": "Vladimir Badirov",
@@ -181238,20 +179574,6 @@
         "wikidataId": "Q462676"
       },
       {
-        "name": "Adelina Ismajli",
-        "source": "discogs",
-        "firstYear": 2000,
-        "lastYear": 2008,
-        "styles": [
-          "Hip Hop",
-          "Pop",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 5,
-        "discogsArtistId": 1068116,
-        "wikidataId": null
-      },
-      {
         "name": "Anila Bakiasi",
         "source": "discogs",
         "firstYear": 2010,
@@ -181806,19 +180128,6 @@
         "wikidataId": null
       },
       {
-        "name": "Adoo",
-        "source": "discogs",
-        "firstYear": 2011,
-        "lastYear": 2012,
-        "styles": [
-          "Tech House",
-          "Electronic"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 2067074,
-        "wikidataId": null
-      },
-      {
         "name": "Ähkrthääghthùvbrë",
         "source": "discogs",
         "firstYear": 2021,
@@ -182051,19 +180360,6 @@
         ],
         "releaseCount": 2,
         "discogsArtistId": 17472538,
-        "wikidataId": null
-      },
-      {
-        "name": "Goncalo M",
-        "source": "discogs",
-        "firstYear": 2007,
-        "lastYear": 2008,
-        "styles": [
-          "Techno",
-          "Electronic"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 830693,
         "wikidataId": null
       },
       {
@@ -182688,32 +180984,6 @@
         "wikidataId": null
       },
       {
-        "name": "Alexander Fog",
-        "source": "discogs",
-        "firstYear": 2011,
-        "lastYear": 2011,
-        "styles": [
-          "Tech House",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 2110192,
-        "wikidataId": null
-      },
-      {
-        "name": "Aman Anand",
-        "source": "discogs",
-        "firstYear": 2024,
-        "lastYear": 2024,
-        "styles": [
-          "Progressive House",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 3750039,
-        "wikidataId": null
-      },
-      {
         "name": "Andi Cani",
         "source": "discogs",
         "firstYear": 2013,
@@ -182998,20 +181268,6 @@
         "wikidataId": null
       },
       {
-        "name": "Brian Cid",
-        "source": "discogs",
-        "firstYear": 2014,
-        "lastYear": 2014,
-        "styles": [
-          "Progressive House",
-          "Tech House",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 2920519,
-        "wikidataId": null
-      },
-      {
         "name": "Bujar Mersini",
         "source": "discogs",
         "firstYear": 1993,
@@ -183051,19 +181307,6 @@
         "wikidataId": null
       },
       {
-        "name": "CCO",
-        "source": "discogs",
-        "firstYear": 2010,
-        "lastYear": 2010,
-        "styles": [
-          "House",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 2282748,
-        "wikidataId": null
-      },
-      {
         "name": "Centaur",
         "source": "discogs",
         "firstYear": 1995,
@@ -183074,19 +181317,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 13089402,
-        "wikidataId": null
-      },
-      {
-        "name": "Chappell",
-        "source": "discogs",
-        "firstYear": 2011,
-        "lastYear": 2011,
-        "styles": [
-          "House",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 751609,
         "wikidataId": null
       },
       {
@@ -183170,20 +181400,6 @@
         "wikidataId": null
       },
       {
-        "name": "Cutout",
-        "source": "discogs",
-        "firstYear": 2011,
-        "lastYear": 2011,
-        "styles": [
-          "Techno",
-          "Industrial",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1782982,
-        "wikidataId": null
-      },
-      {
         "name": "Dafina Zeqiri",
         "source": "discogs",
         "firstYear": 2019,
@@ -183262,20 +181478,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 3112019,
-        "wikidataId": null
-      },
-      {
-        "name": "DDei&Estate",
-        "source": "discogs",
-        "firstYear": 2013,
-        "lastYear": 2013,
-        "styles": [
-          "Electro",
-          "House",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 3022008,
         "wikidataId": null
       },
       {
@@ -183481,20 +181683,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 7279586,
-        "wikidataId": null
-      },
-      {
-        "name": "Dunkelheit",
-        "source": "discogs",
-        "firstYear": 2020,
-        "lastYear": 2020,
-        "styles": [
-          "Black Metal",
-          "Symphonic Metal",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 3211101,
         "wikidataId": null
       },
       {
@@ -183866,19 +182054,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 6498332,
-        "wikidataId": null
-      },
-      {
-        "name": "Greg Kobe",
-        "source": "discogs",
-        "firstYear": 2007,
-        "lastYear": 2007,
-        "styles": [
-          "Techno",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 368081,
         "wikidataId": null
       },
       {
@@ -184388,19 +182563,6 @@
         "note": "Owner ruling Aug 11 2026 (pattern a, metropole-residence): keep — origin/citizenship in pool country; MB a5528b8d-6524-4af9-aec1-b7eee86193f9 area=Kosovo recorded as residence-not-origin."
       },
       {
-        "name": "Lindsey Herbert",
-        "source": "discogs",
-        "firstYear": 2025,
-        "lastYear": 2025,
-        "styles": [
-          "Techno",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 7419652,
-        "wikidataId": null
-      },
-      {
         "name": "Liri Rasha",
         "source": "discogs",
         "firstYear": 1992,
@@ -184654,20 +182816,6 @@
         "releaseCount": 1,
         "discogsArtistId": 3624467,
         "wikidataId": "Q6817609"
-      },
-      {
-        "name": "Michael Lepond",
-        "source": "discogs",
-        "firstYear": 2022,
-        "lastYear": 2022,
-        "styles": [
-          "Doom Metal",
-          "Progressive Metal",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 541917,
-        "wikidataId": null
       },
       {
         "name": "Mickey & Vicky",
@@ -185692,19 +183840,6 @@
         "wikidataId": null
       },
       {
-        "name": "Tomy Montana",
-        "source": "discogs",
-        "firstYear": 2012,
-        "lastYear": 2012,
-        "styles": [
-          "House",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 2322342,
-        "wikidataId": null
-      },
-      {
         "name": "Tony Demoet",
         "source": "discogs",
         "firstYear": 2010,
@@ -185820,19 +183955,6 @@
         "releaseCount": 1,
         "discogsArtistId": 17224990,
         "wikidataId": "Q13047386"
-      },
-      {
-        "name": "Vekh",
-        "source": "discogs",
-        "firstYear": 2025,
-        "lastYear": 2025,
-        "styles": [
-          "Techno",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 10957553,
-        "wikidataId": null
       },
       {
         "name": "Verwesung",
@@ -185951,20 +184073,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 7404943,
-        "wikidataId": null
-      },
-      {
-        "name": "Wla Garcia",
-        "source": "discogs",
-        "firstYear": 2007,
-        "lastYear": 2007,
-        "styles": [
-          "Techno",
-          "Minimal Techno",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1523,
         "wikidataId": null
       },
       {
@@ -190102,20 +188210,6 @@
         "wikidataId": null
       },
       {
-        "name": "Maryn",
-        "source": "discogs",
-        "firstYear": 2022,
-        "lastYear": 2025,
-        "styles": [
-          "Progressive House",
-          "Electronic",
-          "Trance"
-        ],
-        "releaseCount": 3,
-        "discogsArtistId": 209619,
-        "wikidataId": null
-      },
-      {
         "name": "Maurya Sevak",
         "source": "discogs",
         "firstYear": 2025,
@@ -190195,20 +188289,6 @@
         ],
         "releaseCount": 3,
         "discogsArtistId": 6470160,
-        "wikidataId": null
-      },
-      {
-        "name": "TEKNO",
-        "source": "discogs",
-        "firstYear": 2022,
-        "lastYear": 2023,
-        "styles": [
-          "Trance",
-          "Electronic",
-          "Progressive Trance"
-        ],
-        "releaseCount": 3,
-        "discogsArtistId": 2692280,
         "wikidataId": null
       },
       {
@@ -190305,20 +188385,6 @@
         "wikidataId": null
       },
       {
-        "name": "Alexey Union",
-        "source": "discogs",
-        "firstYear": 2015,
-        "lastYear": 2017,
-        "styles": [
-          "Deep House",
-          "Electronic",
-          "Tech House"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 3732228,
-        "wikidataId": null
-      },
-      {
         "name": "Alister Flint",
         "source": "discogs",
         "firstYear": 2011,
@@ -190346,19 +188412,6 @@
         "wikidataId": null
       },
       {
-        "name": "Amin Salmee",
-        "source": "discogs",
-        "firstYear": 2021,
-        "lastYear": 2023,
-        "styles": [
-          "Progressive Trance",
-          "Electronic"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 7610024,
-        "wikidataId": null
-      },
-      {
         "name": "Ansamblul vocal \"Prometeu\"",
         "source": "discogs",
         "firstYear": 2004,
@@ -190370,20 +188423,6 @@
         ],
         "releaseCount": 2,
         "discogsArtistId": 7621353,
-        "wikidataId": null
-      },
-      {
-        "name": "Aphotic Starfield",
-        "source": "discogs",
-        "firstYear": 2011,
-        "lastYear": 2012,
-        "styles": [
-          "Experimental",
-          "Ambient",
-          "Electronic"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 2593986,
         "wikidataId": null
       },
       {
@@ -190638,19 +188677,6 @@
         "wikidataId": null
       },
       {
-        "name": "Haikal Ahmad",
-        "source": "discogs",
-        "firstYear": 2021,
-        "lastYear": 2021,
-        "styles": [
-          "Trance",
-          "Electronic"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 6708088,
-        "wikidataId": null
-      },
-      {
         "name": "Harshil Kamdar",
         "source": "discogs",
         "firstYear": 2023,
@@ -190811,20 +188837,6 @@
         "wikidataId": null
       },
       {
-        "name": "Maurice Giovannini",
-        "source": "discogs",
-        "firstYear": 2016,
-        "lastYear": 2017,
-        "styles": [
-          "Deep House",
-          "Minimal Techno",
-          "Electronic"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 4285370,
-        "wikidataId": null
-      },
-      {
         "name": "Mofasa",
         "source": "discogs",
         "firstYear": 2021,
@@ -190876,19 +188888,6 @@
         ],
         "releaseCount": 2,
         "discogsArtistId": 7715522,
-        "wikidataId": null
-      },
-      {
-        "name": "Nash",
-        "source": "discogs",
-        "firstYear": 2022,
-        "lastYear": 2022,
-        "styles": [
-          "Trance",
-          "Electronic"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 6505973,
         "wikidataId": null
       },
       {
@@ -190972,32 +188971,6 @@
         ],
         "releaseCount": 2,
         "discogsArtistId": 15038810,
-        "wikidataId": null
-      },
-      {
-        "name": "Onichomp",
-        "source": "discogs",
-        "firstYear": 2012,
-        "lastYear": 2012,
-        "styles": [
-          "Dark Ambient",
-          "Electronic"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 3126632,
-        "wikidataId": null
-      },
-      {
-        "name": "Ozgun",
-        "source": "discogs",
-        "firstYear": 2025,
-        "lastYear": 2025,
-        "styles": [
-          "Techno",
-          "Electronic"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 5913002,
         "wikidataId": null
       },
       {
@@ -191116,19 +189089,6 @@
         "presence": "archive"
       },
       {
-        "name": "Sean Ryan",
-        "source": "discogs",
-        "firstYear": 2021,
-        "lastYear": 2021,
-        "styles": [
-          "Progressive Trance",
-          "Electronic"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 1656334,
-        "wikidataId": null
-      },
-      {
         "name": "Seb Hennig",
         "source": "discogs",
         "firstYear": 2025,
@@ -191227,20 +189187,6 @@
         "wikidataId": null
       },
       {
-        "name": "Téa Petrovic",
-        "source": "discogs",
-        "firstYear": 2024,
-        "lastYear": 2025,
-        "styles": [
-          "Progressive Trance",
-          "Electronic",
-          "Trance"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 4993953,
-        "wikidataId": null
-      },
-      {
         "name": "Tharmis Orchestra",
         "source": "discogs",
         "firstYear": 2020,
@@ -191268,20 +189214,6 @@
         "aliases": [
           "Protocols"
         ]
-      },
-      {
-        "name": "Titus1",
-        "source": "discogs",
-        "firstYear": 2024,
-        "lastYear": 2025,
-        "styles": [
-          "Techno",
-          "Progressive House",
-          "Electronic"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 913883,
-        "wikidataId": null
       },
       {
         "name": "TRE",
@@ -191847,20 +189779,6 @@
         "wikidataId": null
       },
       {
-        "name": "Attila Syah",
-        "source": "discogs",
-        "firstYear": 2021,
-        "lastYear": 2021,
-        "styles": [
-          "Trance",
-          "Progressive Trance",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 4081542,
-        "wikidataId": null
-      },
-      {
         "name": "Autophagocytosis",
         "source": "discogs",
         "firstYear": 2024,
@@ -191978,19 +189896,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 8723917,
-        "wikidataId": null
-      },
-      {
-        "name": "Boris Foong",
-        "source": "discogs",
-        "firstYear": 2022,
-        "lastYear": 2022,
-        "styles": [
-          "Trance",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 6614734,
         "wikidataId": null
       },
       {
@@ -192179,19 +190084,6 @@
         "wikidataId": null
       },
       {
-        "name": "Daijo",
-        "source": "discogs",
-        "firstYear": 2025,
-        "lastYear": 2025,
-        "styles": [
-          "Progressive Trance",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 6741896,
-        "wikidataId": null
-      },
-      {
         "name": "Dan Alexandrov",
         "source": "discogs",
         "firstYear": 2025,
@@ -192315,33 +190207,6 @@
         "wikidataId": null
       },
       {
-        "name": "Den Kayo",
-        "source": "discogs",
-        "firstYear": 2024,
-        "lastYear": 2024,
-        "styles": [
-          "Progressive House",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 13935052,
-        "wikidataId": null
-      },
-      {
-        "name": "Denisa",
-        "source": "discogs",
-        "firstYear": 2008,
-        "lastYear": 2008,
-        "styles": [
-          "Romani",
-          "Europop",
-          "Ballad"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 620502,
-        "wikidataId": null
-      },
-      {
         "name": "DI Sepia",
         "source": "discogs",
         "firstYear": 2011,
@@ -192416,20 +190281,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 10890265,
-        "wikidataId": null
-      },
-      {
-        "name": "Dustin Husain",
-        "source": "discogs",
-        "firstYear": 2024,
-        "lastYear": 2024,
-        "styles": [
-          "Eurodance",
-          "Trance",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 5960240,
         "wikidataId": null
       },
       {
@@ -192541,19 +190392,6 @@
         "wikidataId": null
       },
       {
-        "name": "Enveak",
-        "source": "discogs",
-        "firstYear": 2025,
-        "lastYear": 2025,
-        "styles": [
-          "Techno",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 13007703,
-        "wikidataId": null
-      },
-      {
         "name": "Enzo Leep",
         "source": "discogs",
         "firstYear": 2016,
@@ -192645,20 +190483,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 11594795,
-        "wikidataId": null
-      },
-      {
-        "name": "Flavigula",
-        "source": "discogs",
-        "firstYear": 2019,
-        "lastYear": 2019,
-        "styles": [
-          "Ambient",
-          "Experimental",
-          "Drone"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 5855785,
         "wikidataId": null
       },
       {
@@ -192951,19 +190775,6 @@
         "wikidataId": null
       },
       {
-        "name": "INViDA",
-        "source": "discogs",
-        "firstYear": 2024,
-        "lastYear": 2024,
-        "styles": [
-          "Progressive House",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 11141234,
-        "wikidataId": null
-      },
-      {
         "name": "Jaime Deraz",
         "source": "discogs",
         "firstYear": 2022,
@@ -192974,19 +190785,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 7097661,
-        "wikidataId": null
-      },
-      {
-        "name": "Jaki Nelson",
-        "source": "discogs",
-        "firstYear": 2025,
-        "lastYear": 2025,
-        "styles": [
-          "Trance",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 6597831,
         "wikidataId": null
       },
       {
@@ -193014,19 +190812,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 3977093,
-        "wikidataId": null
-      },
-      {
-        "name": "Jeef B",
-        "source": "discogs",
-        "firstYear": 2025,
-        "lastYear": 2025,
-        "styles": [
-          "Trance",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 4150060,
         "wikidataId": null
       },
       {
@@ -193336,19 +191121,6 @@
         "wikidataId": null
       },
       {
-        "name": "LightControl",
-        "source": "discogs",
-        "firstYear": 2025,
-        "lastYear": 2025,
-        "styles": [
-          "Progressive Trance",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 6272267,
-        "wikidataId": null
-      },
-      {
         "name": "LV's Klan",
         "source": "discogs",
         "firstYear": 2003,
@@ -193442,20 +191214,6 @@
         "aliases": [
           "Maria Sarabaș"
         ]
-      },
-      {
-        "name": "Mark Roma",
-        "source": "discogs",
-        "firstYear": 2025,
-        "lastYear": 2025,
-        "styles": [
-          "Techno",
-          "Progressive Trance",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 8133210,
-        "wikidataId": null
       },
       {
         "name": "Markus Lawyer",
@@ -193937,34 +191695,6 @@
         "wikidataId": "Q26925611"
       },
       {
-        "name": "Omar El Abd",
-        "source": "discogs",
-        "firstYear": 2016,
-        "lastYear": 2016,
-        "styles": [
-          "Ambient",
-          "Noise",
-          "Glitch"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 4911775,
-        "wikidataId": null
-      },
-      {
-        "name": "Omrr",
-        "source": "discogs",
-        "firstYear": 2016,
-        "lastYear": 2016,
-        "styles": [
-          "Ambient",
-          "Noise",
-          "Glitch"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 4922256,
-        "wikidataId": null
-      },
-      {
         "name": "Operator",
         "source": "discogs",
         "firstYear": 2012,
@@ -194014,19 +191744,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 6045617,
-        "wikidataId": null
-      },
-      {
-        "name": "Orrorin Daydream",
-        "source": "discogs",
-        "firstYear": 2014,
-        "lastYear": 2014,
-        "styles": [
-          "Ambient",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 4253596,
         "wikidataId": null
       },
       {
@@ -194247,20 +191964,6 @@
         "wikidataId": null
       },
       {
-        "name": "ro_mo",
-        "source": "discogs",
-        "firstYear": 2019,
-        "lastYear": 2019,
-        "styles": [
-          "Deep Techno",
-          "Dub Techno",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 8273233,
-        "wikidataId": null
-      },
-      {
         "name": "Robbie Rosen",
         "source": "discogs",
         "firstYear": 2021,
@@ -194271,19 +191974,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 4961624,
-        "wikidataId": null
-      },
-      {
-        "name": "Robert G. Rough",
-        "source": "discogs",
-        "firstYear": 2016,
-        "lastYear": 2016,
-        "styles": [
-          "Ambient",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 4772504,
         "wikidataId": null
       },
       {
@@ -194474,22 +192164,6 @@
         "wikidataId": null
       },
       {
-        "name": "Sișu Tudor",
-        "source": "discogs",
-        "firstYear": 2000,
-        "lastYear": 2000,
-        "styles": [
-          "Thug Rap",
-          "Hip Hop"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 7002840,
-        "wikidataId": null,
-        "aliases": [
-          "Sișu"
-        ]
-      },
-      {
         "name": "Smyn-T",
         "source": "discogs",
         "firstYear": 2025,
@@ -194500,19 +192174,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 15688245,
-        "wikidataId": null
-      },
-      {
-        "name": "Sobria Ebrietas",
-        "source": "discogs",
-        "firstYear": 2014,
-        "lastYear": 2014,
-        "styles": [
-          "Ambient",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 110074,
         "wikidataId": null
       },
       {
@@ -194553,19 +192214,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 3876731,
-        "wikidataId": null
-      },
-      {
-        "name": "Sourcee",
-        "source": "discogs",
-        "firstYear": 2023,
-        "lastYear": 2023,
-        "styles": [
-          "Progressive House",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1993628,
         "wikidataId": null
       },
       {
@@ -194770,19 +192418,6 @@
         "wikidataId": null
       },
       {
-        "name": "TwoDB",
-        "source": "discogs",
-        "firstYear": 2025,
-        "lastYear": 2025,
-        "styles": [
-          "Progressive House",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 7258741,
-        "wikidataId": null
-      },
-      {
         "name": "Unda Comună",
         "source": "discogs",
         "firstYear": 2004,
@@ -194957,23 +192592,6 @@
         "wikidataId": null
       },
       {
-        "name": "Walt Thisney",
-        "source": "discogs",
-        "firstYear": 2019,
-        "lastYear": 2019,
-        "styles": [
-          "Ambient",
-          "Experimental",
-          "Drone"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 3889332,
-        "wikidataId": null,
-        "aliases": [
-          "Whalt Thisney"
-        ]
-      },
-      {
         "name": "Watt:Silla",
         "source": "discogs",
         "firstYear": 2024,
@@ -194984,19 +192602,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 11468072,
-        "wikidataId": null
-      },
-      {
-        "name": "Waves_On_Waves",
-        "source": "discogs",
-        "firstYear": 2024,
-        "lastYear": 2024,
-        "styles": [
-          "Trance",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 9280444,
         "wikidataId": null
       },
       {
@@ -196476,19 +194081,6 @@
         "wikidataId": null
       },
       {
-        "name": "Monoline",
-        "source": "discogs",
-        "firstYear": 2011,
-        "lastYear": 2014,
-        "styles": [
-          "Techno",
-          "Electronic"
-        ],
-        "releaseCount": 3,
-        "discogsArtistId": 2291673,
-        "wikidataId": null
-      },
-      {
         "name": "Por-No",
         "source": "discogs",
         "firstYear": 2004,
@@ -196517,19 +194109,6 @@
         "wikidataId": null
       },
       {
-        "name": "Ricky Cross",
-        "source": "discogs",
-        "firstYear": 2017,
-        "lastYear": 2021,
-        "styles": [
-          "Techno",
-          "Electronic"
-        ],
-        "releaseCount": 3,
-        "discogsArtistId": 5297096,
-        "wikidataId": null
-      },
-      {
         "name": "Rolando Vallice",
         "source": "discogs",
         "firstYear": 2011,
@@ -196541,22 +194120,6 @@
         "releaseCount": 3,
         "discogsArtistId": 2259051,
         "wikidataId": null
-      },
-      {
-        "name": "Aerodrömme",
-        "source": "discogs",
-        "firstYear": 2016,
-        "lastYear": 2018,
-        "styles": [
-          "Techno",
-          "Electronic"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 1392420,
-        "wikidataId": null,
-        "aliases": [
-          "Aerodroemme"
-        ]
       },
       {
         "name": "Alavux",
@@ -196729,19 +194292,6 @@
         "wikidataId": null
       },
       {
-        "name": "Marco Asoleda",
-        "source": "discogs",
-        "firstYear": 2014,
-        "lastYear": 2015,
-        "styles": [
-          "Techno",
-          "Electronic"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 433176,
-        "wikidataId": null
-      },
-      {
         "name": "Mihrije Braha",
         "source": "discogs",
         "firstYear": 1998,
@@ -196822,19 +194372,6 @@
         "wikidataId": null
       },
       {
-        "name": "Ronan Teague",
-        "source": "discogs",
-        "firstYear": 2013,
-        "lastYear": 2015,
-        "styles": [
-          "Techno",
-          "Electronic"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 2709268,
-        "wikidataId": null
-      },
-      {
         "name": "Single Cell",
         "source": "discogs",
         "firstYear": 2013,
@@ -196872,19 +194409,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 1568360,
-        "wikidataId": null
-      },
-      {
-        "name": "Ana Rs",
-        "source": "discogs",
-        "firstYear": 2021,
-        "lastYear": 2021,
-        "styles": [
-          "Techno",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 5684494,
         "wikidataId": null
       },
       {
@@ -197309,19 +194833,6 @@
         ]
       },
       {
-        "name": "Energun",
-        "source": "discogs",
-        "firstYear": 2013,
-        "lastYear": 2013,
-        "styles": [
-          "Techno",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1964829,
-        "wikidataId": null
-      },
-      {
         "name": "ErgeNR",
         "source": "discogs",
         "firstYear": 2003,
@@ -197425,19 +194936,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 1398964,
-        "wikidataId": null
-      },
-      {
-        "name": "Ganez The Terrible",
-        "source": "discogs",
-        "firstYear": 2006,
-        "lastYear": 2006,
-        "styles": [
-          "Techno",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 258770,
         "wikidataId": null
       },
       {
@@ -197887,19 +195385,6 @@
         "wikidataId": null
       },
       {
-        "name": "Modular Phaze",
-        "source": "discogs",
-        "firstYear": 2016,
-        "lastYear": 2016,
-        "styles": [
-          "Techno",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 4829794,
-        "wikidataId": null
-      },
-      {
         "name": "Motron",
         "source": "discogs",
         "firstYear": 2014,
@@ -198007,19 +195492,6 @@
         "wikidataId": null
       },
       {
-        "name": "Oruam Zior",
-        "source": "discogs",
-        "firstYear": 2018,
-        "lastYear": 2018,
-        "styles": [
-          "Techno",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 5382028,
-        "wikidataId": null
-      },
-      {
         "name": "Out Noise",
         "source": "discogs",
         "firstYear": 2015,
@@ -198124,19 +195596,6 @@
         "wikidataId": null
       },
       {
-        "name": "Primal Beat",
-        "source": "discogs",
-        "firstYear": 2013,
-        "lastYear": 2013,
-        "styles": [
-          "Techno",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 3630515,
-        "wikidataId": null
-      },
-      {
         "name": "Pucet",
         "source": "discogs",
         "firstYear": 2014,
@@ -198147,19 +195606,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 1636230,
-        "wikidataId": null
-      },
-      {
-        "name": "Pushmann",
-        "source": "discogs",
-        "firstYear": 2017,
-        "lastYear": 2017,
-        "styles": [
-          "Techno",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 5051316,
         "wikidataId": null
       },
       {
@@ -198278,19 +195724,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 1322662,
-        "wikidataId": null
-      },
-      {
-        "name": "Scøpe",
-        "source": "discogs",
-        "firstYear": 2017,
-        "lastYear": 2017,
-        "styles": [
-          "Techno",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 4661048,
         "wikidataId": null
       },
       {
@@ -206308,20 +203741,6 @@
         "wikidataId": null
       },
       {
-        "name": "Crisis Era",
-        "source": "discogs",
-        "firstYear": 2020,
-        "lastYear": 2020,
-        "styles": [
-          "Hardcore",
-          "Happy Hardcore",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 2810230,
-        "wikidataId": null
-      },
-      {
         "name": "Cung Đàn Đất Nước",
         "source": "discogs",
         "firstYear": 1998,
@@ -207403,19 +204822,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 6235808,
-        "wikidataId": null
-      },
-      {
-        "name": "Ikuko Kawai",
-        "source": "discogs",
-        "firstYear": 2007,
-        "lastYear": 2007,
-        "styles": [
-          "Modern",
-          "Classical"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 7162958,
         "wikidataId": null
       },
       {
@@ -209004,20 +206410,6 @@
         "wikidataId": null
       },
       {
-        "name": "Robert Henke",
-        "source": "discogs",
-        "firstYear": 2013,
-        "lastYear": 2013,
-        "styles": [
-          "Experimental",
-          "Ambient",
-          "IDM"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 14820,
-        "wikidataId": null
-      },
-      {
         "name": "Room128",
         "source": "discogs",
         "firstYear": 2022,
@@ -209111,20 +206503,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 13648291,
-        "wikidataId": null
-      },
-      {
-        "name": "Soyro",
-        "source": "discogs",
-        "firstYear": 2020,
-        "lastYear": 2020,
-        "styles": [
-          "Minimal",
-          "House",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 7359119,
         "wikidataId": null
       },
       {
@@ -209949,19 +207327,6 @@
         "pressedAs": [
           "South Vietnam"
         ]
-      },
-      {
-        "name": "Vandelor",
-        "source": "discogs",
-        "firstYear": 2020,
-        "lastYear": 2020,
-        "styles": [
-          "Deep House",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 8964832,
-        "wikidataId": null
       },
       {
         "name": "Vang Quốc Hải",
@@ -213998,25 +211363,6 @@
         ]
       },
       {
-        "name": "Agnes Chan",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Mandopop",
-          "Pop"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1955988,
-        "wikidataId": null,
-        "aliases": [
-          "陳美齡"
-        ],
-        "pressedAs": [
-          "South Vietnam"
-        ]
-      },
-      {
         "name": "Aimable Son Accordéon Et Son Orchestre",
         "source": "discogs",
         "firstYear": null,
@@ -216421,22 +213767,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 13450333,
-        "wikidataId": null,
-        "pressedAs": [
-          "South Vietnam"
-        ]
-      },
-      {
-        "name": "譚順成",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Pop",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 3206423,
         "wikidataId": null,
         "pressedAs": [
           "South Vietnam"
@@ -222097,19 +219427,6 @@
         "wikidataId": null
       },
       {
-        "name": "Fred Wesley & The JB's",
-        "source": "discogs",
-        "firstYear": 1974,
-        "lastYear": 1974,
-        "styles": [
-          "Funk",
-          "Funk / Soul"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 30182,
-        "wikidataId": null
-      },
-      {
         "name": "Gabriel Omolo",
         "source": "discogs",
         "firstYear": 1972,
@@ -222179,19 +219496,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 3726294,
-        "wikidataId": null
-      },
-      {
-        "name": "Harvey Scales",
-        "source": "discogs",
-        "firstYear": 1972,
-        "lastYear": 1972,
-        "styles": [
-          "Funk",
-          "Funk / Soul"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 348505,
         "wikidataId": null
       },
       {
@@ -223291,20 +220595,6 @@
         ]
       },
       {
-        "name": "Orchestre Lipua-Lipua",
-        "source": "discogs",
-        "firstYear": 1975,
-        "lastYear": 1975,
-        "styles": [
-          "African",
-          "Rumba",
-          "Soukous"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1601487,
-        "wikidataId": null
-      },
-      {
         "name": "Orchestre Nègro Succès",
         "source": "discogs",
         "firstYear": 1974,
@@ -223530,20 +220820,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 4736328,
-        "wikidataId": null
-      },
-      {
-        "name": "Perry Ernest",
-        "source": "discogs",
-        "firstYear": 1976,
-        "lastYear": 1976,
-        "styles": [
-          "Highlife",
-          "Funk / Soul",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1389323,
         "wikidataId": null
       },
       {
@@ -223964,18 +221240,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 12446845,
-        "wikidataId": null
-      },
-      {
-        "name": "Sidney, George And Jackie",
-        "source": "discogs",
-        "firstYear": 1973,
-        "lastYear": 1973,
-        "styles": [
-          "Reggae"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1034113,
         "wikidataId": null
       },
       {
@@ -224574,33 +221838,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 10585486,
-        "wikidataId": null
-      },
-      {
-        "name": "Victor Uwaifo And The Titibitis",
-        "source": "discogs",
-        "firstYear": 1978,
-        "lastYear": 1978,
-        "styles": [
-          "Afro-Cuban",
-          "Highlife",
-          "Reggae"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1973987,
-        "wikidataId": null
-      },
-      {
-        "name": "Vincent Nguini",
-        "source": "discogs",
-        "firstYear": 2016,
-        "lastYear": 2016,
-        "styles": [
-          "Afro-Cuban Jazz",
-          "Jazz"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 283757,
         "wikidataId": null
       },
       {
@@ -228669,18 +225906,6 @@
         "wikidataId": null
       },
       {
-        "name": "Amadou Balaké",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 627725,
-        "wikidataId": null
-      },
-      {
         "name": "Amadu Zabkama Group",
         "source": "discogs",
         "firstYear": null,
@@ -229403,22 +226628,6 @@
         "releaseCount": 1,
         "discogsArtistId": 4491678,
         "wikidataId": null
-      },
-      {
-        "name": "Dr. Nelson Ochieng Mengo",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "African",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 4254088,
-        "wikidataId": null,
-        "aliases": [
-          "Dr. N.O. Mengo"
-        ]
       },
       {
         "name": "Dua Wusuu Sounds",
@@ -231746,19 +228955,6 @@
         "wikidataId": null
       },
       {
-        "name": "Segun Bucknor & His Revolution",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Afrobeat",
-          "Funk / Soul"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 307015,
-        "wikidataId": null
-      },
-      {
         "name": "Sekyidumase Quartet",
         "source": "discogs",
         "firstYear": null,
@@ -232222,20 +229418,6 @@
         "wikidataId": null
       },
       {
-        "name": "The Flames",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "African",
-          "Soul",
-          "Funk / Soul"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1536122,
-        "wikidataId": null
-      },
-      {
         "name": "The Flowers",
         "source": "discogs",
         "firstYear": null,
@@ -232328,21 +229510,6 @@
         "releaseCount": 1,
         "discogsArtistId": 5254754,
         "wikidataId": null
-      },
-      {
-        "name": "The Kingstonians",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Reggae"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 369149,
-        "wikidataId": null,
-        "aliases": [
-          "Kingstonians"
-        ]
       },
       {
         "name": "The Light Bearers",
@@ -232708,20 +229875,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 5918506,
-        "wikidataId": null
-      },
-      {
-        "name": "Una Valli",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "African",
-          "Soul",
-          "Funk / Soul"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1722396,
         "wikidataId": null
       },
       {
@@ -235407,24 +232560,6 @@
         "wikidataId": null
       },
       {
-        "name": "Bozi Boziana",
-        "source": "discogs",
-        "firstYear": 1986,
-        "lastYear": 1989,
-        "styles": [
-          "Soukous",
-          "Folk, World, & Country",
-          "African"
-        ],
-        "releaseCount": 3,
-        "discogsArtistId": 1774544,
-        "wikidataId": null,
-        "aliases": [
-          "Le Grand-Père Bozi-Boziana",
-          "Le Grand-Pere Bozi-Boziana"
-        ]
-      },
-      {
         "name": "Butungwa Star Band",
         "source": "discogs",
         "firstYear": 1984,
@@ -235691,20 +232826,6 @@
         "aliases": [
           "Kalipinde Bros. Band"
         ]
-      },
-      {
-        "name": "Lady Isa",
-        "source": "discogs",
-        "firstYear": 1986,
-        "lastYear": 1987,
-        "styles": [
-          "African",
-          "Soukous",
-          "Rumba"
-        ],
-        "releaseCount": 3,
-        "discogsArtistId": 2999094,
-        "wikidataId": null
       },
       {
         "name": "Lilly Filaba",
@@ -236398,24 +233519,6 @@
         "wikidataId": null
       },
       {
-        "name": "Evoloko Jocker",
-        "source": "discogs",
-        "firstYear": 1986,
-        "lastYear": 1988,
-        "styles": [
-          "Soukous",
-          "Folk, World, & Country",
-          "African"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 4444615,
-        "wikidataId": null,
-        "aliases": [
-          "Evoloko",
-          "Evoloko Jocker La carte Qui Gagne"
-        ]
-      },
-      {
         "name": "Ferny Mwale",
         "source": "discogs",
         "firstYear": 1984,
@@ -236991,19 +234094,6 @@
         ]
       },
       {
-        "name": "Orchestre Lipua-Lipua",
-        "source": "discogs",
-        "firstYear": 1977,
-        "lastYear": 1977,
-        "styles": [
-          "African",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 1601487,
-        "wikidataId": null
-      },
-      {
         "name": "Orchestre Super Volcano",
         "source": "discogs",
         "firstYear": 1976,
@@ -237028,23 +234118,6 @@
         "releaseCount": 2,
         "discogsArtistId": 12093760,
         "wikidataId": null
-      },
-      {
-        "name": "Quatre Etoiles",
-        "source": "discogs",
-        "firstYear": 1985,
-        "lastYear": 1985,
-        "styles": [
-          "Soukous",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 1956636,
-        "wikidataId": null,
-        "aliases": [
-          "Les 4 Etoiles",
-          "4 Stars Etoiles"
-        ]
       },
       {
         "name": "Rain & Chillz",
@@ -237475,19 +234548,6 @@
         ]
       },
       {
-        "name": "Al Etto",
-        "source": "discogs",
-        "firstYear": 1984,
-        "lastYear": 1984,
-        "styles": [
-          "Funk",
-          "Funk / Soul"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 2596579,
-        "wikidataId": null
-      },
-      {
         "name": "Alice Chuma",
         "source": "discogs",
         "firstYear": 2007,
@@ -237557,20 +234617,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 600618,
-        "wikidataId": null
-      },
-      {
-        "name": "Atkins",
-        "source": "discogs",
-        "firstYear": 1982,
-        "lastYear": 1982,
-        "styles": [
-          "Disco",
-          "Funk",
-          "Soul"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 364093,
         "wikidataId": null
       },
       {
@@ -237683,20 +234729,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 3718560,
-        "wikidataId": null
-      },
-      {
-        "name": "Bo Kirkland",
-        "source": "discogs",
-        "firstYear": 1976,
-        "lastYear": 1976,
-        "styles": [
-          "Soul",
-          "Funk",
-          "Funk / Soul"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 496265,
         "wikidataId": null
       },
       {
@@ -238096,20 +235128,6 @@
         "wikidataId": null
       },
       {
-        "name": "Emile Kangue",
-        "source": "discogs",
-        "firstYear": 1990,
-        "lastYear": 1990,
-        "styles": [
-          "African",
-          "Latin",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1663145,
-        "wikidataId": null
-      },
-      {
         "name": "Ephraim Mutalange",
         "source": "discogs",
         "firstYear": 2013,
@@ -238125,33 +235143,6 @@
         "aliases": [
           "Ephraim, The Son Of Africa"
         ]
-      },
-      {
-        "name": "Evelyn King",
-        "source": "discogs",
-        "firstYear": 1982,
-        "lastYear": 1982,
-        "styles": [
-          "Disco",
-          "Soul",
-          "Funk / Soul"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 73202,
-        "wikidataId": null
-      },
-      {
-        "name": "Faya Tess",
-        "source": "discogs",
-        "firstYear": 1989,
-        "lastYear": 1989,
-        "styles": [
-          "Soukous",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1811307,
-        "wikidataId": null
       },
       {
         "name": "Fred Bwalya",
@@ -238771,23 +235762,6 @@
         "wikidataId": null
       },
       {
-        "name": "Kisangani Esperant",
-        "source": "discogs",
-        "firstYear": 1985,
-        "lastYear": 1985,
-        "styles": [
-          "African",
-          "Soukous",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 2345643,
-        "wikidataId": null,
-        "aliases": [
-          "Njenga"
-        ]
-      },
-      {
         "name": "Kitanga Boys Band",
         "source": "discogs",
         "firstYear": 1976,
@@ -238839,39 +235813,6 @@
         "releaseCount": 1,
         "discogsArtistId": 8148328,
         "wikidataId": null
-      },
-      {
-        "name": "Lemmy \"Special\" Mabaso",
-        "source": "discogs",
-        "firstYear": 1975,
-        "lastYear": 1975,
-        "styles": [
-          "African",
-          "Jazz",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 740223,
-        "wikidataId": null,
-        "aliases": [
-          "Lemmy Special"
-        ]
-      },
-      {
-        "name": "Les Etoiles Du Zaire",
-        "source": "discogs",
-        "firstYear": 1992,
-        "lastYear": 1992,
-        "styles": [
-          "Soukous",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 4022661,
-        "wikidataId": null,
-        "aliases": [
-          "The Stars Of Zaire"
-        ]
       },
       {
         "name": "Libala SDA Church Choir",
@@ -239056,20 +235997,6 @@
         "wikidataId": null
       },
       {
-        "name": "Margaret Singana",
-        "source": "discogs",
-        "firstYear": 1973,
-        "lastYear": 1973,
-        "styles": [
-          "African",
-          "Musical",
-          "Funk / Soul"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 77007,
-        "wikidataId": null
-      },
-      {
         "name": "Mark Holder",
         "source": "discogs",
         "firstYear": 1977,
@@ -239134,20 +236061,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 16296577,
-        "wikidataId": null
-      },
-      {
-        "name": "Maze Featuring Frankie Beverly",
-        "source": "discogs",
-        "firstYear": 1977,
-        "lastYear": 1977,
-        "styles": [
-          "Soul",
-          "Funk",
-          "Disco"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 30719,
         "wikidataId": null
       },
       {
@@ -240043,20 +236956,6 @@
         ]
       },
       {
-        "name": "Sunburst",
-        "source": "discogs",
-        "firstYear": 1976,
-        "lastYear": 1976,
-        "styles": [
-          "African",
-          "Afrobeat",
-          "Funk"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 3480905,
-        "wikidataId": null
-      },
-      {
         "name": "Super Deluk Band",
         "source": "discogs",
         "firstYear": 1990,
@@ -240068,23 +236967,6 @@
         "releaseCount": 1,
         "discogsArtistId": 16475979,
         "wikidataId": null
-      },
-      {
-        "name": "Super Tens",
-        "source": "discogs",
-        "firstYear": 1981,
-        "lastYear": 1981,
-        "styles": [
-          "African",
-          "Soul",
-          "Funk / Soul"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 2285868,
-        "wikidataId": null,
-        "aliases": [
-          "The Super Tens"
-        ]
       },
       {
         "name": "Sweet Breeze Music Ministry",
@@ -240407,20 +237289,6 @@
         "wikidataId": null
       },
       {
-        "name": "The New Black Eagles",
-        "source": "discogs",
-        "firstYear": 1983,
-        "lastYear": 1983,
-        "styles": [
-          "African",
-          "Highlife",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 931279,
-        "wikidataId": null
-      },
-      {
         "name": "The New Jerusalem Quintet of Nchanga U.C.Z.",
         "source": "discogs",
         "firstYear": 1981,
@@ -240616,20 +237484,6 @@
         "wikidataId": null
       },
       {
-        "name": "Toto Guillaume",
-        "source": "discogs",
-        "firstYear": 1983,
-        "lastYear": 1983,
-        "styles": [
-          "African",
-          "Latin",
-          "Funk / Soul"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1272023,
-        "wikidataId": null
-      },
-      {
         "name": "Tubombeka Tabulaila Gospel Singers",
         "source": "discogs",
         "firstYear": 2005,
@@ -240739,20 +237593,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 10142470,
-        "wikidataId": null
-      },
-      {
-        "name": "Victoria Eleison",
-        "source": "discogs",
-        "firstYear": 1990,
-        "lastYear": 1990,
-        "styles": [
-          "Soukous",
-          "African",
-          "Rumba"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1999610,
         "wikidataId": null
       },
       {
@@ -240885,18 +237725,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 4140350,
-        "wikidataId": null
-      },
-      {
-        "name": "Yung Verbal",
-        "source": "discogs",
-        "firstYear": 2010,
-        "lastYear": 2010,
-        "styles": [
-          "Hip Hop"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 2080484,
         "wikidataId": null
       },
       {
@@ -243101,19 +239929,6 @@
         "wikidataId": null
       },
       {
-        "name": "Orchestre Bella Bella",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "African",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 3334319,
-        "wikidataId": null
-      },
-      {
         "name": "Orchestre Buma",
         "source": "discogs",
         "firstYear": null,
@@ -243154,22 +239969,6 @@
         "wikidataId": null,
         "aliases": [
           "Orch. Innocents"
-        ]
-      },
-      {
-        "name": "Orchestre Sega Sega",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "African",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 2902117,
-        "wikidataId": null,
-        "aliases": [
-          "Sega Sega Band"
         ]
       },
       {
@@ -243787,20 +240586,6 @@
         "wikidataId": null
       },
       {
-        "name": "Verckys",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "African",
-          "Rumba",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1359242,
-        "wikidataId": null
-      },
-      {
         "name": "Violet Babs Kafula",
         "source": "discogs",
         "firstYear": null,
@@ -243842,22 +240627,6 @@
         "releaseCount": 1,
         "discogsArtistId": 15530619,
         "wikidataId": null
-      },
-      {
-        "name": "Youlou Mabiala",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Soukous",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1390274,
-        "wikidataId": null,
-        "aliases": [
-          "Le Prince Youlou Mabiala"
-        ]
       },
       {
         "name": "Zacco Negrita Bandi",
@@ -250289,20 +247058,6 @@
         "aliases": [
           "Frère David Inga"
         ]
-      },
-      {
-        "name": "Deborah Fraser",
-        "source": "discogs",
-        "firstYear": 2006,
-        "lastYear": 2006,
-        "styles": [
-          "African",
-          "Gospel",
-          "Soukous"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 468406,
-        "wikidataId": null
       },
       {
         "name": "Dédé",
@@ -259898,23 +256653,6 @@
         "wikidataId": null
       },
       {
-        "name": "Extra Musica",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "African",
-          "Soukous",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1655658,
-        "wikidataId": null,
-        "aliases": [
-          "Extra Musica Zangul"
-        ]
-      },
-      {
         "name": "Eyenga Moseka",
         "source": "discogs",
         "firstYear": null,
@@ -260028,23 +256766,6 @@
         "releaseCount": 1,
         "discogsArtistId": 7818585,
         "wikidataId": null
-      },
-      {
-        "name": "Franco Rago",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "African",
-          "Rumba",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 466636,
-        "wikidataId": null,
-        "aliases": [
-          "Franco"
-        ]
       },
       {
         "name": "Francois Awila Ye Mpangi Zandi",
@@ -262393,23 +259114,6 @@
         "wikidataId": null
       },
       {
-        "name": "Muchi",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "African",
-          "Rumba",
-          "Latin"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 3499951,
-        "wikidataId": null,
-        "pressedAs": [
-          "Zaire"
-        ]
-      },
-      {
         "name": "Mukanga Muke",
         "source": "discogs",
         "firstYear": null,
@@ -264441,21 +261145,6 @@
         "wikidataId": null,
         "pressedAs": [
           "Zaire"
-        ]
-      },
-      {
-        "name": "Pamelo Mounk'a",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 871607,
-        "wikidataId": null,
-        "aliases": [
-          "Pamelo"
         ]
       },
       {
@@ -271511,23 +268200,6 @@
         "wikidataId": null
       },
       {
-        "name": "Devon Russell",
-        "source": "discogs",
-        "firstYear": 1977,
-        "lastYear": 1977,
-        "styles": [
-          "Roots Reggae",
-          "Soul",
-          "Reggae"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 241134,
-        "wikidataId": null,
-        "aliases": [
-          "Devon Russel"
-        ]
-      },
-      {
         "name": "Dictator",
         "source": "discogs",
         "firstYear": 1984,
@@ -272559,20 +269231,6 @@
         ],
         "releaseCount": 2,
         "discogsArtistId": 6774712,
-        "wikidataId": null
-      },
-      {
-        "name": "Relatives",
-        "source": "discogs",
-        "firstYear": 1990,
-        "lastYear": 1990,
-        "styles": [
-          "Calypso",
-          "House",
-          "Soca"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 2067110,
         "wikidataId": null
       },
       {
@@ -273613,20 +270271,6 @@
         "wikidataId": null
       },
       {
-        "name": "Arturo Tappin",
-        "source": "discogs",
-        "firstYear": 2000,
-        "lastYear": 2000,
-        "styles": [
-          "Steel Band",
-          "Calypso",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1845834,
-        "wikidataId": null
-      },
-      {
         "name": "Asha Nanan",
         "source": "discogs",
         "firstYear": 1990,
@@ -274128,20 +270772,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 7832750,
-        "wikidataId": null
-      },
-      {
-        "name": "City Limits",
-        "source": "discogs",
-        "firstYear": 1975,
-        "lastYear": 1975,
-        "styles": [
-          "Soul",
-          "Disco",
-          "Funk / Soul"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 69198,
         "wikidataId": null
       },
       {
@@ -276714,23 +273344,6 @@
         "wikidataId": null
       },
       {
-        "name": "Naked Feet",
-        "source": "discogs",
-        "firstYear": 1977,
-        "lastYear": 1977,
-        "styles": [
-          "Disco",
-          "Jazz",
-          "Funk / Soul"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 4892076,
-        "wikidataId": null,
-        "aliases": [
-          "Dem Naked Feet"
-        ]
-      },
-      {
         "name": "Nataki Lendor",
         "source": "discogs",
         "firstYear": 2020,
@@ -276823,23 +273436,6 @@
         "releaseCount": 1,
         "discogsArtistId": 4045753,
         "wikidataId": null
-      },
-      {
-        "name": "Ophélia Olivaccé-Marie",
-        "source": "discogs",
-        "firstYear": 1978,
-        "lastYear": 1978,
-        "styles": [
-          "Reggae",
-          "Funk / Soul",
-          "Blues"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1727573,
-        "wikidataId": null,
-        "aliases": [
-          "Ophélia"
-        ]
       },
       {
         "name": "Orquesta Cafe De Venezuela",
@@ -278390,23 +274986,6 @@
         "wikidataId": null
       },
       {
-        "name": "The Pipes And Drums Of The Royal Scots Dragoon Guards (Carabiniers And Greys)",
-        "source": "discogs",
-        "firstYear": 1972,
-        "lastYear": 1972,
-        "styles": [
-          "Pipe & Drum",
-          "Military",
-          "Brass & Military"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 8143891,
-        "wikidataId": null,
-        "aliases": [
-          "The Pipes And Drums"
-        ]
-      },
-      {
         "name": "The Quavers",
         "source": "discogs",
         "firstYear": 1960,
@@ -279042,21 +275621,6 @@
         "releaseCount": 1,
         "discogsArtistId": 13579615,
         "wikidataId": null
-      },
-      {
-        "name": "Winston Francis",
-        "source": "discogs",
-        "firstYear": 1968,
-        "lastYear": 1968,
-        "styles": [
-          "Reggae"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 201528,
-        "wikidataId": null,
-        "aliases": [
-          "Bobby Winston Francis"
-        ]
       },
       {
         "name": "Wonder",
@@ -283736,18 +280300,6 @@
         "wikidataId": null
       },
       {
-        "name": "Pam Hall",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Reggae"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 405451,
-        "wikidataId": null
-      },
-      {
         "name": "Pan Maestro",
         "source": "discogs",
         "firstYear": null,
@@ -284124,21 +280676,6 @@
         "wikidataId": null,
         "aliases": [
           "Ramdeen Falko Maharaj"
-        ]
-      },
-      {
-        "name": "Ranford \"Rannie Bop\" Williams",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Reggae"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 423959,
-        "wikidataId": null,
-        "aliases": [
-          "Ranny Bop"
         ]
       },
       {
@@ -284756,19 +281293,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 4897748,
-        "wikidataId": null
-      },
-      {
-        "name": "Spice And Company",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Soca",
-          "Reggae"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1151854,
         "wikidataId": null
       },
       {
@@ -285825,18 +282349,6 @@
         "wikidataId": null
       },
       {
-        "name": "Winston Jones",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Reggae"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 701295,
-        "wikidataId": null
-      },
-      {
         "name": "Wyllie",
         "source": "discogs",
         "firstYear": null,
@@ -286271,26 +282783,6 @@
         ],
         "originBasis": "profile-origin",
         "originEvidence": "Suat Abuseitov (1929-1992) - singer from Kazakhstan."
-      },
-      {
-        "name": "Yulduz",
-        "source": "discogs",
-        "firstYear": 1990,
-        "lastYear": 2007,
-        "styles": [
-          "Pop",
-          "Folk",
-          "Schlager"
-        ],
-        "releaseCount": 8,
-        "discogsArtistId": 224893,
-        "wikidataId": null,
-        "aliases": [
-          "Юлдуз Усмонова"
-        ],
-        "pressedAs": [
-          "USSR · Tashkent plant"
-        ]
       },
       {
         "name": "Жүсіпбек Елебеков",
@@ -288300,19 +284792,6 @@
         "wikidataId": null
       },
       {
-        "name": "Following Light",
-        "source": "discogs",
-        "firstYear": 2011,
-        "lastYear": 2011,
-        "styles": [
-          "Progressive House",
-          "Electronic"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 2623370,
-        "wikidataId": null
-      },
-      {
         "name": "JCS",
         "source": "discogs",
         "firstYear": 2005,
@@ -289712,20 +286191,6 @@
         "wikidataId": null
       },
       {
-        "name": "Adrestia",
-        "source": "discogs",
-        "firstYear": 2018,
-        "lastYear": 2018,
-        "styles": [
-          "Crust",
-          "Death Metal",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 5613555,
-        "wikidataId": null
-      },
-      {
         "name": "Agon",
         "source": "discogs",
         "firstYear": 2019,
@@ -289737,19 +286202,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 7113220,
-        "wikidataId": null
-      },
-      {
-        "name": "Agonia Blackvomit",
-        "source": "discogs",
-        "firstYear": 2024,
-        "lastYear": 2024,
-        "styles": [
-          "Black Metal",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 2738093,
         "wikidataId": null
       },
       {
@@ -289796,19 +286248,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 7948740,
-        "wikidataId": null
-      },
-      {
-        "name": "Alex Zadvorniy",
-        "source": "discogs",
-        "firstYear": 2011,
-        "lastYear": 2011,
-        "styles": [
-          "Techno",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 2827826,
         "wikidataId": null
       },
       {
@@ -289968,20 +286407,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 11460671,
-        "wikidataId": null
-      },
-      {
-        "name": "Barren Of Shape",
-        "source": "discogs",
-        "firstYear": 2019,
-        "lastYear": 2019,
-        "styles": [
-          "Grindcore",
-          "Experimental",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 6260029,
         "wikidataId": null
       },
       {
@@ -290213,19 +286638,6 @@
         "wikidataId": null
       },
       {
-        "name": "Catharsis Fatalis",
-        "source": "discogs",
-        "firstYear": 2021,
-        "lastYear": 2021,
-        "styles": [
-          "Black Metal",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 9155578,
-        "wikidataId": null
-      },
-      {
         "name": "Christless",
         "source": "discogs",
         "firstYear": 2020,
@@ -290277,20 +286689,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 6945435,
-        "wikidataId": null
-      },
-      {
-        "name": "Cuts",
-        "source": "discogs",
-        "firstYear": 2026,
-        "lastYear": 2026,
-        "styles": [
-          "Black Metal",
-          "Death Metal",
-          "Depressive Black Metal"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 25222,
         "wikidataId": null
       },
       {
@@ -290413,20 +286811,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 6168934,
-        "wikidataId": null
-      },
-      {
-        "name": "Demonification",
-        "source": "discogs",
-        "firstYear": 2018,
-        "lastYear": 2018,
-        "styles": [
-          "Thrash",
-          "Black Metal",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 3779328,
         "wikidataId": null
       },
       {
@@ -290679,20 +287063,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 11171996,
-        "wikidataId": null
-      },
-      {
-        "name": "Ecpatia",
-        "source": "discogs",
-        "firstYear": 2023,
-        "lastYear": 2023,
-        "styles": [
-          "Black Metal",
-          "Depressive Black Metal",
-          "Post-Metal"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 9992182,
         "wikidataId": null
       },
       {
@@ -291097,20 +287467,6 @@
         "wikidataId": null
       },
       {
-        "name": "Goddess Of Fate",
-        "source": "discogs",
-        "firstYear": 2018,
-        "lastYear": 2018,
-        "styles": [
-          "Progressive Metal",
-          "Death Metal",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 6596006,
-        "wikidataId": null
-      },
-      {
         "name": "Gomorraa",
         "source": "discogs",
         "firstYear": 2018,
@@ -291193,19 +287549,6 @@
         "wikidataId": null
       },
       {
-        "name": "Heretical",
-        "source": "discogs",
-        "firstYear": 2024,
-        "lastYear": 2024,
-        "styles": [
-          "Black Metal",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 1552990,
-        "wikidataId": null
-      },
-      {
         "name": "Hjhaar",
         "source": "discogs",
         "firstYear": 2025,
@@ -291283,20 +287626,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 14053246,
-        "wikidataId": null
-      },
-      {
-        "name": "Illegal Nobility",
-        "source": "discogs",
-        "firstYear": 2024,
-        "lastYear": 2024,
-        "styles": [
-          "Electro",
-          "Favela Funk",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 15620127,
         "wikidataId": null
       },
       {
@@ -291390,19 +287719,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 16834492,
-        "wikidataId": null
-      },
-      {
-        "name": "Kail Baxley",
-        "source": "discogs",
-        "firstYear": 2016,
-        "lastYear": 2016,
-        "styles": [
-          "Electro House",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 4418270,
         "wikidataId": null
       },
       {
@@ -291579,20 +287895,6 @@
         "wikidataId": null
       },
       {
-        "name": "Mary Cries Red",
-        "source": "discogs",
-        "firstYear": 2022,
-        "lastYear": 2022,
-        "styles": [
-          "Death Metal",
-          "Deathcore",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 10929932,
-        "wikidataId": null
-      },
-      {
         "name": "Matianak",
         "source": "discogs",
         "firstYear": 2018,
@@ -291711,20 +288013,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 6814330,
-        "wikidataId": null
-      },
-      {
-        "name": "Morbid Gorgeous Girl",
-        "source": "discogs",
-        "firstYear": 2021,
-        "lastYear": 2021,
-        "styles": [
-          "Grindcore",
-          "Noise",
-          "Black Metal"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 8161475,
         "wikidataId": null
       },
       {
@@ -292057,20 +288345,6 @@
         "wikidataId": null
       },
       {
-        "name": "O.D.R.A",
-        "source": "discogs",
-        "firstYear": 2018,
-        "lastYear": 2018,
-        "styles": [
-          "Sludge Metal",
-          "Stoner Rock",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 3278917,
-        "wikidataId": null
-      },
-      {
         "name": "Obsidian Throne",
         "source": "discogs",
         "firstYear": 2022,
@@ -292096,19 +288370,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 3977299,
-        "wikidataId": null
-      },
-      {
-        "name": "Occultarum",
-        "source": "discogs",
-        "firstYear": 2021,
-        "lastYear": 2021,
-        "styles": [
-          "Black Metal",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 8956246,
         "wikidataId": null
       },
       {
@@ -292188,19 +288449,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 11319674,
-        "wikidataId": null
-      },
-      {
-        "name": "Pilori",
-        "source": "discogs",
-        "firstYear": 2016,
-        "lastYear": 2016,
-        "styles": [
-          "Crust",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 5175740,
         "wikidataId": null
       },
       {
@@ -292295,20 +288543,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 4916212,
-        "wikidataId": null
-      },
-      {
-        "name": "Psychic Dose",
-        "source": "discogs",
-        "firstYear": 2019,
-        "lastYear": 2019,
-        "styles": [
-          "Doom Metal",
-          "Drone",
-          "Stoner Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 4763300,
         "wikidataId": null
       },
       {
@@ -292433,19 +288667,6 @@
         "wikidataId": null
       },
       {
-        "name": "Rotten Coffin",
-        "source": "discogs",
-        "firstYear": 2021,
-        "lastYear": 2021,
-        "styles": [
-          "Death Metal",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 8712319,
-        "wikidataId": null
-      },
-      {
         "name": "Ruslan Bolotov",
         "source": "discogs",
         "firstYear": 2014,
@@ -292528,20 +288749,6 @@
         "wikidataId": null
       },
       {
-        "name": "Sangue Nero",
-        "source": "discogs",
-        "firstYear": 2022,
-        "lastYear": 2022,
-        "styles": [
-          "Black Metal",
-          "Dark Ambient",
-          "Electronic"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 5922084,
-        "wikidataId": null
-      },
-      {
         "name": "School Shooter",
         "source": "discogs",
         "firstYear": 2018,
@@ -292552,20 +288759,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 8164093,
-        "wikidataId": null
-      },
-      {
-        "name": "Seethr",
-        "source": "discogs",
-        "firstYear": 2019,
-        "lastYear": 2019,
-        "styles": [
-          "Atmospheric Black Metal",
-          "Sludge Metal",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 7072157,
         "wikidataId": null
       },
       {
@@ -292623,32 +288816,6 @@
         "wikidataId": null
       },
       {
-        "name": "Shitstormtrooper",
-        "source": "discogs",
-        "firstYear": 2020,
-        "lastYear": 2020,
-        "styles": [
-          "Power Violence",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 5948619,
-        "wikidataId": null
-      },
-      {
-        "name": "Shrine Ov Absurd",
-        "source": "discogs",
-        "firstYear": 2018,
-        "lastYear": 2018,
-        "styles": [
-          "Black Metal",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 6870463,
-        "wikidataId": null
-      },
-      {
         "name": "Silent No More",
         "source": "discogs",
         "firstYear": 2022,
@@ -292688,19 +288855,6 @@
         "wikidataId": null
       },
       {
-        "name": "Six-Score",
-        "source": "discogs",
-        "firstYear": 2024,
-        "lastYear": 2024,
-        "styles": [
-          "Grindcore",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 2795163,
-        "wikidataId": null
-      },
-      {
         "name": "Skodiesnack",
         "source": "discogs",
         "firstYear": 2024,
@@ -292724,20 +288878,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 17601057,
-        "wikidataId": null
-      },
-      {
-        "name": "Suicide Forest",
-        "source": "discogs",
-        "firstYear": 2022,
-        "lastYear": 2022,
-        "styles": [
-          "Depressive Black Metal",
-          "Lo-Fi",
-          "Rock"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 5252494,
         "wikidataId": null
       },
       {
@@ -292823,20 +288963,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 5587972,
-        "wikidataId": null
-      },
-      {
-        "name": "The Nefarious Integration",
-        "source": "discogs",
-        "firstYear": 2021,
-        "lastYear": 2021,
-        "styles": [
-          "Death Metal",
-          "Black Metal",
-          "Thrash"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 3498511,
         "wikidataId": null
       },
       {
@@ -293124,20 +289250,6 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 7187961,
-        "wikidataId": null
-      },
-      {
-        "name": "Yezdin",
-        "source": "discogs",
-        "firstYear": 2022,
-        "lastYear": 2022,
-        "styles": [
-          "Psychedelic Rock",
-          "Black Metal",
-          "Folk Metal"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 8529510,
         "wikidataId": null
       },
       {

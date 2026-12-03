@@ -32,15 +32,30 @@
  * the listed shards (and the verified videos added to them) untouched;
  * any listed release the new pass lacks is carried into its day file.
  *
+ * KEPT IN STEP (owner, Dec 2 2026: "make the filtered counts agree with
+ * the headline numbers"). Every run that writes the day files also
+ * rewrites each listed day's headline counts (total, byDecade,
+ * byCountry) from them — over exactly what the page's filters count
+ * (scripts/lib/onThisDay.mjs headlineCounts) — and brings the listed
+ * releases in line with the pass (reconcileListedDay): an artist who left
+ * the site (a country file, or the gap-fill pool — e.g. moved to
+ * data/origin-held.json) takes their releases with them unless a
+ * co-credited artist still carries one; a moved artist's country
+ * follows; two rows with one page key become one. Verified videos stay
+ * wherever the artist stays. The cached Discogs pass is reused only for
+ * the exact pool it was made from (its `poolKey`), so a pool change
+ * always redoes the pass.
+ *
  *   node scripts/build-on-this-day.mjs [--fresh] [--every-release]
  * Output: lib/explore/on-this-day/{01..12}.json + index.json,
  *         public/data/on-this-day/{MM-DD}.json
  */
+import { createHash } from 'node:crypto'
 import { createReadStream, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { createGunzip } from 'node:zlib'
 import { COUNTRIES } from './lib/gap-fill-countries.mjs'
-import { correctedAway, exactDay, isOriginalMbGroup, selectDay } from './lib/onThisDay.mjs'
+import { correctedAway, exactDay, headlineCounts, isOriginalMbGroup, reconcileListedDay, releaseIdOf, selectDay, stillOnSite } from './lib/onThisDay.mjs'
 import { globePlace } from './lib/onThisDayGlobePlace.mjs'
 
 const COUNTRY_DIR = 'lib/explore/country-artists'
@@ -49,8 +64,11 @@ const POOL_PATH = 'lib/explore/extra-artists.json'
 const MB_RG_DIR = 'data/mb-dump/rg-by-artist'
 const DG_DIR = 'data/discogs-dump/index/releases-by-country'
 const WORK_PATH = 'data/on-this-day-work.json'
-/** Bumped when the cached Discogs items gain a field (2: the globe place `h`). */
-const WORK_VERSION = 2
+/**
+ * Bumped when the cached Discogs items gain a field (2: the globe place
+ * `h`; 3: the cache records the pool it was made from).
+ */
+const WORK_VERSION = 3
 const OUT_DIR = 'lib/explore/on-this-day'
 const FRESH = process.argv.includes('--fresh')
 const EVERY_RELEASE_ONLY = process.argv.includes('--every-release')
@@ -196,15 +214,8 @@ function betterOriginal(a, b) {
   return b.r.length > a.r.length ? b : a
 }
 
-async function discogsItems(pool) {
-  if (!FRESH && existsSync(WORK_PATH)) {
-    const work = readJson(WORK_PATH)
-    if (work.today === today && work.version === WORK_VERSION) {
-      console.log(`Discogs: ${work.items.length} gap-fill originals from the cached pass`)
-      return work.items
-    }
-  }
-  // Gap-fill artist → the pool it is listed in (first pool wins).
+/** Gap-fill artist (Discogs id) → the pool it is listed in (first pool wins). */
+function poolArtists(pool) {
   const artistPool = new Map()
   for (const [code, list] of Object.entries(pool.countries)) {
     for (const entry of list) {
@@ -213,7 +224,22 @@ async function discogsItems(pool) {
       }
     }
   }
+  return artistPool
+}
+
+async function discogsItems(pool) {
+  const artistPool = poolArtists(pool)
   const pooled = poolPlacements(pool)
+  // The cached pass is the pass only for the pool it was made from: a
+  // held or released artist changes which credit carries a release.
+  const poolKey = createHash('sha1').update(JSON.stringify([[...artistPool], [...pooled]])).digest('hex')
+  if (!FRESH && existsSync(WORK_PATH)) {
+    const work = readJson(WORK_PATH)
+    if (work.today === today && work.version === WORK_VERSION && work.poolKey === poolKey) {
+      console.log(`Discogs: ${work.items.length} gap-fill originals from the cached pass`)
+      return work.items
+    }
+  }
   const bestOfMaster = new Map()
   const candidates = []
   const files = readdirSync(DG_DIR).filter((name) => name.endsWith('.jsonl.gz')).sort()
@@ -239,7 +265,7 @@ async function discogsItems(pool) {
     .filter((item) => !item.m || bestOfMaster.get(item.m)?.i === item.dg)
     .map((item) => Object.fromEntries(Object.entries(item).filter(([field]) => field !== 'm')))
   console.log(`Discogs: ${candidates.length} exact-dated gap-fill releases → ${items.length} originals`)
-  writeFileSync(WORK_PATH, JSON.stringify({ today, version: WORK_VERSION, items }))
+  writeFileSync(WORK_PATH, JSON.stringify({ today, version: WORK_VERSION, poolKey, items }))
   return items
 }
 
@@ -254,6 +280,7 @@ async function discogsItems(pool) {
  */
 function writeEveryRelease(byDay, listedByDay) {
   mkdirSync(ALL_DIR, { recursive: true })
+  const dayFiles = new Map()
   const key = (item) => `${item.a ?? item.dg}-${item.y}-${item.t}`
   let written = 0
   let releases = 0
@@ -284,11 +311,71 @@ function writeEveryRelease(byDay, listedByDay) {
     const names = Object.fromEntries(
       [...new Set(artists.map(([, code]) => code))].sort().map((code) => [code, countryNames[code] ?? code]),
     )
-    writeFileSync(join(ALL_DIR, `${monthDay}.json`), JSON.stringify({ date: monthDay, countryNames: names, artists, items: rows }))
+    const dayFile = { date: monthDay, countryNames: names, artists, items: rows }
+    writeFileSync(join(ALL_DIR, `${monthDay}.json`), JSON.stringify(dayFile))
+    dayFiles.set(monthDay, dayFile)
     written++
     releases += rows.length
   }
   console.log(`Every release → ${ALL_DIR}: ${releases.toLocaleString()} releases over ${written} days (${carried} listed releases carried in)`)
+  return dayFiles
+}
+
+/**
+ * Every listed day brought in line with this pass (reconcileListedDay).
+ * Discogs ids are compared as numbers: Wikidata-pass entries store them
+ * as strings, and an artist still pooled under a string id is still on
+ * the site.
+ */
+function reconcileListed(listed, passItems, mbArtistIds, pool) {
+  const poolArtistIds = new Set()
+  for (const list of Object.values(pool.countries)) {
+    for (const entry of list) if (entry.discogsArtistId != null) poolArtistIds.add(Number(entry.discogsArtistId))
+  }
+  const passByRelease = new Map(passItems.map((item) => [releaseIdOf(item), item]))
+  const isOnSite = (item) => stillOnSite(item, mbArtistIds, poolArtistIds)
+  const kept = new Map()
+  const totals = { recountried: 0, repointed: 0, merged: 0, dropped: [] }
+  for (const [monthDay, items] of listed) {
+    const { items: day, changes } = reconcileListedDay(items, passByRelease, isOnSite)
+    kept.set(monthDay, day)
+    totals.recountried += changes.recountried
+    totals.repointed += changes.repointed
+    totals.merged += changes.merged
+    totals.dropped.push(...changes.dropped.map((item) => `${monthDay} ${item.y} ${item.n} — ${item.t} (${item.c})${item.v ? ' [had a verified video]' : ''}`))
+  }
+  console.log(
+    `Listed releases: ${totals.dropped.length} left with their artist, ${totals.repointed} now under a co-credited artist, ` +
+      `${totals.recountried} took their artist's current country, ${totals.merged} duplicate rows merged`,
+  )
+  if (totals.dropped.length) console.log(`  ${totals.dropped.join('\n  ')}`)
+  return kept
+}
+
+/**
+ * Each listed day: its items as kept, its headline counts from its day
+ * file over exactly what the page's filters count. Days stay in place;
+ * only the counts (and any release whose artist left) change.
+ */
+function syncListedDays(listed, dayFiles) {
+  let changed = 0
+  for (let month = 1; month <= 12; month++) {
+    const key = String(month).padStart(2, '0')
+    const path = join(OUT_DIR, `${key}.json`)
+    if (!existsSync(path)) continue
+    const shard = readJson(path)
+    const days = {}
+    for (const [monthDay, day] of Object.entries(shard.days ?? {})) {
+      const items = listed.get(monthDay) ?? day.items ?? []
+      const dayFile = dayFiles.get(monthDay)
+      const counts = dayFile ? headlineCounts(dayFile, items) : { total: day.total, byDecade: day.byDecade, byCountry: day.byCountry }
+      const next = { ...day, ...counts, items }
+      if (JSON.stringify(next) !== JSON.stringify(day)) changed++
+      days[monthDay] = next
+    }
+    writeFileSync(path, JSON.stringify({ ...shard, days }))
+  }
+  console.log(`Listed days kept in step with their day files: ${changed} changed`)
 }
 
 /** The listed releases per day, as the committed shards hold them now. */
@@ -313,7 +400,8 @@ async function main() {
     byDay.get(item.md).push(item)
   }
   if (EVERY_RELEASE_ONLY) {
-    writeEveryRelease(byDay, listedByDay())
+    const kept = reconcileListed(listedByDay(), [...mb, ...dg], new Set(artists.keys()), readJson(POOL_PATH))
+    syncListedDays(kept, writeEveryRelease(byDay, kept))
     return
   }
   mkdirSync(OUT_DIR, { recursive: true })
@@ -345,7 +433,8 @@ async function main() {
     countryNames,
   }, null, 2)}\n`)
   console.log(`Done → ${OUT_DIR}: ${mb.length + dg.length} exact-dated originals over ${byDay.size} days`)
-  writeEveryRelease(byDay, listedByDay())
+  const listed = listedByDay()
+  syncListedDays(listed, writeEveryRelease(byDay, listed))
 }
 
 main().catch((error) => {
