@@ -2755,18 +2755,19 @@
   "BF": {
     "name": "Burkina Faso",
     "wikidataMusicians": 169,
-    "discogsReleases": 101,
-    "candidates": 219,
-    "newArtists": 190,
+    "discogsReleases": 238,
+    "candidates": 275,
+    "newArtists": 231,
     "dropped": {
-      "duplicate": 18,
+      "duplicate": 28,
       "foreignCatalog": 6,
       "wikidataCrosswalk": 5
     },
     "recordGuard": {
       "countryMismatch": 0,
       "noCountry": 0,
-      "unfetchedSkipped": 0
+      "unfetchedSkipped": 0,
+      "filedAfterRename": 4
     },
     "foreignByOrigin": 0,
     "occupationAdmission": {
@@ -2858,19 +2859,19 @@
     },
     "keptDespiteNameHit": {
       "fuzzyKept": 0,
-      "collisionKept": 9,
-      "uncorroboratedKept": 18
+      "collisionKept": 12,
+      "uncorroboratedKept": 23
     },
-    "dated": 94,
+    "dated": 114,
     "sample": [
-      "Amity Meria (1981)",
-      "Faso Kombat (2004)",
-      "Ibrahim Keita (2011)",
-      "Nankama (2011)",
-      "Sami Rama (1986)",
-      "Sandwidi Pierre (1984)",
-      "3ème Régiment (2003)",
-      "Akilignouma (2012)"
+      "Orchestre Dafra Star De Bobo-Dioulasso (1976)",
+      "Sandwidi Pierre (1975)",
+      "Le Larle-Naaba Et Sa Troupe Folklorique (1975)",
+      "Afro Soul System (1976)",
+      "Cissé Abdoulaye (1975)",
+      "Echo Del Africa (1975)",
+      "Maurice Sempore (1975)",
+      "Amity Meria (1981)"
     ],
     "discogsSource": {
       "source": "dump",
@@ -2878,22 +2879,22 @@
       "addedReleases": 0
     },
     "merge": {
-      "committedBefore": 166,
-      "committedAfter": 189,
-      "added": 23,
-      "widened": 1,
+      "committedBefore": 188,
+      "committedAfter": 230,
+      "added": 42,
+      "widened": 5,
       "skippedNameClash": [],
       "addedSample": [
-        "Asdy Diarra",
-        "Basic Soul",
-        "Konomba Traore",
-        "Maatikara",
-        "Nani Pale",
-        "Negramers",
-        "Pierre Sandwidi",
-        "Alice Aditoua",
-        "Axelle Kidann",
-        "Barack la voix d'or"
+        "Orchestre Dafra Star De Bobo-Dioulasso",
+        "Le Larle-Naaba Et Sa Troupe Folklorique",
+        "Afro Soul System",
+        "Cissé Abdoulaye",
+        "Echo Del Africa",
+        "Jean-Bernard Samboue",
+        "Joseph Salambere",
+        "Kabore Oger",
+        "Monzing Teng Pagba",
+        "Orchestre Du Peuple Melodie Volta"
       ]
     }
   },
@@ -6211,18 +6212,19 @@
   "BJ": {
     "name": "Benin",
     "wikidataMusicians": 146,
-    "discogsReleases": 711,
-    "candidates": 472,
-    "newArtists": 415,
+    "discogsReleases": 1206,
+    "candidates": 602,
+    "newArtists": 525,
     "dropped": {
-      "duplicate": 45,
-      "foreignCatalog": 7,
+      "duplicate": 59,
+      "foreignCatalog": 9,
       "wikidataCrosswalk": 3
     },
     "recordGuard": {
       "countryMismatch": 0,
       "noCountry": 0,
-      "unfetchedSkipped": 0
+      "unfetchedSkipped": 0,
+      "filedAfterRename": 3
     },
     "foreignByOrigin": 0,
     "occupationAdmission": {
@@ -6310,19 +6312,19 @@
     },
     "keptDespiteNameHit": {
       "fuzzyKept": 0,
-      "collisionKept": 29,
-      "uncorroboratedKept": 30
+      "collisionKept": 39,
+      "uncorroboratedKept": 38
     },
-    "dated": 162,
+    "dated": 183,
     "sample": [
-      "Yedenou Adjahoui & Son Groupe Folklorique D'Avrankou (1975)",
-      "Gnonnas Pedro Et Ses Dadjes (1979)",
-      "Tohon Stanislas (1977)",
-      "L'Orchestre Les Perles Noires Du Benin (1976)",
-      "Les Sympathics (1978)",
-      "Adjaho G. Coffi (1963)",
-      "Assa-Cica (1980)",
-      "Eboa Lotin (1976)"
+      "Yedenou Adjahoui & Son Groupe Folklorique D'Avrankou (1969)",
+      "Anatole Houndeffo Dit Allokpon Et Son Groupe (1970)",
+      "Super Star De Ouidah (1965)",
+      "Clément Mêlomê (1973)",
+      "Orchestre Anassoa-Jazz De Parakou Dahomey (1965)",
+      "Orchestre Anos Band De Parakou Nord - Dahomey (1971)",
+      "Orchestre Renova-Band D'Abomey Dahomey (1968)",
+      "Gnonnas Pedro Et Ses Dadjes (1979)"
     ],
     "discogsSource": {
       "source": "dump",
@@ -6330,24 +6332,24 @@
       "addedReleases": 0
     },
     "merge": {
-      "committedBefore": 373,
-      "committedAfter": 391,
-      "added": 18,
-      "widened": 0,
+      "committedBefore": 389,
+      "committedAfter": 499,
+      "added": 110,
+      "widened": 33,
       "skippedNameClash": [
         "Togbe Yeton ↔ Togbe Yeton"
       ],
       "addedSample": [
-        "Ayôdélé",
-        "BMG Yari",
-        "Fanny Senan",
-        "Fat B",
-        "First King",
-        "Fo Logozo",
-        "Manzor",
-        "MASS BABY",
-        "Oluwa Kêmy",
-        "Sedo Tossou"
+        "Germaine Jourias",
+        "Orchestre Daho-Melo",
+        "Age Vodu Band",
+        "Akpla Ballo Simon",
+        "Orchestre De La Gendarmerie Nationale De La Republique Du Dahomey",
+        "Amakpavi Djifa",
+        "Koffi Negro",
+        "Les Elèves Du P.S.J.A.",
+        "Optat Do Behanzin",
+        "Orchestre Precious Stones"
       ]
     }
   },

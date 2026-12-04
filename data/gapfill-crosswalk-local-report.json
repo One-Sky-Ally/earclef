@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03",
+ "generatedAt": "2026-12-04",
  "method": "Local MusicBrainz dump: artist-links (MB url relation to discogs.com/artist/{id}) → linked MB artists → MB country (resolved from city areas too) vs pool country; begin area walked to its country. ID-level evidence only; no name matching anywhere.",
  "sources": {
   "artistLinks": "2026-08-29 01:12:49.517397+00",
@@ -7,13 +7,13 @@
   "areas": "2026-09-05 00:12:01.832412+00"
  },
  "totals": {
-  "entriesWithDiscogsId": 18226,
-  "entriesWithMbLink": 1827
+  "entriesWithDiscogsId": 18113,
+  "entriesWithMbLink": 1584
  },
  "byClass": {
-  "local-dedup-miss": 245,
-  "unplaced": 1124,
-  "foreign-catalog": 452,
+  "local-dedup-miss": 247,
+  "unplaced": 1140,
+  "foreign-catalog": 189,
   "historical-area": 9
  },
  "leaks": [
@@ -80,54 +80,6 @@
    "poolMbArea": "Kosovo",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "TT",
-   "gapFillName": "Winston Jones",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 701295,
-   "mbid": "006161a3-d1f0-475f-a406-dfd12055fb99",
-   "mbName": "Winston Jones",
-   "mbType": "Person",
-   "mbArea": "Jamaica",
-   "mbAreaCountry": "JM",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Trinidad and Tobago",
-   "mbDisambiguation": "Jamaican reggae artist/producer",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "VN",
-   "gapFillName": "譚順成",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3206423,
-   "mbid": "002c435a-d7ae-4dbc-87ff-d6169892e0dc",
-   "mbName": "譚順成",
-   "mbType": "Person",
-   "mbArea": "Taiwan",
-   "mbAreaCountry": "TW",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Vietnam",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "FJ",
-   "gapFillName": "Manila Ice",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 6992540,
-   "mbid": "0016e0c5-5dca-486b-a504-275c000b3729",
-   "mbName": "Giovanni Scorpio",
-   "mbType": null,
-   "mbArea": "Denver",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Fiji",
-   "mbDisambiguation": "Formally \"Manila Ice\"",
-   "class": "foreign-catalog"
   },
   {
    "pool": "KZ",
@@ -290,22 +242,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "AL",
-   "gapFillName": "Tomy Montana",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2322342,
-   "mbid": "020b038a-8bfb-48a6-b82d-213059b78419",
-   "mbName": "Tomy Montana",
-   "mbType": "Person",
-   "mbArea": "Hungary",
-   "mbAreaCountry": "HU",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Albania",
-   "mbDisambiguation": "Kovács Tamás",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "ZM",
    "gapFillName": "Peter Tsotsi",
    "gapFillSource": "discogs",
@@ -434,22 +370,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "XK",
-   "gapFillName": "Primal Beat",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3630515,
-   "mbid": "02ba3c2c-61db-46dd-8579-f7e90d1e2876",
-   "mbName": "Primal Beat",
-   "mbType": "Group",
-   "mbArea": "Lugano",
-   "mbAreaCountry": "CH",
-   "mbBeginArea": "Italy",
-   "mbBeginAreaCountry": "Italy",
-   "poolMbArea": "Kosovo",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "GN",
    "gapFillName": "Super Lion",
    "gapFillSource": "discogs",
@@ -544,22 +464,6 @@
    "poolMbArea": "Uzbekistan",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "NI",
-   "gapFillName": "George Weldon",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 867991,
-   "mbid": "03def428-7894-4efc-b8bf-64936d67d77e",
-   "mbName": "George Weldon",
-   "mbType": "Person",
-   "mbArea": "United Kingdom",
-   "mbAreaCountry": "GB",
-   "mbBeginArea": "Chichester",
-   "mbBeginAreaCountry": "United Kingdom",
-   "poolMbArea": "Nicaragua",
-   "mbDisambiguation": "conductor",
-   "class": "foreign-catalog"
   },
   {
    "pool": "FJ",
@@ -802,22 +706,6 @@
    "class": "local-dedup-miss"
   },
   {
-   "pool": "AL",
-   "gapFillName": "Chappell",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 751609,
-   "mbid": "05fd8f46-ff59-4c73-97ab-1a3b319162e8",
-   "mbName": "Chappell",
-   "mbType": "Person",
-   "mbArea": "Netherlands",
-   "mbAreaCountry": "NL",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Albania",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "CM",
    "gapFillName": "Jean-Karl Dikoto Mandengue",
    "gapFillSource": "discogs",
@@ -898,22 +786,6 @@
    "class": "foreign-catalog"
   },
   {
-   "pool": "KZ",
-   "gapFillName": "Seethr",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 7072157,
-   "mbid": "05df7f3f-abf5-4447-8dde-2c5a8da02fcf",
-   "mbName": "Seethr",
-   "mbType": "Group",
-   "mbArea": "Belgium",
-   "mbAreaCountry": "BE",
-   "mbBeginArea": "Antwerp",
-   "mbBeginAreaCountry": "Belgium",
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "Belgian sludge / black metal band",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "CM",
    "gapFillName": "Samy Diko",
    "gapFillSource": "discogs",
@@ -960,22 +832,6 @@
    "poolMbArea": "Burkina Faso",
    "mbDisambiguation": "percussionist and vocalist",
    "class": "unplaced"
-  },
-  {
-   "pool": "XK",
-   "gapFillName": "Ricky Cross",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 5297096,
-   "mbid": "0585a0a9-e55a-4292-8cda-954e02a67e1d",
-   "mbName": "Ricky Cross",
-   "mbType": "Person",
-   "mbArea": "Viana do Castelo",
-   "mbAreaCountry": "PT",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kosovo",
-   "mbDisambiguation": "Techno Producer",
-   "class": "foreign-catalog"
   },
   {
    "pool": "NI",
@@ -1154,22 +1010,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "LY",
-   "gapFillName": "أمين عبد القادر",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3820391,
-   "mbid": "0772d43c-b090-4596-a710-3d7d55c175ad",
-   "mbName": "الشيخ أمين عبد القادر",
-   "mbType": "Person",
-   "mbArea": "Alexandria",
-   "mbAreaCountry": "EG",
-   "mbBeginArea": "Egypt",
-   "mbBeginAreaCountry": "Egypt",
-   "poolMbArea": "Libya",
-   "mbDisambiguation": "Sheikh Amin Abdel Qader",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "BD",
    "gapFillName": "ওয়ারফেইজ",
    "gapFillSource": "discogs",
@@ -1344,22 +1184,6 @@
    "poolMbArea": "Uzbekistan",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "TT",
-   "gapFillName": "Ophélia Olivaccé-Marie",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1727573,
-   "mbid": "0ac36021-7d2f-4f40-9c45-c77bd2e9ea16",
-   "mbName": "Ophelia",
-   "mbType": "Person",
-   "mbArea": "Dominica",
-   "mbAreaCountry": "DM",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Trinidad and Tobago",
-   "mbDisambiguation": "Ophelia Marie, Dominican singer",
-   "class": "foreign-catalog"
   },
   {
    "pool": "TT",
@@ -1570,38 +1394,6 @@
    "class": "local-dedup-miss"
   },
   {
-   "pool": "PY",
-   "gapFillName": "Hugo Bistolfi",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2562988,
-   "mbid": "0cc85a84-2726-4fbd-bd01-7e8966bc7a89",
-   "mbName": "Hugo Bistolfi",
-   "mbType": "Person",
-   "mbArea": "Argentina",
-   "mbAreaCountry": "AR",
-   "mbBeginArea": "Buenos Aires",
-   "mbBeginAreaCountry": "Argentina",
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "CM",
-   "gapFillName": "Pambou-Tchicaya Tchico",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3696327,
-   "mbid": "0c265659-6e22-4b30-8075-52b624df5616",
-   "mbName": "Tchicaya Tchico",
-   "mbType": "Person",
-   "mbArea": "Congo",
-   "mbAreaCountry": "CG",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Cameroon",
-   "mbDisambiguation": "Congolese musician",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "XK",
    "gapFillName": "Confluence",
    "gapFillSource": "discogs",
@@ -1696,22 +1488,6 @@
    "poolMbArea": "Ethiopia",
    "mbDisambiguation": "",
    "class": "local-dedup-miss"
-  },
-  {
-   "pool": "CD",
-   "gapFillName": "Franco Rago",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 466636,
-   "mbid": "0d676a00-0ed0-4dc4-a188-e25cf09400ee",
-   "mbName": "Franco Rago",
-   "mbType": "Person",
-   "mbArea": "Italy",
-   "mbAreaCountry": "IT",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Democratic Republic of the Congo",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "KG",
@@ -1856,22 +1632,6 @@
    "poolMbArea": "Kyrgyzstan",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "PY",
-   "gapFillName": "RRayen",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3918794,
-   "mbid": "0ee2beae-0fd5-46ad-a212-c0db20584a9b",
-   "mbName": "RRayen",
-   "mbType": "Person",
-   "mbArea": "Argentina",
-   "mbAreaCountry": "AR",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "GY",
@@ -2034,6 +1794,22 @@
    "class": "unplaced"
   },
   {
+   "pool": "BJ",
+   "gapFillName": "Amenoudji",
+   "gapFillSource": "discogs",
+   "discogsArtistId": 511080,
+   "mbid": "0f2a9aff-2778-4891-87af-d9c5bc2a0d92",
+   "mbName": "Amenoudji \"Vicky\" Joseph",
+   "mbType": "Person",
+   "mbArea": null,
+   "mbAreaCountry": null,
+   "mbBeginArea": null,
+   "mbBeginAreaCountry": null,
+   "poolMbArea": "Benin",
+   "mbDisambiguation": "",
+   "class": "unplaced"
+  },
+  {
    "pool": "GY",
    "gapFillName": "The Four Lords",
    "gapFillSource": "discogs",
@@ -2130,22 +1906,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "ZM",
-   "gapFillName": "Bozi Boziana",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1774544,
-   "mbid": "10787a52-f305-44d5-bf6a-6e61da662ac7",
-   "mbName": "Bozi Boziana",
-   "mbType": "Person",
-   "mbArea": "Kinshasa",
-   "mbAreaCountry": "CD",
-   "mbBeginArea": "Democratic Republic of the Congo",
-   "mbBeginAreaCountry": "Democratic Republic of the Congo",
-   "poolMbArea": "Zambia",
-   "mbDisambiguation": "singer",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "NI",
    "gapFillName": "Grupo Alpha",
    "gapFillSource": "discogs",
@@ -2162,20 +1922,20 @@
    "class": "unplaced"
   },
   {
-   "pool": "KZ",
-   "gapFillName": "Morbid Gorgeous Girl",
+   "pool": "BJ",
+   "gapFillName": "Super Jheevs Des Paillotes De Bohican",
    "gapFillSource": "discogs",
-   "discogsArtistId": 8161475,
-   "mbid": "10f029b0-9e0f-416b-982c-53e9f45de6c7",
-   "mbName": "Morbid Gorgeous Girl",
-   "mbType": null,
-   "mbArea": "Costa Rica",
-   "mbAreaCountry": "CR",
+   "discogsArtistId": 1124438,
+   "mbid": "1186b569-00e4-498f-a9d6-ca39ec7f0b67",
+   "mbName": "Orchestre Super Jheevs Des Paillotes",
+   "mbType": "Group",
+   "mbArea": null,
+   "mbAreaCountry": null,
    "mbBeginArea": null,
    "mbBeginAreaCountry": null,
-   "poolMbArea": "Kazakhstan",
+   "poolMbArea": "Benin",
    "mbDisambiguation": "",
-   "class": "foreign-catalog"
+   "class": "unplaced"
   },
   {
    "pool": "JO",
@@ -2546,38 +2306,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "AM",
-   "gapFillName": "Hedström & Pflug",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 9699919,
-   "mbid": "148fcd9b-f731-44c5-a95d-92c2feb4182a",
-   "mbName": "Hedström & Pflug",
-   "mbType": "Group",
-   "mbArea": "Heidelberg",
-   "mbAreaCountry": "DE",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Armenia",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "ZM",
-   "gapFillName": "Maze Featuring Frankie Beverly",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 30719,
-   "mbid": "1560a7c0-ac1a-47c0-a293-c35d1506063c",
-   "mbName": "Maze",
-   "mbType": "Group",
-   "mbArea": "San Francisco",
-   "mbAreaCountry": "US",
-   "mbBeginArea": "Philadelphia",
-   "mbBeginAreaCountry": "United States",
-   "poolMbArea": "Zambia",
-   "mbDisambiguation": "US funk/disco group, featuring Frankie Beverly",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "ZM",
    "gapFillName": "Khiama Boys",
    "gapFillSource": "discogs",
@@ -2818,38 +2546,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "GH",
-   "gapFillName": "Segun Bucknor & His Revolution",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 307015,
-   "mbid": "18ac9aa7-ee41-484b-9059-fe86e7fedf50",
-   "mbName": "Segun Bucknor & His Revolution",
-   "mbType": "Group",
-   "mbArea": "Nigeria",
-   "mbAreaCountry": "NG",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Ghana",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "GH",
-   "gapFillName": "The Flames",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1536122,
-   "mbid": "18d7d9b5-ddb5-4ae8-a848-6e8c432b0f6f",
-   "mbName": "The Flames",
-   "mbType": "Group",
-   "mbArea": "South Africa",
-   "mbAreaCountry": "ZA",
-   "mbBeginArea": "Durban",
-   "mbBeginAreaCountry": "South Africa",
-   "poolMbArea": "Ghana",
-   "mbDisambiguation": "1960s-1970s South African/UK/US band",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "TT",
    "gapFillName": "Bally",
    "gapFillSource": "discogs",
@@ -3074,22 +2770,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "LK",
-   "gapFillName": "Juan Deminicis",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1372316,
-   "mbid": "1a090442-d5a7-4d16-a7ae-4f513d5490b4",
-   "mbName": "Juan Deminicis",
-   "mbType": "Person",
-   "mbArea": "Buenos Aires",
-   "mbAreaCountry": "AR",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Sri Lanka",
-   "mbDisambiguation": "Electronic music DJ & producer from Buenos Aires, Argentina",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "GH",
    "gapFillName": "Osei Kofi",
    "gapFillSource": "discogs",
@@ -3138,22 +2818,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "MD",
-   "gapFillName": "Jaki Nelson",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 6597831,
-   "mbid": "1b26b394-8129-416b-a224-207193072a48",
-   "mbName": "Jaki Nelson",
-   "mbType": "Person",
-   "mbArea": "Los Angeles",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "VN",
    "gapFillName": "Vân Sơn",
    "gapFillSource": "discogs",
@@ -3168,22 +2832,6 @@
    "poolMbArea": "Vietnam",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "ZM",
-   "gapFillName": "Lady Isa",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2999094,
-   "mbid": "1bdf98a9-b93f-4213-b09f-320c44a093ac",
-   "mbName": "Lady Isa",
-   "mbType": "Person",
-   "mbArea": "Democratic Republic of the Congo",
-   "mbAreaCountry": "CD",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Zambia",
-   "mbDisambiguation": "Congolese/Zairean singer",
-   "class": "foreign-catalog"
   },
   {
    "pool": "BJ",
@@ -3282,22 +2930,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "ZM",
-   "gapFillName": "Faya Tess",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1811307,
-   "mbid": "1c5ec0d9-90d2-463e-b533-d6728f8963cb",
-   "mbName": "Faya Tess",
-   "mbType": "Person",
-   "mbArea": "Democratic Republic of the Congo",
-   "mbAreaCountry": "CD",
-   "mbBeginArea": "Kinshasa",
-   "mbBeginAreaCountry": "Democratic Republic of the Congo",
-   "poolMbArea": "Zambia",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "SN",
    "gapFillName": "Senemali",
    "gapFillSource": "discogs",
@@ -3394,38 +3026,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "GA",
-   "gapFillName": "Musique Des Gardiens De La Paix",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1787599,
-   "mbid": "1d567f80-6ca7-41ce-9e27-57925fd4ba35",
-   "mbName": "Orchestre d’harmonie des gardiens de la paix de Paris",
-   "mbType": "Orchestra",
-   "mbArea": "Paris",
-   "mbAreaCountry": "FR",
-   "mbBeginArea": "Paris",
-   "mbBeginAreaCountry": "France",
-   "poolMbArea": "Gabon",
-   "mbDisambiguation": "subgroup",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "GA",
-   "gapFillName": "Musique Des Gardiens De La Paix",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1787599,
-   "mbid": "71ca8fa0-ecc5-4686-b609-78e47a57f75d",
-   "mbName": "Musique des gardiens de la paix de la Préfecture de police de Paris",
-   "mbType": "Orchestra",
-   "mbArea": "Paris",
-   "mbAreaCountry": "FR",
-   "mbBeginArea": "Paris",
-   "mbBeginAreaCountry": "France",
-   "poolMbArea": "Gabon",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "CD",
    "gapFillName": "Djodjo Ikomo",
    "gapFillSource": "discogs",
@@ -3520,22 +3120,6 @@
    "poolMbArea": "Armenia",
    "mbDisambiguation": "",
    "class": "local-dedup-miss"
-  },
-  {
-   "pool": "KZ",
-   "gapFillName": "Sangue Nero",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 5922084,
-   "mbid": "1e96801a-5854-426a-b40b-efd6bc128dd4",
-   "mbName": "Sangue Nero",
-   "mbType": null,
-   "mbArea": "Italy",
-   "mbAreaCountry": "IT",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "KP",
@@ -3762,38 +3346,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "QA",
-   "gapFillName": "Danny Serrano",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1589023,
-   "mbid": "20145f11-2bd6-4755-bd9f-0deee794ac70",
-   "mbName": "Danny Serrano",
-   "mbType": "Person",
-   "mbArea": "Madrid",
-   "mbAreaCountry": "ES",
-   "mbBeginArea": "Spain",
-   "mbBeginAreaCountry": "Spain",
-   "poolMbArea": "Qatar",
-   "mbDisambiguation": "Spanish DJ/producer based in Madrid",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "AM",
-   "gapFillName": "Sontraud Speidel",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3620818,
-   "mbid": "202d6b4a-995b-4f5d-a9c7-59fa6cf87192",
-   "mbName": "Sontraud Speidel",
-   "mbType": "Person",
-   "mbArea": "Germany",
-   "mbAreaCountry": "DE",
-   "mbBeginArea": "Karlsruhe",
-   "mbBeginAreaCountry": "Germany",
-   "poolMbArea": "Armenia",
-   "mbDisambiguation": "pianist/teacher",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "AL",
    "gapFillName": "The Starfuckerz",
    "gapFillSource": "discogs",
@@ -3872,22 +3424,6 @@
    "poolMbArea": "Trinidad and Tobago",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "KZ",
-   "gapFillName": "Six-Score",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2795163,
-   "mbid": "21ef2e7c-8d9d-4f29-92de-8017d130c18f",
-   "mbName": "Six-Score",
-   "mbType": "Group",
-   "mbArea": "Austria",
-   "mbAreaCountry": "AT",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "Austrian grindcore",
-   "class": "foreign-catalog"
   },
   {
    "pool": "TT",
@@ -4306,22 +3842,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "AL",
-   "gapFillName": "Michael Lepond",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 541917,
-   "mbid": "2563f015-fc77-4cca-bc83-1e6ba6991c64",
-   "mbName": "Michael LePond",
-   "mbType": "Person",
-   "mbArea": "United States",
-   "mbAreaCountry": "US",
-   "mbBeginArea": "Newark",
-   "mbBeginAreaCountry": "United States",
-   "poolMbArea": "Albania",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "SR",
    "gapFillName": "Brainwash",
    "gapFillSource": "discogs",
@@ -4432,22 +3952,6 @@
    "poolMbArea": "Uzbekistan",
    "mbDisambiguation": "Lola Yuldasheva - Uzbek singer, songwriter, film actress",
    "class": "local-dedup-miss"
-  },
-  {
-   "pool": "GH",
-   "gapFillName": "Harvey Scales",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 348505,
-   "mbid": "26e7652b-686b-4c39-805a-45e8ed8d68b2",
-   "mbName": "Harvey Scales",
-   "mbType": "Person",
-   "mbArea": "United States",
-   "mbAreaCountry": "US",
-   "mbBeginArea": "Osceola",
-   "mbBeginAreaCountry": "United States",
-   "poolMbArea": "Ghana",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "GH",
@@ -4594,6 +4098,22 @@
    "class": "foreign-catalog"
   },
   {
+   "pool": "BJ",
+   "gapFillName": "Moussa Mama Franco",
+   "gapFillSource": "discogs",
+   "discogsArtistId": 1538875,
+   "mbid": "27f64664-1a4f-46b4-9075-e2cc7f2c2411",
+   "mbName": "Moussa Mama Djima",
+   "mbType": "Person",
+   "mbArea": null,
+   "mbAreaCountry": null,
+   "mbBeginArea": null,
+   "mbBeginAreaCountry": null,
+   "poolMbArea": "Benin",
+   "mbDisambiguation": "musician",
+   "class": "unplaced"
+  },
+  {
    "pool": "GL",
    "gapFillName": "DDR",
    "gapFillSource": "discogs",
@@ -4671,22 +4191,6 @@
    "mbBeginAreaCountry": null,
    "poolMbArea": "Mali",
    "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "XK",
-   "gapFillName": "Ana Rs",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 5684494,
-   "mbid": "284e671f-b30b-45f0-97bd-d0ce09b897c0",
-   "mbName": "Ana Rs",
-   "mbType": "Person",
-   "mbArea": "Herceg Novi",
-   "mbAreaCountry": "ME",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kosovo",
-   "mbDisambiguation": "Techno DJ and producer",
    "class": "foreign-catalog"
   },
   {
@@ -4866,22 +4370,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "MD",
-   "gapFillName": "Sișu Tudor",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 7002840,
-   "mbid": "2adbae29-0f05-447f-a952-2a9a4a5d6123",
-   "mbName": "Sișu",
-   "mbType": "Person",
-   "mbArea": "Romania",
-   "mbAreaCountry": "RO",
-   "mbBeginArea": "Romania",
-   "mbBeginAreaCountry": "Romania",
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "Romanian artist",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "CD",
    "gapFillName": "Roger Izeidi",
    "gapFillSource": "discogs",
@@ -4914,36 +4402,20 @@
    "class": "local-dedup-miss"
   },
   {
-   "pool": "NP",
-   "gapFillName": "Dáša Fon Fľaša",
+   "pool": "BF",
+   "gapFillName": "Nabollé John Oumar",
    "gapFillSource": "discogs",
-   "discogsArtistId": 2727322,
-   "mbid": "2ad8df7d-7206-470a-abca-8cbf7064b63f",
-   "mbName": "Dáša Fon Fľaša",
-   "mbType": "Person",
-   "mbArea": "Slovakia",
-   "mbAreaCountry": "SK",
+   "discogsArtistId": 4882845,
+   "mbid": "2a89005c-c0c4-4694-bca4-4fc22ad24f05",
+   "mbName": "John Oumar Nabollé",
+   "mbType": null,
+   "mbArea": null,
+   "mbAreaCountry": null,
    "mbBeginArea": null,
    "mbBeginAreaCountry": null,
-   "poolMbArea": "Nepal",
-   "mbDisambiguation": "Slovak acoustic punk performer, owner of the Burina Records.",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "PY",
-   "gapFillName": "Desangre",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3772755,
-   "mbid": "2a80a89a-a772-4919-9608-edfaf067916d",
-   "mbName": "Desangre",
-   "mbType": "Group",
-   "mbArea": "Mexico",
-   "mbAreaCountry": "MX",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "Death Metal Band",
-   "class": "foreign-catalog"
+   "poolMbArea": "Burkina Faso",
+   "mbDisambiguation": "",
+   "class": "unplaced"
   },
   {
    "pool": "BJ",
@@ -4960,22 +4432,6 @@
    "poolMbArea": "Benin",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "KZ",
-   "gapFillName": "Alex Zadvorniy",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2827826,
-   "mbid": "2a339bff-e53a-405b-9413-bcae79791b3c",
-   "mbName": "Alex Zadvorniy",
-   "mbType": "Person",
-   "mbArea": "Ukraine",
-   "mbAreaCountry": "UA",
-   "mbBeginArea": "Ukraine",
-   "mbBeginAreaCountry": "Ukraine",
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "techno producer",
-   "class": "foreign-catalog"
   },
   {
    "pool": "TZ",
@@ -5024,38 +4480,6 @@
    "poolMbArea": "Timor-Leste",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "PY",
-   "gapFillName": "Radek Kopel",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 589134,
-   "mbid": "2bd4d73e-55ba-4577-bacd-030080cdd200",
-   "mbName": "Radek Kopel",
-   "mbType": "Person",
-   "mbArea": "Most",
-   "mbAreaCountry": "CZ",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "noise musician",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "PY",
-   "gapFillName": "Radek Kopel",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 589134,
-   "mbid": "483d606a-c502-4bc0-85a3-376aad709322",
-   "mbName": "RDKPL",
-   "mbType": "Person",
-   "mbArea": "Most",
-   "mbAreaCountry": "CZ",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "Czech noise artist Radek Kopel",
-   "class": "foreign-catalog"
   },
   {
    "pool": "AM",
@@ -5170,22 +4594,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "KZ",
-   "gapFillName": "Psychic Dose",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 4763300,
-   "mbid": "2cf8842a-2228-4978-bd1f-5ceb5588bc4d",
-   "mbName": "Psychic Dose",
-   "mbType": "Group",
-   "mbArea": "Fort Myers",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "TT",
    "gapFillName": "Roy Alton",
    "gapFillSource": "discogs",
@@ -5232,22 +4640,6 @@
    "poolMbArea": "Uzbekistan",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "AM",
-   "gapFillName": "Bynomic",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 6787711,
-   "mbid": "2c536523-f558-4580-af61-423290d8db69",
-   "mbName": "Bynomic",
-   "mbType": "Person",
-   "mbArea": "Rüti",
-   "mbAreaCountry": "CH",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Armenia",
-   "mbDisambiguation": "electronic music producer",
-   "class": "foreign-catalog"
   },
   {
    "pool": "NP",
@@ -5362,22 +4754,6 @@
    "class": "local-dedup-miss"
   },
   {
-   "pool": "BZ",
-   "gapFillName": "Jizz",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 4924229,
-   "mbid": "2d3e9446-9e96-4bbe-927b-b566b2eefefc",
-   "mbName": "Jizz",
-   "mbType": "Person",
-   "mbArea": "Yucatán",
-   "mbAreaCountry": "MX",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Belize",
-   "mbDisambiguation": "DJ and producer from south of Mexico",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "PS",
    "gapFillName": "Rasha Nahas",
    "gapFillSource": "wikidata",
@@ -5391,38 +4767,6 @@
    "mbBeginAreaCountry": "Israel",
    "poolMbArea": "Palestine",
    "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "FJ",
-   "gapFillName": "Generaction X",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 6341124,
-   "mbid": "2d93f828-8da9-4128-9cab-400795ecff0b",
-   "mbName": "ɢᴇɴᴇʀᴀᴄᴛɪᴏɴ x",
-   "mbType": "Person",
-   "mbArea": "Amsterdam",
-   "mbAreaCountry": "NL",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Fiji",
-   "mbDisambiguation": "vaporwave",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "KZ",
-   "gapFillName": "Shitstormtrooper",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 5948619,
-   "mbid": "2deac83d-2d9b-478c-baa3-12574595f7b8",
-   "mbName": "Shitstormtrooper",
-   "mbType": "Group",
-   "mbArea": "Houston",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "Houston, TX powerviolence",
    "class": "foreign-catalog"
   },
   {
@@ -5488,38 +4832,6 @@
    "poolMbArea": "Trinidad and Tobago",
    "mbDisambiguation": "Calypso singer",
    "class": "local-dedup-miss"
-  },
-  {
-   "pool": "SR",
-   "gapFillName": "Is Haryanto",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3447292,
-   "mbid": "2e54f479-3dbc-429a-98d8-7f2cedbdc2df",
-   "mbName": "Is Haryanto",
-   "mbType": "Person",
-   "mbArea": "Indonesia",
-   "mbAreaCountry": "ID",
-   "mbBeginArea": "Tegal",
-   "mbBeginAreaCountry": "Indonesia",
-   "poolMbArea": "Suriname",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "AM",
-   "gapFillName": "Nicolas Leonelli",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 7468964,
-   "mbid": "2ec2b58b-e65f-4c00-9589-60fdb92ae23b",
-   "mbName": "Nicolas Leonelli",
-   "mbType": "Person",
-   "mbArea": "Buenos Aires",
-   "mbAreaCountry": "AR",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Armenia",
-   "mbDisambiguation": "DJ/producer",
-   "class": "foreign-catalog"
   },
   {
    "pool": "GY",
@@ -5664,38 +4976,6 @@
    "poolMbArea": "Jordan",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "AM",
-   "gapFillName": "Dylan Deck",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 5226876,
-   "mbid": "2fd669d0-49d9-4bd3-b81a-0ee4607ae5e5",
-   "mbName": "Dylan Deck",
-   "mbType": "Person",
-   "mbArea": "Ħamrun",
-   "mbAreaCountry": "MT",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Armenia",
-   "mbDisambiguation": "DJ/producer",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "XK",
-   "gapFillName": "Pushmann",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 5051316,
-   "mbid": "2f858477-34ff-4cf9-82a9-929f38ea9cec",
-   "mbName": "Pushmann",
-   "mbType": "Person",
-   "mbArea": "Spain",
-   "mbAreaCountry": "ES",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kosovo",
-   "mbDisambiguation": "Spanish techno DJ/producer Victor M. Villa",
-   "class": "foreign-catalog"
   },
   {
    "pool": "MD",
@@ -6002,22 +5282,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "PY",
-   "gapFillName": "Joe Cocker",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 124497,
-   "mbid": "32f2d6bd-c22b-42cf-a7bc-0c4b48cd2bcb",
-   "mbName": "Joe Cocker",
-   "mbType": "Person",
-   "mbArea": "United Kingdom",
-   "mbAreaCountry": "GB",
-   "mbBeginArea": "Crookes",
-   "mbBeginAreaCountry": "United Kingdom",
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "AM",
    "gapFillName": "Armen Ksajikian",
    "gapFillSource": "wikidata",
@@ -6034,20 +5298,20 @@
    "class": "foreign-catalog"
   },
   {
-   "pool": "NP",
-   "gapFillName": "Jean-Philippe Rykiel",
+   "pool": "BJ",
+   "gapFillName": "Audio Rama Orchestra",
    "gapFillSource": "discogs",
-   "discogsArtistId": 179738,
-   "mbid": "3200dead-3991-4b4a-8af9-f2bd6bbc7e81",
-   "mbName": "Jean-Philippe Rykiel",
-   "mbType": "Person",
-   "mbArea": "France",
-   "mbAreaCountry": "FR",
-   "mbBeginArea": "Boulogne-Billancourt",
-   "mbBeginAreaCountry": "France",
-   "poolMbArea": "Nepal",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
+   "discogsArtistId": 3926271,
+   "mbid": "3244cccd-66a5-41ea-a251-9c6556e46f30",
+   "mbName": "Orchestra Audiorama",
+   "mbType": null,
+   "mbArea": null,
+   "mbAreaCountry": null,
+   "mbBeginArea": null,
+   "mbBeginAreaCountry": null,
+   "poolMbArea": "Benin",
+   "mbDisambiguation": "Ivory Coast",
+   "class": "unplaced"
   },
   {
    "pool": "AL",
@@ -6259,6 +5523,22 @@
   },
   {
    "pool": "BJ",
+   "gapFillName": "Aime Orchis Mathey",
+   "gapFillSource": "discogs",
+   "discogsArtistId": 5377119,
+   "mbid": "34d6b16a-91dd-42e4-afe9-ee57fc2dcff0",
+   "mbName": "Aimé Orchis Mathey",
+   "mbType": null,
+   "mbArea": null,
+   "mbAreaCountry": null,
+   "mbBeginArea": null,
+   "mbBeginAreaCountry": null,
+   "poolMbArea": "Benin",
+   "mbDisambiguation": "",
+   "class": "unplaced"
+  },
+  {
+   "pool": "BJ",
    "gapFillName": "Agbletoe Agbote",
    "gapFillSource": "discogs",
    "discogsArtistId": 3560808,
@@ -6402,22 +5682,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "PY",
-   "gapFillName": "Enrique Iglesias",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 87582,
-   "mbid": "35f866dc-c061-48ba-8157-cf2e0eac4857",
-   "mbName": "Enrique Iglesias",
-   "mbType": "Person",
-   "mbArea": "Spain",
-   "mbAreaCountry": "ES",
-   "mbBeginArea": "Madrid",
-   "mbBeginAreaCountry": "Spain",
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "Spanish pop singer",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "MD",
    "gapFillName": "Andy Judge",
    "gapFillSource": "discogs",
@@ -6464,22 +5728,6 @@
    "poolMbArea": "Ghana",
    "mbDisambiguation": "Ghanaian recording artist Elikplim Yao Atiemo aka Lil Shaker",
    "class": "local-dedup-miss"
-  },
-  {
-   "pool": "MD",
-   "gapFillName": "Flavigula",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 5855785,
-   "mbid": "3518aba5-9f91-4973-92c7-f1c19290f1e7",
-   "mbName": "Flavigula",
-   "mbType": "Group",
-   "mbArea": "Earth",
-   "mbAreaCountry": "US",
-   "mbBeginArea": "Logroño",
-   "mbBeginAreaCountry": "Spain",
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "BS",
@@ -6786,38 +6034,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "TT",
-   "gapFillName": "Naked Feet",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 4892076,
-   "mbid": "39e301c1-10fe-4e40-b1ce-844749b1aaa4",
-   "mbName": "Naked Feet",
-   "mbType": "Group",
-   "mbArea": "Dominica",
-   "mbAreaCountry": "DM",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Trinidad and Tobago",
-   "mbDisambiguation": "Cadense lypso band from Dominica.",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "KZ",
-   "gapFillName": "Catharsis Fatalis",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 9155578,
-   "mbid": "3956607a-47a4-431a-8ba3-b97997a4f479",
-   "mbName": "Catharsis Fatalis",
-   "mbType": "Group",
-   "mbArea": "Belgium",
-   "mbAreaCountry": "BE",
-   "mbBeginArea": "Mechelen",
-   "mbBeginAreaCountry": "Belgium",
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "Belgian black metal",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "MW",
    "gapFillName": "Phyzix",
    "gapFillSource": "wikidata",
@@ -6879,38 +6095,6 @@
    "mbBeginAreaCountry": null,
    "poolMbArea": "Uganda",
    "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "ZM",
-   "gapFillName": "Toto Guillaume",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1272023,
-   "mbid": "3a37639d-e0b7-42f7-826e-915f3c4cad6c",
-   "mbName": "Toto Guillaume",
-   "mbType": "Person",
-   "mbArea": "Cameroon",
-   "mbAreaCountry": "CM",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Zambia",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "MD",
-   "gapFillName": "Alexey Union",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3732228,
-   "mbid": "3aee6ca1-482b-4221-be35-d2c573f69a98",
-   "mbName": "Alexey Union",
-   "mbType": "Person",
-   "mbArea": "Sankt-Peterburg",
-   "mbAreaCountry": "RU",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "Russian DJ/producer",
    "class": "foreign-catalog"
   },
   {
@@ -7106,22 +6290,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "PY",
-   "gapFillName": "Lionel Richie",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 69722,
-   "mbid": "3cb25fb2-5547-4b05-adec-1a5e37830d46",
-   "mbName": "Lionel Richie",
-   "mbType": "Person",
-   "mbArea": "United States",
-   "mbAreaCountry": "US",
-   "mbBeginArea": "Tuskegee",
-   "mbBeginAreaCountry": "United States",
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "SZ",
    "gapFillName": "Re-Count",
    "gapFillSource": "discogs",
@@ -7218,22 +6386,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "TT",
-   "gapFillName": "Ranford \"Rannie Bop\" Williams",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 423959,
-   "mbid": "3dd362a8-587a-4918-9810-cce7c7bacd4d",
-   "mbName": "Rannie “Bop” Williams",
-   "mbType": "Person",
-   "mbArea": "Jamaica",
-   "mbAreaCountry": "JM",
-   "mbBeginArea": "Spanish Town",
-   "mbBeginAreaCountry": "Jamaica",
-   "poolMbArea": "Trinidad and Tobago",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "NI",
    "gapFillName": "Nite City",
    "gapFillSource": "discogs",
@@ -7298,22 +6450,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "ZM",
-   "gapFillName": "Margaret Singana",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 77007,
-   "mbid": "3eca8abe-c803-4fa2-91be-fe0a4bb9a587",
-   "mbName": "Margaret Singana",
-   "mbType": "Person",
-   "mbArea": "South Africa",
-   "mbAreaCountry": "ZA",
-   "mbBeginArea": "Queenstown",
-   "mbBeginAreaCountry": "South Africa",
-   "poolMbArea": "Zambia",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "TT",
    "gapFillName": "Anand Yankaran",
    "gapFillSource": "discogs",
@@ -7344,22 +6480,6 @@
    "poolMbArea": "Cameroon",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "PY",
-   "gapFillName": "Sepulchral Voices",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 4050642,
-   "mbid": "3ee68c8a-32ff-4f68-8a31-b1bba4cccdd5",
-   "mbName": "Sepulchral Voices",
-   "mbType": "Group",
-   "mbArea": "Belgium",
-   "mbAreaCountry": "BE",
-   "mbBeginArea": "Sambreville",
-   "mbBeginAreaCountry": "Belgium",
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "Belgian trash / black metal band",
-   "class": "foreign-catalog"
   },
   {
    "pool": "TT",
@@ -7442,36 +6562,20 @@
    "class": "unplaced"
   },
   {
-   "pool": "SN",
-   "gapFillName": "Sekou Bembeya Diabate",
+   "pool": "BF",
+   "gapFillName": "Orchestre Dafra Star De Bobo-Dioulasso",
    "gapFillSource": "discogs",
-   "discogsArtistId": 1017937,
-   "mbid": "3f029b8a-7c3f-45e7-a7b6-90898c23aba8",
-   "mbName": "Sékou 'Bembeya' Diabaté",
-   "mbType": "Person",
-   "mbArea": "Guinea",
-   "mbAreaCountry": "GN",
-   "mbBeginArea": "Faranah",
-   "mbBeginAreaCountry": "Guinea",
-   "poolMbArea": "Senegal",
+   "discogsArtistId": 4158688,
+   "mbid": "3f38c021-cd3e-4f50-881e-91c05f94b4f0",
+   "mbName": "Dafra Star",
+   "mbType": "Orchestra",
+   "mbArea": null,
+   "mbAreaCountry": null,
+   "mbBeginArea": null,
+   "mbBeginAreaCountry": null,
+   "poolMbArea": "Burkina Faso",
    "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "MD",
-   "gapFillName": "Titus1",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 913883,
-   "mbid": "3f468661-6763-4580-804f-254b1cae7777",
-   "mbName": "Titus1",
-   "mbType": "Person",
-   "mbArea": "Calgary",
-   "mbAreaCountry": "CA",
-   "mbBeginArea": "Santiago",
-   "mbBeginAreaCountry": "Chile",
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "Chilean house/electro producer & DJ based in Canada",
-   "class": "foreign-catalog"
+   "class": "unplaced"
   },
   {
    "pool": "TM",
@@ -7504,6 +6608,22 @@
    "poolMbArea": "Cameroon",
    "mbDisambiguation": "Bass player",
    "class": "unplaced"
+  },
+  {
+   "pool": "BJ",
+   "gapFillName": "Attohoun Azaad Sylvain-Kpinda",
+   "gapFillSource": "discogs",
+   "discogsArtistId": 4817908,
+   "mbid": "3fd89040-58a2-4ac9-bda0-73e2b09e3ccf",
+   "mbName": "Attohoun Azaad Sylvain",
+   "mbType": "Person",
+   "mbArea": "Benin",
+   "mbAreaCountry": "BJ",
+   "mbBeginArea": null,
+   "mbBeginAreaCountry": null,
+   "poolMbArea": "Benin",
+   "mbDisambiguation": "",
+   "class": "local-dedup-miss"
   },
   {
    "pool": "AL",
@@ -7618,22 +6738,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "AM",
-   "gapFillName": "Adiss Harmandian",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3412161,
-   "mbid": "40ea5f2c-14cb-48e1-8e73-b6f0bdf7ccf3",
-   "mbName": "Adiss Harmandian",
-   "mbType": "Person",
-   "mbArea": "Los Angeles",
-   "mbAreaCountry": "US",
-   "mbBeginArea": "Beirut",
-   "mbBeginAreaCountry": "Lebanon",
-   "poolMbArea": "Armenia",
-   "mbDisambiguation": "Lebanese-Armenian pop singer",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "NA",
    "gapFillName": "Willie Mbuende",
    "gapFillSource": "discogs",
@@ -7696,38 +6800,6 @@
    "poolMbArea": "Trinidad and Tobago",
    "mbDisambiguation": "Trinidad and Tobago Funk/Soul",
    "class": "local-dedup-miss"
-  },
-  {
-   "pool": "MD",
-   "gapFillName": "Daijo",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 6741896,
-   "mbid": "4166d984-3486-4515-87e9-9b890525d125",
-   "mbName": "DAIJO",
-   "mbType": "Person",
-   "mbArea": "Vancouver",
-   "mbAreaCountry": "CA",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "ZM",
-   "gapFillName": "Orchestre Sega Sega",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2902117,
-   "mbid": "4119fd0b-23b4-46a8-b7d1-93089b12ebdd",
-   "mbName": "Orchestre Sega Sega",
-   "mbType": "Group",
-   "mbArea": "Kenya",
-   "mbAreaCountry": "KE",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Zambia",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "AL",
@@ -8064,22 +7136,6 @@
    "poolMbArea": "Trinidad and Tobago",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "PY",
-   "gapFillName": "Inti Raymi",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2613760,
-   "mbid": "4625918e-a694-4a9c-8b7c-1dd54ffb6ce6",
-   "mbName": "Inti Raymi",
-   "mbType": null,
-   "mbArea": "Bahía Blanca",
-   "mbAreaCountry": "AR",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "CD",
@@ -8514,22 +7570,6 @@
    "class": "foreign-catalog"
   },
   {
-   "pool": "VN",
-   "gapFillName": "Agnes Chan",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1955988,
-   "mbid": "496bd9bb-902a-49ed-9aba-edf430762a14",
-   "mbName": "陳美齡",
-   "mbType": "Person",
-   "mbArea": "Hong Kong",
-   "mbAreaCountry": "HK",
-   "mbBeginArea": "Hong Kong",
-   "mbBeginAreaCountry": "China",
-   "poolMbArea": "Vietnam",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "TT",
    "gapFillName": "Ramdeen Falcon Maharaj",
    "gapFillSource": "discogs",
@@ -8946,22 +7986,6 @@
    "class": "local-dedup-miss"
   },
   {
-   "pool": "FJ",
-   "gapFillName": "dystopian exoplanet",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 12308935,
-   "mbid": "4c8fc9ab-eec1-40b3-8e41-df9f6b64c9de",
-   "mbName": "dystopian exoplanet",
-   "mbType": "Person",
-   "mbArea": "South Carolina",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Fiji",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "SR",
    "gapFillName": "Mighty Botai",
    "gapFillSource": "wikidata",
@@ -8992,22 +8016,6 @@
    "poolMbArea": "Vietnam",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "SN",
-   "gapFillName": "Tata Dindin",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1135474,
-   "mbid": "4d737cc8-1336-459f-89b3-522965adc35f",
-   "mbName": "Tata Dindin",
-   "mbType": "Person",
-   "mbArea": "Gambia",
-   "mbAreaCountry": "GM",
-   "mbBeginArea": "Western",
-   "mbBeginAreaCountry": "Gambia",
-   "poolMbArea": "Senegal",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "ML",
@@ -9104,6 +8112,22 @@
    "poolMbArea": "Trinidad and Tobago",
    "mbDisambiguation": "Soca group",
    "class": "unplaced"
+  },
+  {
+   "pool": "BJ",
+   "gapFillName": "Germaine Jourias",
+   "gapFillSource": "discogs",
+   "discogsArtistId": 3435020,
+   "mbid": "4d3485a2-12b0-4f04-b7d0-44474cdaff0f",
+   "mbName": "Germaine Jourias",
+   "mbType": "Person",
+   "mbArea": "Togo",
+   "mbAreaCountry": "TG",
+   "mbBeginArea": null,
+   "mbBeginAreaCountry": null,
+   "poolMbArea": "Benin",
+   "mbDisambiguation": "",
+   "class": "foreign-catalog"
   },
   {
    "pool": "MD",
@@ -9490,38 +8514,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "MD",
-   "gapFillName": "Maurice Giovannini",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 4285370,
-   "mbid": "50c551f8-0586-4037-b55c-77d7beec1ed3",
-   "mbName": "Maurice Giovannini",
-   "mbType": "Person",
-   "mbArea": "Montréal",
-   "mbAreaCountry": "CA",
-   "mbBeginArea": "Trois-Rivières",
-   "mbBeginAreaCountry": "Canada",
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "Canadian DJ and producer",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "AL",
-   "gapFillName": "Adoo",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2067074,
-   "mbid": "50778f65-a745-49dc-8119-67182fd106fe",
-   "mbName": "ADOO",
-   "mbType": "Person",
-   "mbArea": "Pula",
-   "mbAreaCountry": "HR",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Albania",
-   "mbDisambiguation": "DJ/producer",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "SN",
    "gapFillName": "Daro Mbaye",
    "gapFillSource": "discogs",
@@ -9552,22 +8544,6 @@
    "poolMbArea": "Vietnam",
    "mbDisambiguation": "",
    "class": "local-dedup-miss"
-  },
-  {
-   "pool": "PY",
-   "gapFillName": "Jimmy Page",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 180585,
-   "mbid": "519774a4-3b18-4042-b8c0-927845a616c9",
-   "mbName": "Jimmy Page",
-   "mbType": "Person",
-   "mbArea": "United Kingdom",
-   "mbAreaCountry": "GB",
-   "mbBeginArea": "Heston",
-   "mbBeginAreaCountry": "United Kingdom",
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "CM",
@@ -9714,22 +8690,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "KZ",
-   "gapFillName": "Yezdin",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 8529510,
-   "mbid": "51a027cf-41fb-40f3-aa6f-1d075c21e5cb",
-   "mbName": "Yezdin",
-   "mbType": "Group",
-   "mbArea": "Slovenia",
-   "mbAreaCountry": "SI",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "Slovenian chiptune black metal band",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "VN",
    "gapFillName": "Le Yan",
    "gapFillSource": "wikidata",
@@ -9746,22 +8706,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "NI",
-   "gapFillName": "Los Darts",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2223730,
-   "mbid": "52fd98cb-4d24-467e-95a2-ebb032463185",
-   "mbName": "Los Darts",
-   "mbType": "Group",
-   "mbArea": "Caracas",
-   "mbAreaCountry": "VE",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Nicaragua",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "JO",
    "gapFillName": "Aethereal Arthropod",
    "gapFillSource": "discogs",
@@ -9776,54 +8720,6 @@
    "poolMbArea": "Jordan",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "LK",
-   "gapFillName": "Sistersweet",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 8867128,
-   "mbid": "520ea042-c337-49f8-860b-38215c7a4e25",
-   "mbName": "Sistersweet",
-   "mbType": "Person",
-   "mbArea": "Moscow",
-   "mbAreaCountry": "RU",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Sri Lanka",
-   "mbDisambiguation": "DJ/producer",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "AM",
-   "gapFillName": "Sistersweet",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 8867128,
-   "mbid": "520ea042-c337-49f8-860b-38215c7a4e25",
-   "mbName": "Sistersweet",
-   "mbType": "Person",
-   "mbArea": "Moscow",
-   "mbAreaCountry": "RU",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Armenia",
-   "mbDisambiguation": "DJ/producer",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "XK",
-   "gapFillName": "Modular Phaze",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 4829794,
-   "mbid": "531df90c-e89d-4cd3-8b94-39d139589502",
-   "mbName": "Modular Phaze",
-   "mbType": "Person",
-   "mbArea": "Cali",
-   "mbAreaCountry": "CO",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kosovo",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "AL",
@@ -9922,6 +8818,22 @@
    "class": "unplaced"
   },
   {
+   "pool": "BF",
+   "gapFillName": "Echo Del Africa",
+   "gapFillSource": "discogs",
+   "discogsArtistId": 3413426,
+   "mbid": "5452fb7c-7f9b-4928-8c80-f804ca59595e",
+   "mbName": "Echo Del Africa",
+   "mbType": null,
+   "mbArea": null,
+   "mbAreaCountry": null,
+   "mbBeginArea": null,
+   "mbBeginAreaCountry": null,
+   "poolMbArea": "Burkina Faso",
+   "mbDisambiguation": "",
+   "class": "unplaced"
+  },
+  {
    "pool": "BJ",
    "gapFillName": "Echo Del Africa",
    "gapFillSource": "discogs",
@@ -9936,22 +8848,6 @@
    "poolMbArea": "Benin",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "XK",
-   "gapFillName": "Ronan Teague",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2709268,
-   "mbid": "54fbc54a-99f1-409a-a59c-69a5ed6270c4",
-   "mbName": "Ronan Teague",
-   "mbType": "Person",
-   "mbArea": "Belfast",
-   "mbAreaCountry": "GB",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kosovo",
-   "mbDisambiguation": "Irish techno/tech house DJ",
-   "class": "foreign-catalog"
   },
   {
    "pool": "ER",
@@ -10063,22 +8959,6 @@
    "mbBeginAreaCountry": null,
    "poolMbArea": "Belize",
    "mbDisambiguation": "American electronic music DJ & producer",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "KZ",
-   "gapFillName": "Demonification",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3779328,
-   "mbid": "557bea67-8860-4926-bcd4-56458efb5528",
-   "mbName": "Demonification",
-   "mbType": null,
-   "mbArea": "Singapore",
-   "mbAreaCountry": "SG",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "",
    "class": "foreign-catalog"
   },
   {
@@ -10194,22 +9074,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "NI",
-   "gapFillName": "Los Kipus",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3295142,
-   "mbid": "56391e39-2804-4762-8015-bebd88fc9136",
-   "mbName": "Los Kipus",
-   "mbType": "Group",
-   "mbArea": "Peru",
-   "mbAreaCountry": "PE",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Nicaragua",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "SR",
    "gapFillName": "Onkel Seedo",
    "gapFillSource": "wikidata",
@@ -10272,22 +9136,6 @@
    "poolMbArea": "Trinidad and Tobago",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "PY",
-   "gapFillName": "Pope Francis",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 5247548,
-   "mbid": "5778d5f1-ae14-42bf-9fe9-d79d6feb6835",
-   "mbName": "Pope Francis",
-   "mbType": "Person",
-   "mbArea": "Vatican City",
-   "mbAreaCountry": "VA",
-   "mbBeginArea": "Buenos Aires",
-   "mbBeginAreaCountry": "Argentina",
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "Jorge Mario Bergoglio",
-   "class": "foreign-catalog"
   },
   {
    "pool": "JO",
@@ -10354,22 +9202,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "KZ",
-   "gapFillName": "Ecpatia",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 9992182,
-   "mbid": "57f557d1-e794-4c51-a11a-1276610e0283",
-   "mbName": "Ecpatia",
-   "mbType": "Group",
-   "mbArea": "Costa Rica",
-   "mbAreaCountry": "CR",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "TJ",
    "gapFillName": "Звуковая Артель",
    "gapFillSource": "discogs",
@@ -10418,22 +9250,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "XK",
-   "gapFillName": "Aerodrömme",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1392420,
-   "mbid": "58fc7b20-0409-4649-badc-3862605882c7",
-   "mbName": "Aerodrömme",
-   "mbType": "Group",
-   "mbArea": "Toronto",
-   "mbAreaCountry": "CA",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kosovo",
-   "mbDisambiguation": "Psy Techno Duo",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "JO",
    "gapFillName": "Abide",
    "gapFillSource": "discogs",
@@ -10448,22 +9264,6 @@
    "poolMbArea": "Jordan",
    "mbDisambiguation": "Ivan Novotný, trance DJ & producer from Prešov, Slovakia",
    "class": "unplaced"
-  },
-  {
-   "pool": "LK",
-   "gapFillName": "Openmind",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3909077,
-   "mbid": "58f6e8db-37ad-4383-816d-bf1f1829d3f8",
-   "mbName": "OpeNmiNd",
-   "mbType": "Person",
-   "mbArea": "Athens",
-   "mbAreaCountry": "GR",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Sri Lanka",
-   "mbDisambiguation": "psy-trance",
-   "class": "foreign-catalog"
   },
   {
    "pool": "BJ",
@@ -10514,38 +9314,6 @@
    "class": "local-dedup-miss"
   },
   {
-   "pool": "KZ",
-   "gapFillName": "Illegal Nobility",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 15620127,
-   "mbid": "58009522-07a5-4093-acdc-f56c4334f3df",
-   "mbName": "Illegal Nobility",
-   "mbType": "Group",
-   "mbArea": "Moscow",
-   "mbAreaCountry": "RU",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "PY",
-   "gapFillName": "Enanitos Verdes",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 885069,
-   "mbid": "598469a8-3bd6-4f8a-a5bc-a2e15e128eae",
-   "mbName": "Los Enanitos Verdes",
-   "mbType": "Group",
-   "mbArea": "Argentina",
-   "mbAreaCountry": "AR",
-   "mbBeginArea": "Mendoza",
-   "mbBeginAreaCountry": "Argentina",
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "BS",
    "gapFillName": "Blind Blake And The Royal Victoria Hotel Calypsos",
    "gapFillSource": "discogs",
@@ -10574,6 +9342,22 @@
    "mbBeginArea": null,
    "mbBeginAreaCountry": null,
    "poolMbArea": "Trinidad and Tobago",
+   "mbDisambiguation": "",
+   "class": "unplaced"
+  },
+  {
+   "pool": "BJ",
+   "gapFillName": "Aziakpon And His Group",
+   "gapFillSource": "discogs",
+   "discogsArtistId": 3556250,
+   "mbid": "593b0014-09ea-4ca0-8094-c0040dcf79d2",
+   "mbName": "Aziakpon and His Group",
+   "mbType": null,
+   "mbArea": null,
+   "mbAreaCountry": null,
+   "mbBeginArea": null,
+   "mbBeginAreaCountry": null,
+   "poolMbArea": "Benin",
    "mbDisambiguation": "",
    "class": "unplaced"
   },
@@ -10850,22 +9634,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "AL",
-   "gapFillName": "Vekh",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 10957553,
-   "mbid": "5b2e1b2d-4a96-427d-9baa-f953c127a86e",
-   "mbName": "Vekh",
-   "mbType": "Person",
-   "mbArea": "Marseille",
-   "mbAreaCountry": "FR",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Albania",
-   "mbDisambiguation": "Techno DJ & producer",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "ZM",
    "gapFillName": "Izintombi Zesi Manje Manje",
    "gapFillSource": "discogs",
@@ -10896,38 +9664,6 @@
    "poolMbArea": "Democratic Republic of the Congo",
    "mbDisambiguation": "",
    "class": "local-dedup-miss"
-  },
-  {
-   "pool": "ZM",
-   "gapFillName": "Youlou Mabiala",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1390274,
-   "mbid": "5cd29f8f-4bde-4cd3-9ad7-4bc9b4defdf9",
-   "mbName": "Youlou Mabiala",
-   "mbType": "Person",
-   "mbArea": "Congo",
-   "mbAreaCountry": "CG",
-   "mbBeginArea": "Pool",
-   "mbBeginAreaCountry": "Congo",
-   "poolMbArea": "Zambia",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "IQ",
-   "gapFillName": "Figure With Meat",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 4603079,
-   "mbid": "5c822e0d-d562-4e7a-af3a-5192548c8f81",
-   "mbName": "Figure With Meat",
-   "mbType": "Person",
-   "mbArea": "Ohio",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Iraq",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "AF",
@@ -11074,22 +9810,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "ZM",
-   "gapFillName": "Verckys",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1359242,
-   "mbid": "5ec1b5fc-f68c-4b46-bf99-58c341c2b442",
-   "mbName": "Verckys",
-   "mbType": "Person",
-   "mbArea": "Democratic Republic of the Congo",
-   "mbAreaCountry": "CD",
-   "mbBeginArea": "Kongo Central",
-   "mbBeginAreaCountry": "Democratic Republic of the Congo",
-   "poolMbArea": "Zambia",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "SN",
    "gapFillName": "Bat Blin D",
    "gapFillSource": "discogs",
@@ -11202,38 +9922,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "MD",
-   "gapFillName": "Ozgun",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 5913002,
-   "mbid": "5fd2313a-0b76-4a67-a7c2-9567cda470ac",
-   "mbName": "Ozgun",
-   "mbType": "Person",
-   "mbArea": "Ankara",
-   "mbAreaCountry": "TR",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "EDM artist",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "ZM",
-   "gapFillName": "The New Black Eagles",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 931279,
-   "mbid": "5f6765c7-8b4c-44c2-950c-5d40df6227a3",
-   "mbName": "Robson Banda & The New Black Eagles",
-   "mbType": "Group",
-   "mbArea": "Zimbabwe",
-   "mbAreaCountry": "ZW",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Zambia",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "CD",
    "gapFillName": "Titi Bakorta",
    "gapFillSource": "wikidata",
@@ -11282,22 +9970,6 @@
    "class": "foreign-catalog"
   },
   {
-   "pool": "MD",
-   "gapFillName": "Omrr",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 4922256,
-   "mbid": "60d6c92f-04cd-47bd-be12-37f6fcecb4a8",
-   "mbName": "omrr",
-   "mbType": "Person",
-   "mbArea": "Cairo",
-   "mbAreaCountry": "EG",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "SR",
    "gapFillName": "Mastana",
    "gapFillSource": "discogs",
@@ -11328,22 +10000,6 @@
    "poolMbArea": "Vietnam",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "BS",
-   "gapFillName": "K.B.",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 276915,
-   "mbid": "6108559c-5ad5-4b2c-90ac-facd8aa49c62",
-   "mbName": "K.B.",
-   "mbType": "Person",
-   "mbArea": "Houston",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Bahamas",
-   "mbDisambiguation": "Houston TX Rapper",
-   "class": "foreign-catalog"
   },
   {
    "pool": "JO",
@@ -11378,22 +10034,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "LK",
-   "gapFillName": "Art Alien",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 5631094,
-   "mbid": "61bd3171-f6bc-470a-8980-0d351c913a03",
-   "mbName": "Art Alien",
-   "mbType": null,
-   "mbArea": "Kyïv",
-   "mbAreaCountry": "UA",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Sri Lanka",
-   "mbDisambiguation": "psytrance",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "ML",
    "gapFillName": "Las Maravillas De Mali",
    "gapFillSource": "discogs",
@@ -11424,22 +10064,6 @@
    "poolMbArea": "Ethiopia",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "PY",
-   "gapFillName": "María Martha Serra Lima",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3005848,
-   "mbid": "622d7be2-3eba-4295-8071-a7f23772bfb8",
-   "mbName": "María Martha Serra Lima",
-   "mbType": "Person",
-   "mbArea": "Argentina",
-   "mbAreaCountry": "AR",
-   "mbBeginArea": "Buenos Aires",
-   "mbBeginAreaCountry": "Argentina",
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "MD",
@@ -11488,6 +10112,22 @@
    "poolMbArea": "Democratic Republic of the Congo",
    "mbDisambiguation": "",
    "class": "unplaced"
+  },
+  {
+   "pool": "BJ",
+   "gapFillName": "L'Harmonie Voltaique",
+   "gapFillSource": "discogs",
+   "discogsArtistId": 2501635,
+   "mbid": "624c12e1-6d62-4061-8982-a5312769f21a",
+   "mbName": "L'Harmonie Voltaïque",
+   "mbType": "Orchestra",
+   "mbArea": "Burkina Faso",
+   "mbAreaCountry": "BF",
+   "mbBeginArea": "Ouagadougou",
+   "mbBeginAreaCountry": "Burkina Faso",
+   "poolMbArea": "Benin",
+   "mbDisambiguation": "",
+   "class": "foreign-catalog"
   },
   {
    "pool": "TT",
@@ -11584,22 +10224,6 @@
    "poolMbArea": "Zambia",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "MD",
-   "gapFillName": "Mark Roma",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 8133210,
-   "mbid": "62975d98-312a-44d8-8eaf-976929749388",
-   "mbName": "Mark Roma",
-   "mbType": "Person",
-   "mbArea": "United Kingdom",
-   "mbAreaCountry": "GB",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "DJ/producer",
-   "class": "foreign-catalog"
   },
   {
    "pool": "UZ",
@@ -11762,22 +10386,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "HN",
-   "gapFillName": "Angel Costa",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 250957,
-   "mbid": "63649201-94ec-402d-998c-9d9578a5f0b7",
-   "mbName": "Angel Costa",
-   "mbType": "Person",
-   "mbArea": "Palma",
-   "mbAreaCountry": "ES",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Honduras",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "UZ",
    "gapFillName": "Serg Devasko",
    "gapFillSource": "discogs",
@@ -11840,22 +10448,6 @@
    "poolMbArea": "Guinea",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "CD",
-   "gapFillName": "Deborah Fraser",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 468406,
-   "mbid": "647af4f4-db3b-433b-b6db-22d7da4b95b0",
-   "mbName": "Deborah Fraser",
-   "mbType": "Person",
-   "mbArea": "South Africa",
-   "mbAreaCountry": "ZA",
-   "mbBeginArea": "KwaZulu-Natal",
-   "mbBeginAreaCountry": "South Africa",
-   "poolMbArea": "Democratic Republic of the Congo",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "GH",
@@ -12034,22 +10626,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "KZ",
-   "gapFillName": "The Nefarious Integration",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3498511,
-   "mbid": "65cb0242-15a6-4a5d-8ffa-aa6a7838d5d7",
-   "mbName": "The Nefarious Integration",
-   "mbType": "Group",
-   "mbArea": "Rotterdam",
-   "mbAreaCountry": "NL",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "LK",
    "gapFillName": "Ms Pathfinder",
    "gapFillSource": "discogs",
@@ -12063,6 +10639,22 @@
    "mbBeginAreaCountry": null,
    "poolMbArea": "Sri Lanka",
    "mbDisambiguation": "German trance producer Michael Siminski",
+   "class": "unplaced"
+  },
+  {
+   "pool": "BJ",
+   "gapFillName": "Negro-Jazz De Cotonou",
+   "gapFillSource": "discogs",
+   "discogsArtistId": 4115247,
+   "mbid": "6534efc1-29b8-4c12-91e5-a8181f1cfba2",
+   "mbName": "Negro-Jazz de Cotonou",
+   "mbType": "Group",
+   "mbArea": null,
+   "mbAreaCountry": null,
+   "mbBeginArea": null,
+   "mbBeginAreaCountry": null,
+   "poolMbArea": "Benin",
+   "mbDisambiguation": "",
    "class": "unplaced"
   },
   {
@@ -12254,38 +10846,6 @@
    "mbBeginArea": null,
    "mbBeginAreaCountry": null,
    "poolMbArea": "Moldova",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "KZ",
-   "gapFillName": "Suicide Forest",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 5252494,
-   "mbid": "66bc945c-5947-4c8e-87fe-03f257cf5639",
-   "mbName": "Suicide Forest",
-   "mbType": "Group",
-   "mbArea": "Japan",
-   "mbAreaCountry": "JP",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "Japanese",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "GH",
-   "gapFillName": "Dr. Nelson Ochieng Mengo",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 4254088,
-   "mbid": "66dbb683-128b-4975-ae7e-9327bc2e47c8",
-   "mbName": "Nelson Ochieng Mengo",
-   "mbType": "Person",
-   "mbArea": "Kenya",
-   "mbAreaCountry": "KE",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Ghana",
    "mbDisambiguation": "",
    "class": "foreign-catalog"
   },
@@ -12498,38 +11058,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "MD",
-   "gapFillName": "Attila Syah",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 4081542,
-   "mbid": "69d5fffc-f0a3-42a3-af33-e901c9630ca4",
-   "mbName": "Attila Syah",
-   "mbType": "Person",
-   "mbArea": "Malang",
-   "mbAreaCountry": "ID",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "IQ",
-   "gapFillName": "Maskinanlegg",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 620635,
-   "mbid": "69da7b56-527a-4c77-a64a-f2d0a150f489",
-   "mbName": "Maskinanlegg",
-   "mbType": "Person",
-   "mbArea": "Oslo",
-   "mbAreaCountry": "NO",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Iraq",
-   "mbDisambiguation": "experimental musician",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "GH",
    "gapFillName": "Chefbanku",
    "gapFillSource": "discogs",
@@ -12592,22 +11120,6 @@
    "poolMbArea": "Ghana",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "TT",
-   "gapFillName": "Winston Francis",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 201528,
-   "mbid": "6a1819d0-f490-40fc-8815-2e888d4939ad",
-   "mbName": "Winston Francis",
-   "mbType": "Person",
-   "mbArea": "Jamaica",
-   "mbAreaCountry": "JM",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Trinidad and Tobago",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "CD",
@@ -13058,38 +11570,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "ZM",
-   "gapFillName": "Super Tens",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2285868,
-   "mbid": "6eabb2b9-f20d-4637-bdcb-8c0e133d447a",
-   "mbName": "Super Teens",
-   "mbType": "Group",
-   "mbArea": "South Africa",
-   "mbAreaCountry": "ZA",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Zambia",
-   "mbDisambiguation": "South African group",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "MD",
-   "gapFillName": "Omar El Abd",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 4911775,
-   "mbid": "6e1dfdf7-2e8a-498e-a3f2-5bb4c8e16728",
-   "mbName": "Omar El Abd",
-   "mbType": "Person",
-   "mbArea": "Cairo",
-   "mbAreaCountry": "EG",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "JO",
    "gapFillName": "Sandro Mireno",
    "gapFillSource": "discogs",
@@ -13104,22 +11584,6 @@
    "poolMbArea": "Jordan",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "TT",
-   "gapFillName": "Relatives",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2067110,
-   "mbid": "6e1cdf14-90c1-4f6a-92c2-3ed04a94742d",
-   "mbName": "Relatives",
-   "mbType": "Group",
-   "mbArea": "New York",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Trinidad and Tobago",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "CD",
@@ -13250,22 +11714,6 @@
    "class": "foreign-catalog"
   },
   {
-   "pool": "AL",
-   "gapFillName": "Aman Anand",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3750039,
-   "mbid": "6fcd8000-b826-4ff8-94e4-dfb72fd22f44",
-   "mbName": "Aman Anand",
-   "mbType": "Person",
-   "mbArea": "India",
-   "mbAreaCountry": "IN",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Albania",
-   "mbDisambiguation": "Indian DJ & producer",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "ML",
    "gapFillName": "Mouhou Diakité",
    "gapFillSource": "wikidata",
@@ -13346,22 +11794,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "UZ",
-   "gapFillName": "Vla-D",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2617530,
-   "mbid": "7076c69c-60d5-43f8-862f-a8316792c5db",
-   "mbName": "Vla-D",
-   "mbType": "Person",
-   "mbArea": "Bulgaria",
-   "mbAreaCountry": "BG",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Uzbekistan",
-   "mbDisambiguation": "Electronic music producer Vladimir Nikolov",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "CD",
    "gapFillName": "Yaa-Lengi M. Ngemi",
    "gapFillSource": "discogs",
@@ -13440,38 +11872,6 @@
    "poolMbArea": "Nicaragua",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "MD",
-   "gapFillName": "ro_mo",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 8273233,
-   "mbid": "701b4c16-19ca-4cb3-9d74-76f176014930",
-   "mbName": "ro_mo",
-   "mbType": "Person",
-   "mbArea": "Mar del Plata",
-   "mbAreaCountry": "AR",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "Argentinian electronic music producer and DJ",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "MD",
-   "gapFillName": "Sean Ryan",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1656334,
-   "mbid": "71c0f8d9-2eb1-4f3b-87b9-d5f845300c19",
-   "mbName": "Sean Ryan",
-   "mbType": "Person",
-   "mbArea": "Austin",
-   "mbAreaCountry": "US",
-   "mbBeginArea": "United States",
-   "mbBeginAreaCountry": "United States",
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "American singer-songwriter",
-   "class": "foreign-catalog"
   },
   {
    "pool": "TT",
@@ -13602,38 +12002,6 @@
    "class": "local-dedup-miss"
   },
   {
-   "pool": "MD",
-   "gapFillName": "Sourcee",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1993628,
-   "mbid": "711837d3-703d-4322-bc6d-a12d38216378",
-   "mbName": "Sourcee",
-   "mbType": "Person",
-   "mbArea": "São Paulo",
-   "mbAreaCountry": "BR",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "MD",
-   "gapFillName": "Amin Salmee",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 7610024,
-   "mbid": "719a0794-1fbb-4f5b-9b5f-aceca47ff308",
-   "mbName": "Amin Salmee",
-   "mbType": "Person",
-   "mbArea": "Kuala Lumpur",
-   "mbAreaCountry": "MY",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "XK",
    "gapFillName": "Pjotr G",
    "gapFillSource": "discogs",
@@ -13664,54 +12032,6 @@
    "poolMbArea": "Ghana",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "AL",
-   "gapFillName": "DDei&Estate",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3022008,
-   "mbid": "72f19789-24c2-4e49-a220-5c3700e83e68",
-   "mbName": "DDei&Estate",
-   "mbType": "Group",
-   "mbArea": "Essen",
-   "mbAreaCountry": "DE",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Albania",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "XK",
-   "gapFillName": "Ganez The Terrible",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 258770,
-   "mbid": "7208cc1c-0177-40ef-a9a5-611ee32dbcbd",
-   "mbName": "Ganez the Terrible",
-   "mbType": null,
-   "mbArea": "Rennes",
-   "mbAreaCountry": "FR",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kosovo",
-   "mbDisambiguation": "hard techno/acid",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "KZ",
-   "gapFillName": "Adrestia",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 5613555,
-   "mbid": "7271c4b4-7047-4143-82c7-a34435f5fb79",
-   "mbName": "Adrestia",
-   "mbType": "Group",
-   "mbArea": "Sweden",
-   "mbAreaCountry": "SE",
-   "mbBeginArea": "Sweden",
-   "mbBeginAreaCountry": "Sweden",
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "Swedish crust/death metal",
-   "class": "foreign-catalog"
   },
   {
    "pool": "ML",
@@ -13890,22 +12210,6 @@
    "class": "local-dedup-miss"
   },
   {
-   "pool": "PY",
-   "gapFillName": "Nothingness",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 7378083,
-   "mbid": "733c4d34-3ce5-4376-ac2d-cc42bd78bbd7",
-   "mbName": "Nothingness",
-   "mbType": "Person",
-   "mbArea": "Serbia",
-   "mbAreaCountry": "RS",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "Pirot, Serbia",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "BW",
    "gapFillName": "Bokani Dyer",
    "gapFillSource": "wikidata",
@@ -14066,6 +12370,22 @@
    "class": "unplaced"
   },
   {
+   "pool": "BJ",
+   "gapFillName": "Orchestre Daho-Melo",
+   "gapFillSource": "discogs",
+   "discogsArtistId": 5426007,
+   "mbid": "7423bf86-a87c-4066-9897-182cff100eb0",
+   "mbName": "Orchestre Daho-Mélo",
+   "mbType": "Group",
+   "mbArea": "Ghana",
+   "mbAreaCountry": "GH",
+   "mbBeginArea": null,
+   "mbBeginAreaCountry": null,
+   "poolMbArea": "Benin",
+   "mbDisambiguation": "",
+   "class": "foreign-catalog"
+  },
+  {
    "pool": "BS",
    "gapFillName": "Eloise Lewis",
    "gapFillSource": "discogs",
@@ -14210,22 +12530,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "AM",
-   "gapFillName": "Gutenn",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 6495966,
-   "mbid": "751c8f17-7d7a-455a-a182-1ec0735ccd55",
-   "mbName": "Gutenn",
-   "mbType": "Person",
-   "mbArea": "Beirut",
-   "mbAreaCountry": "LB",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Armenia",
-   "mbDisambiguation": "DJ/producer",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "BS",
    "gapFillName": "Stephen Colebrooke",
    "gapFillSource": "discogs",
@@ -14322,22 +12626,6 @@
    "class": "foreign-catalog"
   },
   {
-   "pool": "CD",
-   "gapFillName": "Muchi",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3499951,
-   "mbid": "76a35253-1bda-4613-a8c8-0bf70bbd6783",
-   "mbName": "Muchi",
-   "mbType": "Group",
-   "mbArea": "Scotland",
-   "mbAreaCountry": "GB",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Democratic Republic of the Congo",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "AM",
    "gapFillName": "Katil",
    "gapFillSource": "wikidata",
@@ -14354,22 +12642,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "MD",
-   "gapFillName": "Walt Thisney",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3889332,
-   "mbid": "77c2b00c-0b6c-4b2c-8a32-d9d809e65388",
-   "mbName": "Walt Thisney",
-   "mbType": "Person",
-   "mbArea": "Oeiras",
-   "mbAreaCountry": "PT",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "synthwave",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "PY",
    "gapFillName": "Aqua Fina",
    "gapFillSource": "discogs",
@@ -14384,22 +12656,6 @@
    "poolMbArea": "Paraguay",
    "mbDisambiguation": "Paraguayan electronic producer",
    "class": "unplaced"
-  },
-  {
-   "pool": "NP",
-   "gapFillName": "Thunderwar",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3542834,
-   "mbid": "77fbd7d4-02d4-4ac4-af67-73fce2bacaa1",
-   "mbName": "Thunderwar",
-   "mbType": "Group",
-   "mbArea": "Warsaw",
-   "mbAreaCountry": "PL",
-   "mbBeginArea": "Warsaw",
-   "mbBeginAreaCountry": "Poland",
-   "poolMbArea": "Nepal",
-   "mbDisambiguation": "Polish death metal band",
-   "class": "foreign-catalog"
   },
   {
    "pool": "SR",
@@ -14512,22 +12768,6 @@
    "poolMbArea": "Papua New Guinea",
    "mbDisambiguation": "PNG pop group",
    "class": "local-dedup-miss"
-  },
-  {
-   "pool": "MD",
-   "gapFillName": "Maryn",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 209619,
-   "mbid": "787b975f-7f05-4e84-8b9d-67053dae6b7e",
-   "mbName": "Maryn",
-   "mbType": "Person",
-   "mbArea": "Rotterdam",
-   "mbAreaCountry": "NL",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "Netherlands based Rotterdam",
-   "class": "foreign-catalog"
   },
   {
    "pool": "AL",
@@ -14674,22 +12914,6 @@
    "class": "local-dedup-miss"
   },
   {
-   "pool": "PY",
-   "gapFillName": "Los Hermanos Arriagada",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2303277,
-   "mbid": "7ab3fd83-4b00-4824-995f-13a48479c85b",
-   "mbName": "Los Hermanos Arriagada",
-   "mbType": "Group",
-   "mbArea": "Chile",
-   "mbAreaCountry": "CL",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "GY",
    "gapFillName": "Nehemiah Reid",
    "gapFillSource": "discogs",
@@ -14754,22 +12978,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "HN",
-   "gapFillName": "Pedro Neira",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3792341,
-   "mbid": "7a924055-ba84-4741-83b4-8f707ade7217",
-   "mbName": "Pedro Neira",
-   "mbType": "Person",
-   "mbArea": "Colombia",
-   "mbAreaCountry": "CO",
-   "mbBeginArea": "Génova",
-   "mbBeginAreaCountry": "Colombia",
-   "poolMbArea": "Honduras",
-   "mbDisambiguation": "Colombian singer",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "CD",
    "gapFillName": "Moro Maurice Beya",
    "gapFillSource": "discogs",
@@ -14800,38 +13008,6 @@
    "poolMbArea": "Nicaragua",
    "mbDisambiguation": "New name for Paul Revere & The Raiders decided by Mark Lindsay in 1970.",
    "class": "unplaced"
-  },
-  {
-   "pool": "MD",
-   "gapFillName": "Waves_On_Waves",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 9280444,
-   "mbid": "7a379c7a-e8c9-42bc-b99d-c9512c1f1f3b",
-   "mbName": "Waves_On_Waves",
-   "mbType": null,
-   "mbArea": "Los Angeles",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "AM",
-   "gapFillName": "Nuclear Losь",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 115581,
-   "mbid": "7b9ada5f-8008-4dcf-bacd-a87e365a854a",
-   "mbName": "Nuclear Losь",
-   "mbType": "Group",
-   "mbArea": "Novosibirskaya oblast'",
-   "mbAreaCountry": "RU",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Armenia",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "LS",
@@ -14944,22 +13120,6 @@
    "poolMbArea": "Nicaragua",
    "mbDisambiguation": "Spanish pop/psychedelic band (1968-1977)",
    "class": "unplaced"
-  },
-  {
-   "pool": "PY",
-   "gapFillName": "Reynaldo Jiménez",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2168509,
-   "mbid": "7cc21d62-2386-4732-a5db-bd59a4345f22",
-   "mbName": "Reynaldo Jiménez",
-   "mbType": "Person",
-   "mbArea": "Peru",
-   "mbAreaCountry": "PE",
-   "mbBeginArea": "Lima",
-   "mbBeginAreaCountry": "Peru",
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "TT",
@@ -15120,22 +13280,6 @@
    "poolMbArea": "Sri Lanka",
    "mbDisambiguation": "Sri Lanka",
    "class": "local-dedup-miss"
-  },
-  {
-   "pool": "AM",
-   "gapFillName": "Mischa Meyer",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 5512484,
-   "mbid": "7e86f367-cd13-4f72-8902-b24b7aaf2394",
-   "mbName": "Mischa Meyer",
-   "mbType": "Person",
-   "mbArea": "Germany",
-   "mbAreaCountry": "DE",
-   "mbBeginArea": "Baden-Baden",
-   "mbBeginAreaCountry": "Germany",
-   "poolMbArea": "Armenia",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "TT",
@@ -15392,22 +13536,6 @@
    "poolMbArea": "Democratic Republic of the Congo",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "PY",
-   "gapFillName": "Johann Strauss Jr.",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1259101,
-   "mbid": "8255db36-4902-4cf6-8612-0f2b4288bc9a",
-   "mbName": "Johann Strauss",
-   "mbType": "Person",
-   "mbArea": "Austria",
-   "mbAreaCountry": "AT",
-   "mbBeginArea": "Neubau",
-   "mbBeginAreaCountry": "Austria",
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "Austro-German composer, „Walzerkönig“, Johann Strauss II, Sohn, Jr., the Younger, the Son",
-   "class": "foreign-catalog"
   },
   {
    "pool": "GN",
@@ -15746,38 +13874,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "MD",
-   "gapFillName": "Enveak",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 13007703,
-   "mbid": "85e0136e-d126-48ae-a2f4-1c34df03a514",
-   "mbName": "EИVEΛK",
-   "mbType": "Person",
-   "mbArea": "Paris",
-   "mbAreaCountry": "FR",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "Enveak / techno artist",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "PY",
-   "gapFillName": "José Luis Perales",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 314766,
-   "mbid": "86845ceb-170e-4bc2-9006-cb360867d04b",
-   "mbName": "José Luis Perales",
-   "mbType": "Person",
-   "mbArea": "Spain",
-   "mbAreaCountry": "ES",
-   "mbBeginArea": "Castejón",
-   "mbBeginAreaCountry": "Spain",
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "GA",
    "gapFillName": "The Beatkillers",
    "gapFillSource": "discogs",
@@ -15794,22 +13890,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "SL",
-   "gapFillName": "Vanguardist",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 6027445,
-   "mbid": "8638b0eb-d6b6-46f7-8e2e-d2413176e959",
-   "mbName": "Vanguardist",
-   "mbType": "Person",
-   "mbArea": "Buenos Aires",
-   "mbAreaCountry": "AR",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Sierra Leone",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "TT",
    "gapFillName": "Brother Ebony",
    "gapFillSource": "discogs",
@@ -15824,22 +13904,6 @@
    "poolMbArea": "Trinidad and Tobago",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "MD",
-   "gapFillName": "Nash",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 6505973,
-   "mbid": "861d68f4-fb65-4b07-a226-08ee8627ae36",
-   "mbName": "NASH",
-   "mbType": "Person",
-   "mbArea": "Manchester",
-   "mbAreaCountry": "GB",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "DJ and Electronic Dance Music producer from Manchester, UK",
-   "class": "foreign-catalog"
   },
   {
    "pool": "TT",
@@ -15936,22 +14000,6 @@
    "poolMbArea": "Ghana",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "GY",
-   "gapFillName": "Hot Rod All Stars",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 411187,
-   "mbid": "87c50698-b02c-41e5-b34a-84a997c3f8fb",
-   "mbName": "The Cimarons",
-   "mbType": "Group",
-   "mbArea": "United Kingdom",
-   "mbAreaCountry": "GB",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Guyana",
-   "mbDisambiguation": "British reggae band, went by many names, incl. Hot Rod All Stars, The Corporation",
-   "class": "foreign-catalog"
   },
   {
    "pool": "PY",
@@ -16066,22 +14114,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "NI",
-   "gapFillName": "Bo Donaldson & The Heywoods",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 510959,
-   "mbid": "8abad12f-128b-453c-bad6-5a7765f793b0",
-   "mbName": "Bo Donaldson and the Heywoods",
-   "mbType": "Group",
-   "mbArea": "United States",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Nicaragua",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "GN",
    "gapFillName": "One Time",
    "gapFillSource": "wikidata",
@@ -16096,22 +14128,6 @@
    "poolMbArea": "Guinea",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "MD",
-   "gapFillName": "Denisa",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 620502,
-   "mbid": "8a48334d-4146-4ee0-a0b0-24848370a5b4",
-   "mbName": "Denisa",
-   "mbType": "Person",
-   "mbArea": "Vâlcea",
-   "mbAreaCountry": "RO",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "Romanian manele singer",
-   "class": "foreign-catalog"
   },
   {
    "pool": "KW",
@@ -16530,22 +14546,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "PY",
-   "gapFillName": "Peter Gabriel",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 11136,
-   "mbid": "8e66ea2b-b57b-47d9-8df0-df4630aeb8e5",
-   "mbName": "Peter Gabriel",
-   "mbType": "Person",
-   "mbArea": "United Kingdom",
-   "mbAreaCountry": "GB",
-   "mbBeginArea": "Cobham",
-   "mbBeginAreaCountry": "United Kingdom",
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "formerly of Genesis",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "XK",
    "gapFillName": "Edelstahl",
    "gapFillSource": "discogs",
@@ -16640,22 +14640,6 @@
    "poolMbArea": "Bahamas",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "VN",
-   "gapFillName": "Vandelor",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 8964832,
-   "mbid": "8eb4cd1d-af42-455c-94cf-0b3b9b48a5c3",
-   "mbName": "Vandelor",
-   "mbType": "Person",
-   "mbArea": "Lima",
-   "mbAreaCountry": "PE",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Vietnam",
-   "mbDisambiguation": "Peruvian DJ/producer",
-   "class": "foreign-catalog"
   },
   {
    "pool": "GY",
@@ -16883,38 +14867,6 @@
   },
   {
    "pool": "MD",
-   "gapFillName": "Jeef B",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 4150060,
-   "mbid": "91750d5e-6d60-48b7-9bea-f568e7d47cdb",
-   "mbName": "Jeef B",
-   "mbType": "Person",
-   "mbArea": "Rabat",
-   "mbAreaCountry": "MA",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "producer from Morocco.",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "ZM",
-   "gapFillName": "Victoria Eleison",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1999610,
-   "mbid": "91accb4e-fb37-4ec1-844a-5d7057b981d8",
-   "mbName": "Victoria Eleison",
-   "mbType": "Group",
-   "mbArea": "Kinshasa",
-   "mbAreaCountry": "CD",
-   "mbBeginArea": "Kinshasa",
-   "mbBeginAreaCountry": "Democratic Republic of the Congo",
-   "poolMbArea": "Zambia",
-   "mbDisambiguation": "band from Kinshasa",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "MD",
    "gapFillName": "Eddi Shkiper",
    "gapFillSource": "discogs",
    "discogsArtistId": 3833801,
@@ -16946,38 +14898,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "BJ",
-   "gapFillName": "Amadou Balaké",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 627725,
-   "mbid": "92adfa77-ea65-4af8-bb73-ea458bf77dfb",
-   "mbName": "Amadou Balaké",
-   "mbType": "Person",
-   "mbArea": "Burkina Faso",
-   "mbAreaCountry": "BF",
-   "mbBeginArea": "Yatenga",
-   "mbBeginAreaCountry": "Burkina Faso",
-   "poolMbArea": "Benin",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "GH",
-   "gapFillName": "Amadou Balaké",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 627725,
-   "mbid": "92adfa77-ea65-4af8-bb73-ea458bf77dfb",
-   "mbName": "Amadou Balaké",
-   "mbType": "Person",
-   "mbArea": "Burkina Faso",
-   "mbAreaCountry": "BF",
-   "mbBeginArea": "Yatenga",
-   "mbBeginAreaCountry": "Burkina Faso",
-   "poolMbArea": "Ghana",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "SR",
    "gapFillName": "The Kaseko Masters",
    "gapFillSource": "discogs",
@@ -16992,22 +14912,6 @@
    "poolMbArea": "Suriname",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "KZ",
-   "gapFillName": "Cuts",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 25222,
-   "mbid": "9232a502-ccd8-474e-a4a0-7b8211d0d321",
-   "mbName": "Cuts",
-   "mbType": "Group",
-   "mbArea": "United Kingdom",
-   "mbAreaCountry": "GB",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "UK techno group Nick Spice & Simon Winter",
-   "class": "foreign-catalog"
   },
   {
    "pool": "PY",
@@ -17282,22 +15186,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "XK",
-   "gapFillName": "Marco Asoleda",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 433176,
-   "mbid": "94662add-e1c4-4e17-b2f3-e3cf8e41ab9c",
-   "mbName": "Marco Asoleda",
-   "mbType": "Person",
-   "mbArea": "Bordeaux",
-   "mbAreaCountry": "FR",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kosovo",
-   "mbDisambiguation": "French DJ and producer",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "MD",
    "gapFillName": "TH3 ONE",
    "gapFillSource": "discogs",
@@ -17376,22 +15264,6 @@
    "poolMbArea": "Togo",
    "mbDisambiguation": "",
    "class": "local-dedup-miss"
-  },
-  {
-   "pool": "BJ",
-   "gapFillName": "Itadi K. Bonney",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3364637,
-   "mbid": "95e7a00c-c639-4fa4-8aa5-7eab7c006514",
-   "mbName": "Itadi Bonney",
-   "mbType": "Person",
-   "mbArea": "Lomé",
-   "mbAreaCountry": "TG",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Benin",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "TT",
@@ -17490,22 +15362,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "GY",
-   "gapFillName": "Dropati",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1983591,
-   "mbid": "969f60e5-4b89-44fd-b5d1-bc35ff5caedf",
-   "mbName": "Dropati",
-   "mbType": "Person",
-   "mbArea": "Suriname",
-   "mbAreaCountry": "SR",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Guyana",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "TZ",
    "gapFillName": "Idi Abdalla Farahan",
    "gapFillSource": "wikidata",
@@ -17554,22 +15410,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "KZ",
-   "gapFillName": "Heretical",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1552990,
-   "mbid": "974802b5-5941-407a-9a5a-e021c5b4b721",
-   "mbName": "Heretical",
-   "mbType": "Group",
-   "mbArea": "Caltanissetta",
-   "mbAreaCountry": "IT",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "TT",
    "gapFillName": "Patti Charles",
    "gapFillSource": "discogs",
@@ -17616,38 +15456,6 @@
    "poolMbArea": "Uzbekistan",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "AL",
-   "gapFillName": "Dunkelheit",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3211101,
-   "mbid": "973aa724-9595-408e-8965-9754e1a5cc2a",
-   "mbName": "Dunkelheit",
-   "mbType": "Group",
-   "mbArea": "Gliwice",
-   "mbAreaCountry": "PL",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Albania",
-   "mbDisambiguation": "black/symphonic metal",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "PY",
-   "gapFillName": "The Routers",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 450676,
-   "mbid": "98af3c81-476b-4c3a-88bd-986040c0f2c4",
-   "mbName": "The Routers",
-   "mbType": "Group",
-   "mbArea": "United States",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "60s instrumental group",
-   "class": "foreign-catalog"
   },
   {
    "pool": "TT",
@@ -17714,6 +15522,22 @@
    "class": "local-dedup-miss"
   },
   {
+   "pool": "BJ",
+   "gapFillName": "L'Ivoiro Star",
+   "gapFillSource": "discogs",
+   "discogsArtistId": 1864946,
+   "mbid": "9992f261-007f-462d-b3f4-c47f95ca7015",
+   "mbName": "L'Ivoiro Star",
+   "mbType": "Group",
+   "mbArea": null,
+   "mbAreaCountry": null,
+   "mbBeginArea": null,
+   "mbBeginAreaCountry": null,
+   "poolMbArea": "Benin",
+   "mbDisambiguation": "",
+   "class": "unplaced"
+  },
+  {
    "pool": "PS",
    "gapFillName": "شيماء الشايب",
    "gapFillSource": "discogs",
@@ -17726,22 +15550,6 @@
    "mbBeginArea": null,
    "mbBeginAreaCountry": null,
    "poolMbArea": "Palestine",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "MD",
-   "gapFillName": "LightControl",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 6272267,
-   "mbid": "999f891f-7ce5-4b9a-bbcb-ffc21b70dbc9",
-   "mbName": "LightControl",
-   "mbType": "Person",
-   "mbArea": "Germany",
-   "mbAreaCountry": "DE",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
    "mbDisambiguation": "",
    "class": "foreign-catalog"
   },
@@ -17776,22 +15584,6 @@
    "poolMbArea": "Mali",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "MN",
-   "gapFillName": "K-Rad",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 37258,
-   "mbid": "9acba1e8-bc25-4cd8-9baa-4b69f34099ca",
-   "mbName": "K-Rad",
-   "mbType": "Person",
-   "mbArea": "Chicago",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Mongolia",
-   "mbDisambiguation": "sound engineer Chris Grabowski",
-   "class": "foreign-catalog"
   },
   {
    "pool": "GH",
@@ -17920,22 +15712,6 @@
    "poolMbArea": "Trinidad and Tobago",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "PY",
-   "gapFillName": "Alejandro Sanz",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 217655,
-   "mbid": "9bacf78f-9132-43da-8873-8a9eb49da0e9",
-   "mbName": "Alejandro Sanz",
-   "mbType": "Person",
-   "mbArea": "Spain",
-   "mbAreaCountry": "ES",
-   "mbBeginArea": "Madrid",
-   "mbBeginAreaCountry": "Spain",
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "ET",
@@ -18112,38 +15888,6 @@
    "poolMbArea": "Ghana",
    "mbDisambiguation": "Ghanian musician",
    "class": "local-dedup-miss"
-  },
-  {
-   "pool": "PS",
-   "gapFillName": "فايزة أحمد",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3507048,
-   "mbid": "9cc3cfd3-ebd5-4f6b-9913-367cd76acc82",
-   "mbName": "فايزة أحمد",
-   "mbType": "Person",
-   "mbArea": "Syria",
-   "mbAreaCountry": "SY",
-   "mbBeginArea": "Lebanon",
-   "mbBeginAreaCountry": "Lebanon",
-   "poolMbArea": "Palestine",
-   "mbDisambiguation": "Arab Syrian-Egyptian-Lebanese singer and actress",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "KW",
-   "gapFillName": "فايزة أحمد",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3507048,
-   "mbid": "9cc3cfd3-ebd5-4f6b-9913-367cd76acc82",
-   "mbName": "فايزة أحمد",
-   "mbType": "Person",
-   "mbArea": "Syria",
-   "mbAreaCountry": "SY",
-   "mbBeginArea": "Lebanon",
-   "mbBeginAreaCountry": "Lebanon",
-   "poolMbArea": "Kuwait",
-   "mbDisambiguation": "Arab Syrian-Egyptian-Lebanese singer and actress",
-   "class": "foreign-catalog"
   },
   {
    "pool": "CM",
@@ -18450,22 +16194,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "NI",
-   "gapFillName": "Mrs. Mills",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 566927,
-   "mbid": "a04ed9ab-79eb-43ef-ae8a-84e3c4667b4a",
-   "mbName": "Mrs. Mills",
-   "mbType": "Person",
-   "mbArea": "United Kingdom",
-   "mbAreaCountry": "GB",
-   "mbBeginArea": "Newham",
-   "mbBeginAreaCountry": "United Kingdom",
-   "poolMbArea": "Nicaragua",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "BJ",
    "gapFillName": "The Supermen De Cotonou",
    "gapFillSource": "discogs",
@@ -18544,22 +16272,6 @@
    "poolMbArea": "Libya",
    "mbDisambiguation": "",
    "class": "local-dedup-miss"
-  },
-  {
-   "pool": "PY",
-   "gapFillName": "The Honeys",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 520695,
-   "mbid": "a17e6bfd-c924-4786-9fd8-a0be4f30459f",
-   "mbName": "The Honeys",
-   "mbType": "Group",
-   "mbArea": "United States",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "1960s “girl group”",
-   "class": "foreign-catalog"
   },
   {
    "pool": "TT",
@@ -18688,22 +16400,6 @@
    "poolMbArea": "Armenia",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "PY",
-   "gapFillName": "Rod Stewart",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 11012,
-   "mbid": "a35237a0-4f47-40a6-b6f3-1e786db23402",
-   "mbName": "Rod Stewart",
-   "mbType": "Person",
-   "mbArea": "United Kingdom",
-   "mbAreaCountry": "GB",
-   "mbBeginArea": "Highgate",
-   "mbBeginAreaCountry": "United Kingdom",
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "VN",
@@ -18930,22 +16626,6 @@
    "class": "local-dedup-miss"
   },
   {
-   "pool": "VN",
-   "gapFillName": "Ikuko Kawai",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 7162958,
-   "mbid": "a539208d-e5ff-4add-bdab-59f129fa2ee6",
-   "mbName": "川井郁子",
-   "mbType": "Person",
-   "mbArea": "Japan",
-   "mbAreaCountry": "JP",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Vietnam",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "GA",
    "gapFillName": "Orchestre Afro Succes",
    "gapFillSource": "discogs",
@@ -18976,6 +16656,22 @@
    "poolMbArea": "Democratic Republic of the Congo",
    "mbDisambiguation": "",
    "class": "unplaced"
+  },
+  {
+   "pool": "BF",
+   "gapFillName": "El Rego",
+   "gapFillSource": "discogs",
+   "discogsArtistId": 2165062,
+   "mbid": "a5f7a28a-ac92-4b0f-a64d-2c5429c32e85",
+   "mbName": "El Rego",
+   "mbType": "Person",
+   "mbArea": "Benin",
+   "mbAreaCountry": "BJ",
+   "mbBeginArea": "Porto-Novo",
+   "mbBeginAreaCountry": "Benin",
+   "poolMbArea": "Burkina Faso",
+   "mbDisambiguation": "",
+   "class": "foreign-catalog"
   },
   {
    "pool": "AL",
@@ -19490,38 +17186,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "AL",
-   "gapFillName": "Lindsey Herbert",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 7419652,
-   "mbid": "aa27bec5-09d7-452f-afae-0b747c0c30be",
-   "mbName": "Lindsey Herbert",
-   "mbType": "Person",
-   "mbArea": "United States",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Albania",
-   "mbDisambiguation": "Techno DJane from Los Angeles",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "UG",
-   "gapFillName": "Clube Tormenta",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 11607032,
-   "mbid": "aa083455-f4df-45cc-b9bd-6a6eb350532b",
-   "mbName": "Clube Tormenta",
-   "mbType": null,
-   "mbArea": "São Paulo",
-   "mbAreaCountry": "BR",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Uganda",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "ZM",
    "gapFillName": "Miki & Griff",
    "gapFillSource": "discogs",
@@ -19600,22 +17264,6 @@
    "poolMbArea": "Moldova",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "VN",
-   "gapFillName": "Soyro",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 7359119,
-   "mbid": "abf1bfef-a4c1-48df-a91a-e704f165a043",
-   "mbName": "Soyro",
-   "mbType": "Person",
-   "mbArea": "Israel",
-   "mbAreaCountry": "IL",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Vietnam",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "GL",
@@ -19842,22 +17490,6 @@
    "class": "foreign-catalog"
   },
   {
-   "pool": "MD",
-   "gapFillName": "INViDA",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 11141234,
-   "mbid": "ae0c7fe1-cf61-467e-a260-86863333099b",
-   "mbName": "INViDA",
-   "mbType": "Person",
-   "mbArea": "New York",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "NI",
    "gapFillName": "Los Hermanos Duncan",
    "gapFillSource": "discogs",
@@ -19920,22 +17552,6 @@
    "poolMbArea": "Democratic Republic of the Congo",
    "mbDisambiguation": "",
    "class": "local-dedup-miss"
-  },
-  {
-   "pool": "XK",
-   "gapFillName": "Energun",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1964829,
-   "mbid": "af3a80dd-7a39-4378-85ae-b5067f0d33c9",
-   "mbName": "Energun",
-   "mbType": "Group",
-   "mbArea": "Minsk",
-   "mbAreaCountry": "BY",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kosovo",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "NI",
@@ -20031,38 +17647,6 @@
    "mbBeginAreaCountry": null,
    "poolMbArea": "Albania",
    "mbDisambiguation": "Italian DJ and producer based in Milan",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "MD",
-   "gapFillName": "Dustin Husain",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 5960240,
-   "mbid": "b0f5509c-f098-459d-b687-70cc72a4bd7a",
-   "mbName": "Dustin Husain",
-   "mbType": "Person",
-   "mbArea": "Los Angeles",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "LA trance DJ",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "MD",
-   "gapFillName": "Boris Foong",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 6614734,
-   "mbid": "b01e13bd-fb28-4998-bab6-54e2dfb0a72d",
-   "mbName": "Boris Foong",
-   "mbType": "Person",
-   "mbArea": "Kuala Lumpur",
-   "mbAreaCountry": "MY",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "",
    "class": "foreign-catalog"
   },
   {
@@ -20194,38 +17778,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "TT",
-   "gapFillName": "Pam Hall",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 405451,
-   "mbid": "b2c343e6-f98f-4ce9-851a-a6916b181166",
-   "mbName": "Pam Hall",
-   "mbType": "Person",
-   "mbArea": "Jamaica",
-   "mbAreaCountry": "JM",
-   "mbBeginArea": "Jamaica",
-   "mbBeginAreaCountry": "Jamaica",
-   "poolMbArea": "Trinidad and Tobago",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "NP",
-   "gapFillName": "Lama Gyurme",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 941417,
-   "mbid": "b25cf849-c8be-4499-8775-b995a013c53f",
-   "mbName": "Lama Gyurme",
-   "mbType": "Person",
-   "mbArea": "France",
-   "mbAreaCountry": "FR",
-   "mbBeginArea": "Bhutan",
-   "mbBeginAreaCountry": "Bhutan",
-   "poolMbArea": "Nepal",
-   "mbDisambiguation": "Buddhist Bhutanese Lama & musician",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "CD",
    "gapFillName": "Bony Bikaye",
    "gapFillSource": "wikidata",
@@ -20338,22 +17890,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "XK",
-   "gapFillName": "Oruam Zior",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 5382028,
-   "mbid": "b24232c1-593d-4d37-b56f-d737a3b12819",
-   "mbName": "Oruam Zior",
-   "mbType": null,
-   "mbArea": "Buenos Aires",
-   "mbAreaCountry": "AR",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kosovo",
-   "mbDisambiguation": "Techno artist",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "AL",
    "gapFillName": "Dolby D",
    "gapFillSource": "discogs",
@@ -20434,22 +17970,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "UG",
-   "gapFillName": "Maiko",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 14565301,
-   "mbid": "b30a223d-f37b-44ff-8c4f-a69321281221",
-   "mbName": "Maiko",
-   "mbType": "Person",
-   "mbArea": "Morogoro",
-   "mbAreaCountry": "TZ",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Uganda",
-   "mbDisambiguation": "Tanzanian producer and keyboardist",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "TT",
    "gapFillName": "Karla Gonzales",
    "gapFillSource": "discogs",
@@ -20464,22 +17984,6 @@
    "poolMbArea": "Trinidad and Tobago",
    "mbDisambiguation": "Calypso / soca vocals",
    "class": "unplaced"
-  },
-  {
-   "pool": "PY",
-   "gapFillName": "Eurythmics",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 13911,
-   "mbid": "b4d32cff-f19e-455f-86c4-f347d824ca61",
-   "mbName": "Eurythmics",
-   "mbType": "Group",
-   "mbArea": "United Kingdom",
-   "mbAreaCountry": "GB",
-   "mbBeginArea": "London",
-   "mbBeginAreaCountry": "United Kingdom",
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "TT",
@@ -20512,22 +18016,6 @@
    "poolMbArea": "Uzbekistan",
    "mbDisambiguation": "",
    "class": "local-dedup-miss"
-  },
-  {
-   "pool": "SR",
-   "gapFillName": "Sylviane Cédia",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1416437,
-   "mbid": "b48640a6-532a-450e-825f-806cd8e74204",
-   "mbName": "Sylviane Cédia",
-   "mbType": "Person",
-   "mbArea": "France",
-   "mbAreaCountry": "FR",
-   "mbBeginArea": "Cayenne",
-   "mbBeginAreaCountry": "French Guiana",
-   "poolMbArea": "Suriname",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "GL",
@@ -20658,22 +18146,6 @@
    "class": "local-dedup-miss"
   },
   {
-   "pool": "ZM",
-   "gapFillName": "Bo Kirkland",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 496265,
-   "mbid": "b5ea1a35-6764-4fe4-8cec-fc7f522a5e15",
-   "mbName": "Mike James Kirkland",
-   "mbType": "Person",
-   "mbArea": "United States",
-   "mbAreaCountry": "US",
-   "mbBeginArea": "Yazoo City",
-   "mbBeginAreaCountry": "United States",
-   "poolMbArea": "Zambia",
-   "mbDisambiguation": "soul musician",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "BZ",
    "gapFillName": "Nadia Cattouse",
    "gapFillSource": "discogs",
@@ -20687,38 +18159,6 @@
    "mbBeginAreaCountry": "Belize",
    "poolMbArea": "Belize",
    "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "ZM",
-   "gapFillName": "Orchestre Bella Bella",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3334319,
-   "mbid": "b50dd67f-6b44-4396-86a6-d0e79f660f11",
-   "mbName": "Orchestre Bella Bella",
-   "mbType": "Group",
-   "mbArea": "Democratic Republic of the Congo",
-   "mbAreaCountry": "CD",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Zambia",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "KZ",
-   "gapFillName": "O.D.R.A",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3278917,
-   "mbid": "b52537c3-fbc4-44dc-a899-3a659f9a53e3",
-   "mbName": "o.d.r.a",
-   "mbType": "Group",
-   "mbArea": "Poland",
-   "mbAreaCountry": "PL",
-   "mbBeginArea": "Wrocław",
-   "mbBeginAreaCountry": "Poland",
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "Polish sludge / stoner rock band",
    "class": "foreign-catalog"
   },
   {
@@ -20770,22 +18210,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "HN",
-   "gapFillName": "Monolyth",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 5311519,
-   "mbid": "b5180dd9-fb65-4d99-9fd8-cc30737f94e8",
-   "mbName": "Monolyth",
-   "mbType": "Person",
-   "mbArea": "Italy",
-   "mbAreaCountry": "IT",
-   "mbBeginArea": "Italy",
-   "mbBeginAreaCountry": "Italy",
-   "poolMbArea": "Honduras",
-   "mbDisambiguation": "Techno DJ and producer from Italy",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "LK",
    "gapFillName": "Asvajit",
    "gapFillSource": "discogs",
@@ -20800,38 +18224,6 @@
    "poolMbArea": "Sri Lanka",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "PY",
-   "gapFillName": "Van Halen",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 94066,
-   "mbid": "b665b768-0d83-4363-950c-31ed39317c15",
-   "mbName": "Van Halen",
-   "mbType": "Group",
-   "mbArea": "United States",
-   "mbAreaCountry": "US",
-   "mbBeginArea": "Pasadena",
-   "mbBeginAreaCountry": "United States",
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "American hard rock band",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "GY",
-   "gapFillName": "The Gaylettes",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 378910,
-   "mbid": "b6e478fd-d8f2-4589-8bca-ef388f47235b",
-   "mbName": "The Gaylettes",
-   "mbType": "Group",
-   "mbArea": "Jamaica",
-   "mbAreaCountry": "JM",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Guyana",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "CM",
@@ -21042,22 +18434,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "PY",
-   "gapFillName": "Ray Conniff",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 281994,
-   "mbid": "b84dfb67-c437-4ccc-b512-1073fd4612eb",
-   "mbName": "Ray Conniff",
-   "mbType": "Person",
-   "mbArea": "United States",
-   "mbAreaCountry": "US",
-   "mbBeginArea": "Attleboro",
-   "mbBeginAreaCountry": "United States",
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "QA",
    "gapFillName": "Aisha",
    "gapFillSource": "wikidata",
@@ -21090,22 +18466,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "NI",
-   "gapFillName": "Los Wawanco",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 510217,
-   "mbid": "b8686ad9-6aa7-45b4-b97c-f9d1042f44cb",
-   "mbName": "Los Wawanco",
-   "mbType": "Group",
-   "mbArea": "La Plata",
-   "mbAreaCountry": "AR",
-   "mbBeginArea": "La Plata",
-   "mbBeginAreaCountry": "Argentina",
-   "poolMbArea": "Nicaragua",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "TT",
    "gapFillName": "Maestro",
    "gapFillSource": "discogs",
@@ -21120,22 +18480,6 @@
    "poolMbArea": "Trinidad and Tobago",
    "mbDisambiguation": "calypso artist, Cecil Hume",
    "class": "unplaced"
-  },
-  {
-   "pool": "MD",
-   "gapFillName": "Orrorin Daydream",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 4253596,
-   "mbid": "b8cec9ed-b2a1-4dd7-9b23-8c4291ff721d",
-   "mbName": "Orrorin Daydream",
-   "mbType": "Person",
-   "mbArea": "Liège",
-   "mbAreaCountry": "BE",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "Belgian lo-fi ambient solo artist",
-   "class": "foreign-catalog"
   },
   {
    "pool": "SR",
@@ -21184,22 +18528,6 @@
    "poolMbArea": "Belize",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "MD",
-   "gapFillName": "Téa Petrovic",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 4993953,
-   "mbid": "b8b8d740-234b-43de-a304-4c1652b16d74",
-   "mbName": "Téa Petrovic",
-   "mbType": "Person",
-   "mbArea": "Vancouver",
-   "mbAreaCountry": "CA",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "AM",
@@ -21296,22 +18624,6 @@
    "poolMbArea": "Uzbekistan",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "CD",
-   "gapFillName": "Extra Musica",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1655658,
-   "mbid": "ba9adb12-a71f-4895-afd4-f5bcee449473",
-   "mbName": "Extra Musica",
-   "mbType": "Group",
-   "mbArea": "Brazzaville",
-   "mbAreaCountry": "CG",
-   "mbBeginArea": "Brazzaville",
-   "mbBeginAreaCountry": "Congo",
-   "poolMbArea": "Democratic Republic of the Congo",
-   "mbDisambiguation": "Group from Congo",
-   "class": "foreign-catalog"
   },
   {
    "pool": "GN",
@@ -21458,22 +18770,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "AL",
-   "gapFillName": "CCO",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2282748,
-   "mbid": "bb6e8a1d-afee-47af-adcd-8855e891d25e",
-   "mbName": "CCO",
-   "mbType": "Person",
-   "mbArea": "Catania",
-   "mbAreaCountry": "IT",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Albania",
-   "mbDisambiguation": "House DJ & producer from Catania, Sicily, Italy",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "TT",
    "gapFillName": "King Ajamu",
    "gapFillSource": "discogs",
@@ -21618,22 +18914,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "TT",
-   "gapFillName": "City Limits",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 69198,
-   "mbid": "bcb9ab7e-e2bf-451f-8cfd-9bdf71b4ee52",
-   "mbName": "City Limits",
-   "mbType": "Group",
-   "mbArea": "Philadelphia",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Trinidad and Tobago",
-   "mbDisambiguation": "soul vocal quartet from Philadelphia",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "LY",
    "gapFillName": "سعاد هاشم",
    "gapFillSource": "discogs",
@@ -21648,22 +18928,6 @@
    "poolMbArea": "Libya",
    "mbDisambiguation": "Souad Hashem, Lebanese singer b. 1940",
    "class": "unplaced"
-  },
-  {
-   "pool": "PY",
-   "gapFillName": "Robert Plant",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 180586,
-   "mbid": "bd53f9a7-8be9-46b0-bf7d-1deea3cb57bc",
-   "mbName": "Robert Plant",
-   "mbType": "Person",
-   "mbArea": "United Kingdom",
-   "mbAreaCountry": "GB",
-   "mbBeginArea": "West Bromwich",
-   "mbBeginAreaCountry": "United Kingdom",
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "of Led Zeppelin",
-   "class": "foreign-catalog"
   },
   {
    "pool": "PS",
@@ -21762,22 +19026,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "ZM",
-   "gapFillName": "Quatre Etoiles",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1956636,
-   "mbid": "bf1c6046-3fcf-4e20-982d-2d9ea936dd9e",
-   "mbName": "Les Quatre Étoiles",
-   "mbType": "Group",
-   "mbArea": "Democratic Republic of the Congo",
-   "mbAreaCountry": "CD",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Zambia",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "CD",
    "gapFillName": "Quatre Etoiles",
    "gapFillSource": "discogs",
@@ -21810,22 +19058,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "NP",
-   "gapFillName": "Hideki Mitsumori",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1241943,
-   "mbid": "bf24f78d-56e0-4ac3-9968-6d2489ca08d6",
-   "mbName": "光森英毅",
-   "mbType": "Person",
-   "mbArea": "Japan",
-   "mbAreaCountry": "JP",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Nepal",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "NI",
    "gapFillName": "Belial",
    "gapFillSource": "discogs",
@@ -21840,6 +19072,22 @@
    "poolMbArea": "Nicaragua",
    "mbDisambiguation": "Nicaragua",
    "class": "local-dedup-miss"
+  },
+  {
+   "pool": "BF",
+   "gapFillName": "Dominique Vallea",
+   "gapFillSource": "discogs",
+   "discogsArtistId": 7566894,
+   "mbid": "bfe27867-885f-422f-b838-5a3ea40dd361",
+   "mbName": "Vallea Dominique",
+   "mbType": "Person",
+   "mbArea": null,
+   "mbAreaCountry": null,
+   "mbBeginArea": null,
+   "mbBeginAreaCountry": null,
+   "poolMbArea": "Burkina Faso",
+   "mbDisambiguation": "",
+   "class": "unplaced"
   },
   {
    "pool": "TT",
@@ -21874,22 +19122,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "ZM",
-   "gapFillName": "Atkins",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 364093,
-   "mbid": "c0c290e6-f8fc-4e24-9749-8dce295b9c28",
-   "mbName": "Atkins",
-   "mbType": "Group",
-   "mbArea": "Los Angeles",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Zambia",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "ET",
    "gapFillName": "አለማየሁ ሂርጶ",
    "gapFillSource": "discogs",
@@ -21920,22 +19152,6 @@
    "poolMbArea": "Nepal",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "ZM",
-   "gapFillName": "Kisangani Esperant",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2345643,
-   "mbid": "c045dcfd-f049-4881-a7b8-4d6fec2890e2",
-   "mbName": "Espérant Kisangani",
-   "mbType": "Person",
-   "mbArea": "Kinshasa",
-   "mbAreaCountry": "CD",
-   "mbBeginArea": "Bas-Uélé",
-   "mbBeginAreaCountry": "Democratic Republic of the Congo",
-   "poolMbArea": "Zambia",
-   "mbDisambiguation": "Congolese singer",
-   "class": "foreign-catalog"
   },
   {
    "pool": "TT",
@@ -22114,22 +19330,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "MD",
-   "gapFillName": "Den Kayo",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 13935052,
-   "mbid": "c1fe2365-76c1-4133-acdd-a94d7e4174e4",
-   "mbName": "Den Kayo",
-   "mbType": "Person",
-   "mbArea": "Los Angeles",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "electronic dj producer",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "GH",
    "gapFillName": "Tony Sarfo",
    "gapFillSource": "discogs",
@@ -22226,22 +19426,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "GH",
-   "gapFillName": "Perry Ernest",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1389323,
-   "mbid": "c26c845c-1cfa-43e3-9623-2a448c1060b7",
-   "mbName": "Perry Ernest Okocha",
-   "mbType": "Person",
-   "mbArea": "Lagos",
-   "mbAreaCountry": "NG",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Ghana",
-   "mbDisambiguation": "1970s Nigerian musician",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "TT",
    "gapFillName": "Tom Sullivan",
    "gapFillSource": "discogs",
@@ -22288,22 +19472,6 @@
    "poolMbArea": "Senegal",
    "mbDisambiguation": "vocalist, backing vocalist and composer; performs with Bada Seck, Generation Boul Fale, le Groupe Kelake Mayaye",
    "class": "unplaced"
-  },
-  {
-   "pool": "PY",
-   "gapFillName": "Scorpions",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 63552,
-   "mbid": "c3cceeed-3332-4cf0-8c4c-bbde425147b6",
-   "mbName": "Scorpions",
-   "mbType": "Group",
-   "mbArea": "Germany",
-   "mbAreaCountry": "DE",
-   "mbBeginArea": "Hannover",
-   "mbBeginAreaCountry": "Germany",
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "German rock band",
-   "class": "foreign-catalog"
   },
   {
    "pool": "CM",
@@ -22432,22 +19600,6 @@
    "poolMbArea": "Vietnam",
    "mbDisambiguation": "house",
    "class": "unplaced"
-  },
-  {
-   "pool": "KZ",
-   "gapFillName": "Yulduz",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 224893,
-   "mbid": "c42b6496-c98b-4586-8631-8658b9017d25",
-   "mbName": "Yulduz Usmonova",
-   "mbType": "Person",
-   "mbArea": "Uzbekistan",
-   "mbAreaCountry": "UZ",
-   "mbBeginArea": "Farg‘ona",
-   "mbBeginAreaCountry": "Uzbekistan",
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "HT",
@@ -23106,38 +20258,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "GH",
-   "gapFillName": "Fred Wesley & The JB's",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 30182,
-   "mbid": "cb6a2948-7b9b-4a15-8c71-2b79cc76408e",
-   "mbName": "The J.B.’s",
-   "mbType": "Group",
-   "mbArea": "United States",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Ghana",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "PY",
-   "gapFillName": "Git",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2988748,
-   "mbid": "cb37cba5-0671-48ef-9674-a22fdfd93d6d",
-   "mbName": "G.I.T.",
-   "mbType": "Group",
-   "mbArea": "Argentina",
-   "mbAreaCountry": "AR",
-   "mbBeginArea": "Buenos Aires",
-   "mbBeginAreaCountry": "Argentina",
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "rock band from Argentina",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "TT",
    "gapFillName": "Don Robertson",
    "gapFillSource": "discogs",
@@ -23216,22 +20336,6 @@
    "poolMbArea": "Mali",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "PS",
-   "gapFillName": "فرقة ميراج",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 4012330,
-   "mbid": "cbc30f65-7de5-410c-91df-26e24f1e7a0f",
-   "mbName": "Mirage Band",
-   "mbType": "Group",
-   "mbArea": "Jordan",
-   "mbAreaCountry": "JO",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Palestine",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "JO",
@@ -23538,38 +20642,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "ZM",
-   "gapFillName": "Lemmy \"Special\" Mabaso",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 740223,
-   "mbid": "ced1a2a3-1ac8-49e8-9f25-a19ce383991a",
-   "mbName": "Lemmy \"Special\" Mabaso",
-   "mbType": "Person",
-   "mbArea": "South Africa",
-   "mbAreaCountry": "ZA",
-   "mbBeginArea": "Gauteng",
-   "mbBeginAreaCountry": "South Africa",
-   "poolMbArea": "Zambia",
-   "mbDisambiguation": "penny whistle player",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "KZ",
-   "gapFillName": "Agonia Blackvomit",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2738093,
-   "mbid": "cef6af46-ac43-40e5-b157-cfb651fdf5fe",
-   "mbName": "Agonia Black Vomit",
-   "mbType": "Group",
-   "mbArea": "Italy",
-   "mbAreaCountry": "IT",
-   "mbBeginArea": "Roma",
-   "mbBeginAreaCountry": "Italy",
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "Italian black metal",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "KP",
    "gapFillName": "최청자",
    "gapFillSource": "discogs",
@@ -23631,22 +20703,6 @@
    "mbBeginAreaCountry": "Russia",
    "poolMbArea": "Kazakhstan",
    "mbDisambiguation": "Russian Black Metal",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "KZ",
-   "gapFillName": "Barren Of Shape",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 6260029,
-   "mbid": "ce4c39d6-71b8-48b9-8ddb-6d42aa6ea32b",
-   "mbName": "Barren of Shape",
-   "mbType": "Group",
-   "mbArea": "Belgium",
-   "mbAreaCountry": "BE",
-   "mbBeginArea": "Sint-Truiden",
-   "mbBeginAreaCountry": "Belgium",
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "Belgian 2010s sludge / grindcore band",
    "class": "foreign-catalog"
   },
   {
@@ -23888,22 +20944,6 @@
    "poolMbArea": "Moldova",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "QA",
-   "gapFillName": "Jets To Zurich",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 5165971,
-   "mbid": "d033b427-c774-4a77-a4dd-5dcf67c7f445",
-   "mbName": "Jets to Zurich",
-   "mbType": "Group",
-   "mbArea": "Wales",
-   "mbAreaCountry": "GB",
-   "mbBeginArea": "Aberdare",
-   "mbBeginAreaCountry": "United Kingdom",
-   "poolMbArea": "Qatar",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "IQ",
@@ -24258,22 +21298,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "UZ",
-   "gapFillName": "Яшлик",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 4773795,
-   "mbid": "d379d9c0-1549-4245-9874-8292a4096510",
-   "mbName": "Яшлик",
-   "mbType": "Group",
-   "mbArea": "Kazakhstan",
-   "mbAreaCountry": "KZ",
-   "mbBeginArea": "Soviet Union",
-   "mbBeginAreaCountry": "Soviet Union",
-   "poolMbArea": "Uzbekistan",
-   "mbDisambiguation": "Yashlyk, Uyghur folk pop band",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "PG",
    "gapFillName": "Jamie lee",
    "gapFillSource": "wikidata",
@@ -24450,38 +21474,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "HN",
-   "gapFillName": "DJ Ze Mig L",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1894,
-   "mbid": "d6fd7388-7abd-4f09-96b6-10b2e4dec614",
-   "mbName": "DJ Zé Mig.L",
-   "mbType": "Person",
-   "mbArea": "Portugal",
-   "mbAreaCountry": "PT",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Honduras",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "AL",
-   "gapFillName": "Cutout",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1782982,
-   "mbid": "d64313e6-86e3-4b26-8f3e-d05f14046584",
-   "mbName": "Cutout",
-   "mbType": "Person",
-   "mbArea": "Germany",
-   "mbAreaCountry": "DE",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Albania",
-   "mbDisambiguation": "techno producer",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "AL",
    "gapFillName": "Adelina Ismajli",
    "gapFillSource": "discogs",
@@ -24560,22 +21552,6 @@
    "poolMbArea": "Trinidad and Tobago",
    "mbDisambiguation": "British-based, Trinidadian model, producer, and actress",
    "class": "unplaced"
-  },
-  {
-   "pool": "GH",
-   "gapFillName": "Sidney, George And Jackie",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1034113,
-   "mbid": "d712c5ab-1082-45b7-b126-bd8e0c0cd19c",
-   "mbName": "Sydney, George & Jackie",
-   "mbType": "Group",
-   "mbArea": "Jamaica",
-   "mbAreaCountry": "JM",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Ghana",
-   "mbDisambiguation": "JM reggae trio, aka \"The Pioneers\"",
-   "class": "foreign-catalog"
   },
   {
    "pool": "TT",
@@ -24706,22 +21682,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "AL",
-   "gapFillName": "Alexander Fog",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2110192,
-   "mbid": "d8cdc5a9-4143-4653-ad6c-7e1d017a7776",
-   "mbName": "Alexander Fog",
-   "mbType": "Person",
-   "mbArea": "Porto Viro",
-   "mbAreaCountry": "IT",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Albania",
-   "mbDisambiguation": "Tech/Deep House DJ",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "CD",
    "gapFillName": "Orchestre Conga Succès",
    "gapFillSource": "discogs",
@@ -24738,22 +21698,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "FJ",
-   "gapFillName": "Echo Beach",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 5946776,
-   "mbid": "d8261038-1af2-4ade-868b-33a3e979ca3f",
-   "mbName": "Echo Beach",
-   "mbType": null,
-   "mbArea": "Toronto",
-   "mbAreaCountry": "CA",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Fiji",
-   "mbDisambiguation": "Toronto vaporwave producer",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "BZ",
    "gapFillName": "Bro. David",
    "gapFillSource": "discogs",
@@ -24768,22 +21712,6 @@
    "poolMbArea": "Belize",
    "mbDisambiguation": "",
    "class": "local-dedup-miss"
-  },
-  {
-   "pool": "ZM",
-   "gapFillName": "Les Etoiles Du Zaire",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 4022661,
-   "mbid": "d854015e-9cfd-4710-9222-66fd4abdfeda",
-   "mbName": "Les étoiles du Zaîre",
-   "mbType": "Group",
-   "mbArea": "Congo",
-   "mbAreaCountry": "CG",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Zambia",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "GH",
@@ -24850,38 +21778,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "TT",
-   "gapFillName": "The Pipes And Drums Of The Royal Scots Dragoon Guards (Carabiniers And Greys)",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 8143891,
-   "mbid": "dacbd425-209a-4f38-be22-d17f637934b7",
-   "mbName": "The Royal Scots Dragoon Guards",
-   "mbType": "Group",
-   "mbArea": "United Kingdom",
-   "mbAreaCountry": "GB",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Trinidad and Tobago",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "HN",
-   "gapFillName": "Antidemon",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1370100,
-   "mbid": "da6379de-b742-4d9a-9c21-3ae4583d93bc",
-   "mbName": "Antidemon",
-   "mbType": "Group",
-   "mbArea": "Brazil",
-   "mbAreaCountry": "BR",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Honduras",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "GH",
    "gapFillName": "Bob Pinodo & His Sound Casters",
    "gapFillSource": "discogs",
@@ -24944,6 +21840,22 @@
    "poolMbArea": "Haiti",
    "mbDisambiguation": "",
    "class": "unplaced"
+  },
+  {
+   "pool": "BF",
+   "gapFillName": "Cissé Abdoulaye",
+   "gapFillSource": "discogs",
+   "discogsArtistId": 2501664,
+   "mbid": "da76581c-099f-44c6-9b0c-b79f6a0dac1b",
+   "mbName": "Abdoulaye Cissé",
+   "mbType": "Person",
+   "mbArea": "Burkina Faso",
+   "mbAreaCountry": "BF",
+   "mbBeginArea": "Balé",
+   "mbBeginAreaCountry": "Burkina Faso",
+   "poolMbArea": "Burkina Faso",
+   "mbDisambiguation": "",
+   "class": "local-dedup-miss"
   },
   {
    "pool": "AF",
@@ -25042,22 +21954,6 @@
    "class": "local-dedup-miss"
   },
   {
-   "pool": "KZ",
-   "gapFillName": "Pilori",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 5175740,
-   "mbid": "db7e5982-de97-4e01-b274-9a5812e760cd",
-   "mbName": "Pilori",
-   "mbType": "Group",
-   "mbArea": "Rouen",
-   "mbAreaCountry": "FR",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "Blackened Crust / Grind / Death / Punk Hardcore",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "ZM",
    "gapFillName": "José Fataki",
    "gapFillSource": "discogs",
@@ -25090,22 +21986,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "TT",
-   "gapFillName": "Devon Russell",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 241134,
-   "mbid": "dc180a73-c56b-46fd-9c63-d40d54bbb235",
-   "mbName": "Devon Russell",
-   "mbType": "Person",
-   "mbArea": "Jamaica",
-   "mbAreaCountry": "JM",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Trinidad and Tobago",
-   "mbDisambiguation": "rocksteady / reggae singer and producer",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "AL",
    "gapFillName": "Splashfunk",
    "gapFillSource": "discogs",
@@ -25136,22 +22016,6 @@
    "poolMbArea": "Ethiopia",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "MD",
-   "gapFillName": "Robert G. Rough",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 4772504,
-   "mbid": "dc4fb009-b7fc-4dc3-a855-0061610e61a6",
-   "mbName": "Robert G. Rough",
-   "mbType": "Person",
-   "mbArea": "England",
-   "mbAreaCountry": "GB",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "BS",
@@ -25232,22 +22096,6 @@
    "poolMbArea": "Ghana",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "KZ",
-   "gapFillName": "Goddess Of Fate",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 6596006,
-   "mbid": "ddfec520-252f-486a-b5db-7528d9c17caa",
-   "mbName": "Goddess of Fate",
-   "mbType": "Group",
-   "mbArea": "Indonesia",
-   "mbAreaCountry": "ID",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "PY",
@@ -25362,22 +22210,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "FJ",
-   "gapFillName": "(青Tux)",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 5596628,
-   "mbid": "de73f322-cc43-4b58-83bc-ae7ab6b31bc1",
-   "mbName": "(青Tux)",
-   "mbType": null,
-   "mbArea": "Manhattan",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Fiji",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "GA",
    "gapFillName": "Mack Joss",
    "gapFillSource": "discogs",
@@ -25456,22 +22288,6 @@
    "poolMbArea": "Kosovo",
    "mbDisambiguation": "psy‐trance",
    "class": "unplaced"
-  },
-  {
-   "pool": "KW",
-   "gapFillName": "عبد المجيد عبد الله",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3123293,
-   "mbid": "df48c616-9f71-4e0d-85af-daf848beda2d",
-   "mbName": "عبدالمجيد عبدالله",
-   "mbType": "Person",
-   "mbArea": "Saudi Arabia",
-   "mbAreaCountry": "SA",
-   "mbBeginArea": "Jīzān",
-   "mbBeginAreaCountry": "Saudi Arabia",
-   "poolMbArea": "Kuwait",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "AM",
@@ -25650,22 +22466,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "KZ",
-   "gapFillName": "Rotten Coffin",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 8712319,
-   "mbid": "e0f38bfa-7d04-4751-bea4-caf27eb969da",
-   "mbName": "Rotten Coffin",
-   "mbType": "Group",
-   "mbArea": "Portugal",
-   "mbAreaCountry": "PT",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "CD",
    "gapFillName": "Orchestre Festival Du Zaire",
    "gapFillSource": "discogs",
@@ -25714,70 +22514,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "PY",
-   "gapFillName": "José Luis Rodríguez",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 455765,
-   "mbid": "e291bd1a-b17b-418d-9695-6b651660c34d",
-   "mbName": "José Luis Rodríguez",
-   "mbType": "Person",
-   "mbArea": "Venezuela",
-   "mbAreaCountry": "VE",
-   "mbBeginArea": "Caracas",
-   "mbBeginAreaCountry": "Venezuela",
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "aka El Puma, Venezuelan singer and actor",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "GH",
-   "gapFillName": "Vincent Nguini",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 283757,
-   "mbid": "e2f95c44-5ed9-4e67-bb43-b98459e12bff",
-   "mbName": "Vincent Nguini",
-   "mbType": "Person",
-   "mbArea": "Cameroon",
-   "mbAreaCountry": "CM",
-   "mbBeginArea": "Centre",
-   "mbBeginAreaCountry": "Cameroon",
-   "poolMbArea": "Ghana",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "MD",
-   "gapFillName": "Sobria Ebrietas",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 110074,
-   "mbid": "e257d502-b07b-45a3-97c5-efd79b113fb8",
-   "mbName": "Sobria Ebrietas",
-   "mbType": "Person",
-   "mbArea": "France",
-   "mbAreaCountry": "FR",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "dark ambient/noise project of Bertrand Barbier",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "LK",
-   "gapFillName": "Nick Varon",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2112689,
-   "mbid": "e20bfd66-db08-476f-87b4-9993e5b228be",
-   "mbName": "Nick Varon",
-   "mbType": "Person",
-   "mbArea": "Barcelona",
-   "mbAreaCountry": "ES",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Sri Lanka",
-   "mbDisambiguation": "DJ/producer",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "TT",
    "gapFillName": "Errol Asche",
    "gapFillSource": "discogs",
@@ -25808,22 +22544,6 @@
    "poolMbArea": "Jordan",
    "mbDisambiguation": "trance producer from Magnitogorsk, Russia",
    "class": "unplaced"
-  },
-  {
-   "pool": "XK",
-   "gapFillName": "Monoline",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2291673,
-   "mbid": "e2eb360d-e594-4cb8-933f-63641675d8a9",
-   "mbName": "Monoline",
-   "mbType": "Person",
-   "mbArea": "Nijmegen",
-   "mbAreaCountry": "NL",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kosovo",
-   "mbDisambiguation": "Dutch techno",
-   "class": "foreign-catalog"
   },
   {
    "pool": "NE",
@@ -25922,6 +22642,22 @@
    "class": "unplaced"
   },
   {
+   "pool": "BF",
+   "gapFillName": "Seydou Richard Traoré",
+   "gapFillSource": "discogs",
+   "discogsArtistId": 2224328,
+   "mbid": "e2c0aeb6-067f-4a77-8eba-ed9426e8981e",
+   "mbName": "Richard Seydou Traoré",
+   "mbType": "Person",
+   "mbArea": null,
+   "mbAreaCountry": null,
+   "mbBeginArea": null,
+   "mbBeginAreaCountry": null,
+   "poolMbArea": "Burkina Faso",
+   "mbDisambiguation": "",
+   "class": "unplaced"
+  },
+  {
    "pool": "LR",
    "gapFillName": "Adina",
    "gapFillSource": "wikidata",
@@ -25986,22 +22722,6 @@
    "class": "foreign-catalog"
   },
   {
-   "pool": "TT",
-   "gapFillName": "Arturo Tappin",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1845834,
-   "mbid": "e3067d7d-7096-4f61-a260-f22fb5f0a8cd",
-   "mbName": "Arturo Tappin",
-   "mbType": "Person",
-   "mbArea": "Barbados",
-   "mbAreaCountry": "BB",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Trinidad and Tobago",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "KH",
    "gapFillName": "The Cambodian Space Project",
    "gapFillSource": "discogs",
@@ -26050,38 +22770,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "MD",
-   "gapFillName": "Haikal Ahmad",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 6708088,
-   "mbid": "e3ebff21-fbfd-4b4f-ba2e-c1b79d1de857",
-   "mbName": "Haikal Ahmad",
-   "mbType": "Person",
-   "mbArea": "Johor Bahru",
-   "mbAreaCountry": "MY",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "SO",
-   "gapFillName": "Slut Muncher",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 9230278,
-   "mbid": "e316297f-1069-41ed-bfe1-280df31e3941",
-   "mbName": "Slut Muncher",
-   "mbType": "Person",
-   "mbArea": "Şan‘ā’",
-   "mbAreaCountry": "YE",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Somalia",
-   "mbDisambiguation": "anime-influenced grindcore project from Yemen",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "PS",
    "gapFillName": "فرقة العاشقين",
    "gapFillSource": "discogs",
@@ -26094,22 +22782,6 @@
    "mbBeginArea": "Damascus",
    "mbBeginAreaCountry": "Syria",
    "poolMbArea": "Palestine",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "AM",
-   "gapFillName": "Bovea Y Sus Vallenatos",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2312994,
-   "mbid": "e40acf0b-e274-4c0f-942b-73986fc63eb2",
-   "mbName": "Bovea y sus Vallenatos",
-   "mbType": "Group",
-   "mbArea": "Colombia",
-   "mbAreaCountry": "CO",
-   "mbBeginArea": "Santa Marta",
-   "mbBeginAreaCountry": "Colombia",
-   "poolMbArea": "Armenia",
    "mbDisambiguation": "",
    "class": "foreign-catalog"
   },
@@ -26176,22 +22848,6 @@
    "poolMbArea": "Albania",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "KZ",
-   "gapFillName": "Mary Cries Red",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 10929932,
-   "mbid": "e4e313b5-65ab-4140-93ab-45b23d505a14",
-   "mbName": "Mary Cries Red",
-   "mbType": "Group",
-   "mbArea": "Florence",
-   "mbAreaCountry": "US",
-   "mbBeginArea": "Florence",
-   "mbBeginAreaCountry": "United States",
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "TT",
@@ -26322,22 +22978,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "ZM",
-   "gapFillName": "Emile Kangue",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1663145,
-   "mbid": "e5d4c042-4553-4380-a4be-88eeac650b46",
-   "mbName": "Émile Kangué",
-   "mbType": "Person",
-   "mbArea": "Cameroon",
-   "mbAreaCountry": "CM",
-   "mbBeginArea": "Littoral",
-   "mbBeginAreaCountry": "Cameroon",
-   "poolMbArea": "Zambia",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "KZ",
    "gapFillName": "Банума",
    "gapFillSource": "discogs",
@@ -26368,22 +23008,6 @@
    "poolMbArea": "Moldova",
    "mbDisambiguation": "",
    "class": "local-dedup-miss"
-  },
-  {
-   "pool": "AL",
-   "gapFillName": "Greg Kobe",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 368081,
-   "mbid": "e6bfcacd-ba02-4dab-97c9-fe6d971d0eb2",
-   "mbName": "Greg Kobe",
-   "mbType": "Person",
-   "mbArea": "Manchester",
-   "mbAreaCountry": "GB",
-   "mbBeginArea": "Kalwaria Zebrzydowska",
-   "mbBeginAreaCountry": "Poland",
-   "poolMbArea": "Albania",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "KH",
@@ -26546,38 +23170,6 @@
    "class": "local-dedup-miss"
   },
   {
-   "pool": "GH",
-   "gapFillName": "Victor Uwaifo And The Titibitis",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1973987,
-   "mbid": "e73c001a-7bfb-47b8-b36e-af093286c650",
-   "mbName": "Victor Uwaifo and The Titibitis",
-   "mbType": "Group",
-   "mbArea": "Nigeria",
-   "mbAreaCountry": "NG",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Ghana",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "HN",
-   "gapFillName": "Sandy Reyes Y Su Orquesta",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 4487163,
-   "mbid": "e7bfc577-c015-4842-ae14-d3f16ed21b81",
-   "mbName": "Sandy Reyes",
-   "mbType": "Person",
-   "mbArea": "Dominican Republic",
-   "mbAreaCountry": "DO",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Honduras",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "KP",
    "gapFillName": "The Korean People's Army Band",
    "gapFillSource": "discogs",
@@ -26690,22 +23282,6 @@
    "class": "local-dedup-miss"
   },
   {
-   "pool": "GH",
-   "gapFillName": "Una Valli",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1722396,
-   "mbid": "e8ae0332-5c56-4254-8361-97a418d75a16",
-   "mbName": "Una Valli",
-   "mbType": "Person",
-   "mbArea": "South Africa",
-   "mbAreaCountry": "ZA",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Ghana",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "CD",
    "gapFillName": "Bobongo Stars",
    "gapFillSource": "discogs",
@@ -26802,22 +23378,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "PY",
-   "gapFillName": "Sal'm Raisov",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 4807207,
-   "mbid": "e9ae9bd3-9812-4f32-a004-addf45f59ba8",
-   "mbName": "Sal'm Raisov",
-   "mbType": "Person",
-   "mbArea": "Orenburg",
-   "mbAreaCountry": "RU",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "KZ",
    "gapFillName": "v ci Vi",
    "gapFillSource": "discogs",
@@ -26880,22 +23440,6 @@
    "poolMbArea": "Gabon",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "KZ",
-   "gapFillName": "Kail Baxley",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 4418270,
-   "mbid": "ea1551b8-d2c6-4edb-81b3-bb35da1bb84b",
-   "mbName": "KaiL Baxley",
-   "mbType": "Person",
-   "mbArea": "United States",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "XK",
@@ -27010,22 +23554,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "JO",
-   "gapFillName": "Munma",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1814067,
-   "mbid": "ec0e8fce-1f1d-4d73-9abc-f77a39877e44",
-   "mbName": "Munma",
-   "mbType": "Person",
-   "mbArea": "Beirut",
-   "mbAreaCountry": "LB",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Jordan",
-   "mbDisambiguation": "project of Jawad Nawfal",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "LK",
    "gapFillName": "Anil",
    "gapFillSource": "discogs",
@@ -27042,22 +23570,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "KZ",
-   "gapFillName": "Shrine Ov Absurd",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 6870463,
-   "mbid": "ec9a21ea-b5c3-4af8-8163-ca580e77e39f",
-   "mbName": "Shrine ov Absurd",
-   "mbType": "Group",
-   "mbArea": "La Habana",
-   "mbAreaCountry": "CU",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "Cuba / Black Metal",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "AL",
    "gapFillName": "Maulo Partinez",
    "gapFillSource": "discogs",
@@ -27072,38 +23584,6 @@
    "poolMbArea": "Albania",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "GH",
-   "gapFillName": "The Kingstonians",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 369149,
-   "mbid": "ed877ee1-dddc-4fe3-9aa7-4a3486a45ead",
-   "mbName": "The Kingstonians",
-   "mbType": "Group",
-   "mbArea": "Jamaica",
-   "mbAreaCountry": "JM",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Ghana",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "HN",
-   "gapFillName": "Wganda Kenya",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 157217,
-   "mbid": "edf0baf2-caff-4f5a-a78f-30a42f146dfe",
-   "mbName": "Wganda Kenya",
-   "mbType": "Group",
-   "mbArea": "Colombia",
-   "mbAreaCountry": "CO",
-   "mbBeginArea": "Medellín",
-   "mbBeginAreaCountry": "Colombia",
-   "poolMbArea": "Honduras",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "TT",
@@ -27168,38 +23648,6 @@
    "poolMbArea": "Eritrea",
    "mbDisambiguation": "Abrehet Ankere",
    "class": "local-dedup-miss"
-  },
-  {
-   "pool": "BZ",
-   "gapFillName": "Alfredo Martínez",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 4298804,
-   "mbid": "ede3d695-d476-4924-a897-85b99dba2de9",
-   "mbName": "Alfredo Martínez",
-   "mbType": "Person",
-   "mbArea": "Matanzas",
-   "mbAreaCountry": "CU",
-   "mbBeginArea": "Matanzas",
-   "mbBeginAreaCountry": "Cuba",
-   "poolMbArea": "Belize",
-   "mbDisambiguation": "Cuban singer",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "AL",
-   "gapFillName": "Wla Garcia",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1523,
-   "mbid": "ee9a6788-786d-4ccf-b776-8a02fae15c63",
-   "mbName": "Wla Garcia",
-   "mbType": "Person",
-   "mbArea": "Portugal",
-   "mbAreaCountry": "PT",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Albania",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "AM",
@@ -27346,22 +23794,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "MD",
-   "gapFillName": "Onichomp",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 3126632,
-   "mbid": "ef27c83c-3e2b-41e1-afb3-eb5d4d8d03e0",
-   "mbName": "Onichomp",
-   "mbType": null,
-   "mbArea": "Christchurch",
-   "mbAreaCountry": "NZ",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "JO",
    "gapFillName": "Allen Belg",
    "gapFillSource": "discogs",
@@ -27376,38 +23808,6 @@
    "poolMbArea": "Jordan",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "KZ",
-   "gapFillName": "Following Light",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2623370,
-   "mbid": "ef50e544-7863-4071-ad8f-70956f8f6865",
-   "mbName": "Following Light",
-   "mbType": null,
-   "mbArea": "Odessa",
-   "mbAreaCountry": "UA",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "house",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "MN",
-   "gapFillName": "Dreamlogicc",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1127844,
-   "mbid": "ef1bd1c5-7d5a-4c53-8380-2b41c5861577",
-   "mbName": "Dreamlogicc",
-   "mbType": "Person",
-   "mbArea": "Chicago",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Mongolia",
-   "mbDisambiguation": "Justin James",
-   "class": "foreign-catalog"
   },
   {
    "pool": "TT",
@@ -27439,38 +23839,6 @@
    "mbBeginAreaCountry": null,
    "poolMbArea": "Trinidad and Tobago",
    "mbDisambiguation": "UK keyboardist/backing vocalist",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "GH",
-   "gapFillName": "Orchestre Lipua-Lipua",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1601487,
-   "mbid": "f089e748-cc9e-42c0-bac6-987bb9d12a49",
-   "mbName": "Orchestre Lipua Lipua",
-   "mbType": "Group",
-   "mbArea": "Democratic Republic of the Congo",
-   "mbAreaCountry": "CD",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Ghana",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "ZM",
-   "gapFillName": "Orchestre Lipua-Lipua",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1601487,
-   "mbid": "f089e748-cc9e-42c0-bac6-987bb9d12a49",
-   "mbName": "Orchestre Lipua Lipua",
-   "mbType": "Group",
-   "mbArea": "Democratic Republic of the Congo",
-   "mbAreaCountry": "CD",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Zambia",
-   "mbDisambiguation": "",
    "class": "foreign-catalog"
   },
   {
@@ -27552,54 +23920,6 @@
    "poolMbArea": "Paraguay",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "ZM",
-   "gapFillName": "Evelyn King",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 73202,
-   "mbid": "f104e236-9655-4022-b794-d1567357e3b0",
-   "mbName": "Evelyn “Champagne” King",
-   "mbType": "Person",
-   "mbArea": "United States",
-   "mbAreaCountry": "US",
-   "mbBeginArea": "The Bronx",
-   "mbBeginAreaCountry": "United States",
-   "poolMbArea": "Zambia",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "PY",
-   "gapFillName": "Os Paralamas Do Sucesso",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 360329,
-   "mbid": "f197a8df-ac2b-4e78-9913-4abf13741f12",
-   "mbName": "Os Paralamas do Sucesso",
-   "mbType": "Group",
-   "mbArea": "Rio de Janeiro",
-   "mbAreaCountry": "BR",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "PY",
-   "gapFillName": "Village People",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 33196,
-   "mbid": "f19d3d49-be22-4ca6-9903-64d86984fbf2",
-   "mbName": "Village People",
-   "mbType": "Group",
-   "mbArea": "United States",
-   "mbAreaCountry": "US",
-   "mbBeginArea": "New York",
-   "mbBeginAreaCountry": "United States",
-   "poolMbArea": "Paraguay",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "GA",
@@ -27794,22 +24114,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "KZ",
-   "gapFillName": "Occultarum",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 8956246,
-   "mbid": "f2a8dd5d-b739-494d-8533-0a39fe42bf1f",
-   "mbName": "Ummu Hubur",
-   "mbType": "Group",
-   "mbArea": "Italy",
-   "mbAreaCountry": "IT",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kazakhstan",
-   "mbDisambiguation": "Know as Occultarum from 2019 till 2024",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "CD",
    "gapFillName": "Flamme Kapaya",
    "gapFillSource": "wikidata",
@@ -27824,6 +24128,22 @@
    "poolMbArea": "Democratic Republic of the Congo",
    "mbDisambiguation": "singer and soloist",
    "class": "foreign-catalog"
+  },
+  {
+   "pool": "BF",
+   "gapFillName": "Kabore Oger",
+   "gapFillSource": "discogs",
+   "discogsArtistId": 2161446,
+   "mbid": "f269bce9-65f2-4b15-a493-1975f96df0ab",
+   "mbName": "Kabore Oger",
+   "mbType": null,
+   "mbArea": null,
+   "mbAreaCountry": null,
+   "mbBeginArea": null,
+   "mbBeginAreaCountry": null,
+   "poolMbArea": "Burkina Faso",
+   "mbDisambiguation": "",
+   "class": "unplaced"
   },
   {
    "pool": "PY",
@@ -27856,22 +24176,6 @@
    "poolMbArea": "Trinidad and Tobago",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "XK",
-   "gapFillName": "Scøpe",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 4661048,
-   "mbid": "f37aef9c-2b4b-4cbf-a6bd-b7608a0535b1",
-   "mbName": "Scøpe",
-   "mbType": "Person",
-   "mbArea": "Seoul",
-   "mbAreaCountry": "KR",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Kosovo",
-   "mbDisambiguation": "Korean techno artist",
-   "class": "foreign-catalog"
   },
   {
    "pool": "MD",
@@ -27986,22 +24290,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "ZM",
-   "gapFillName": "Al Etto",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2596579,
-   "mbid": "f51fd3da-7ab7-4309-ace5-73d4a2ebf9fa",
-   "mbName": "Al Etto",
-   "mbType": "Person",
-   "mbArea": "South Africa",
-   "mbAreaCountry": "ZA",
-   "mbBeginArea": "Grahamstown",
-   "mbBeginAreaCountry": "South Africa",
-   "poolMbArea": "Zambia",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "CD",
    "gapFillName": "Kinzonzi André Du Soleil",
    "gapFillSource": "discogs",
@@ -28016,22 +24304,6 @@
    "poolMbArea": "Democratic Republic of the Congo",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "SN",
-   "gapFillName": "Money Beezoe",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 10030429,
-   "mbid": "f5b78689-21f0-48ab-a0dd-bb8f80be3b54",
-   "mbName": "Money Beezoe",
-   "mbType": "Person",
-   "mbArea": "United States",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Senegal",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "TT",
@@ -28064,38 +24336,6 @@
    "poolMbArea": "Trinidad and Tobago",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "NI",
-   "gapFillName": "Igor Oistrach",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 833068,
-   "mbid": "f68018f5-24d4-4b23-ab17-747d9e8e9cce",
-   "mbName": "Игорь Ойстрах",
-   "mbType": "Person",
-   "mbArea": "Ukraine",
-   "mbAreaCountry": "UA",
-   "mbBeginArea": "Odessa",
-   "mbBeginAreaCountry": "Ukraine",
-   "poolMbArea": "Nicaragua",
-   "mbDisambiguation": "violinist",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "TT",
-   "gapFillName": "Spice And Company",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 1151854,
-   "mbid": "f6320099-87d3-4f2b-9639-e1c48560f903",
-   "mbName": "Spice and Company",
-   "mbType": "Group",
-   "mbArea": "Barbados",
-   "mbAreaCountry": "BB",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Trinidad and Tobago",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "AM",
@@ -28226,22 +24466,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "MD",
-   "gapFillName": "TEKNO",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2692280,
-   "mbid": "f7d0409a-9ff0-468d-92eb-be21929952ba",
-   "mbName": "Tekno",
-   "mbType": "Person",
-   "mbArea": "Köln",
-   "mbAreaCountry": "DE",
-   "mbBeginArea": "Germany",
-   "mbBeginAreaCountry": "Germany",
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "Polish DJ based in Cologne, Germany - House music",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "TT",
    "gapFillName": "Esquivel And His Orchestra",
    "gapFillSource": "discogs",
@@ -28336,22 +24560,6 @@
    "poolMbArea": "Suriname",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "MD",
-   "gapFillName": "Aphotic Starfield",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2593986,
-   "mbid": "f76a831a-1c55-4619-a9c1-f7533eea6849",
-   "mbName": "Aphotic Starfield",
-   "mbType": "Person",
-   "mbArea": "Connecticut",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "PG",
@@ -28514,22 +24722,6 @@
    "class": "foreign-catalog"
   },
   {
-   "pool": "FJ",
-   "gapFillName": "ヒキガエルtoadofsky",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 5163249,
-   "mbid": "f813012c-3654-4caa-9abb-e6bc790da6a2",
-   "mbName": "Toadofsky",
-   "mbType": "Person",
-   "mbArea": "Philadelphia",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Fiji",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "TT",
    "gapFillName": "The Mascots",
    "gapFillSource": "discogs",
@@ -28606,22 +24798,6 @@
    "mbBeginArea": null,
    "mbBeginAreaCountry": null,
    "poolMbArea": "Guinea",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "AM",
-   "gapFillName": "SevenEver",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2651666,
-   "mbid": "f9b39a3a-8bbc-4fb4-a122-b38f853d78b9",
-   "mbName": "SevenEver",
-   "mbType": "Person",
-   "mbArea": "Novosibirsk",
-   "mbAreaCountry": "RU",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Armenia",
    "mbDisambiguation": "",
    "class": "foreign-catalog"
   },
@@ -28739,38 +24915,6 @@
   },
   {
    "pool": "ZM",
-   "gapFillName": "Evoloko Jocker",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 4444615,
-   "mbid": "fa6e6167-b26f-4101-b8be-225146d90c0c",
-   "mbName": "Evoloko Jocker",
-   "mbType": "Person",
-   "mbArea": "Kinshasa",
-   "mbAreaCountry": "CD",
-   "mbBeginArea": "Democratic Republic of the Congo",
-   "mbBeginAreaCountry": "Democratic Republic of the Congo",
-   "poolMbArea": "Zambia",
-   "mbDisambiguation": "singer",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "MD",
-   "gapFillName": "TwoDB",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 7258741,
-   "mbid": "fa89f940-b496-4278-a05b-1f4330618206",
-   "mbName": "twoDB",
-   "mbType": "Person",
-   "mbArea": "New York",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Moldova",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "ZM",
    "gapFillName": "Orchestre Grand Piza",
    "gapFillSource": "discogs",
    "discogsArtistId": 2942095,
@@ -28834,22 +24978,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "VN",
-   "gapFillName": "Crisis Era",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2810230,
-   "mbid": "fbfaa1b6-137a-4ae9-b913-693424f1df76",
-   "mbName": "Crisis Era",
-   "mbType": "Group",
-   "mbArea": "Vancouver",
-   "mbAreaCountry": "CA",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Vietnam",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "GA",
    "gapFillName": "Prosper N'Kouri",
    "gapFillSource": "discogs",
@@ -28878,6 +25006,22 @@
    "mbBeginArea": null,
    "mbBeginAreaCountry": null,
    "poolMbArea": "Bahamas",
+   "mbDisambiguation": "",
+   "class": "unplaced"
+  },
+  {
+   "pool": "BF",
+   "gapFillName": "Les Vaudou Du Flamboyant",
+   "gapFillSource": "discogs",
+   "discogsArtistId": 2224329,
+   "mbid": "fb55fb29-aab2-401f-8377-f6517f354f31",
+   "mbName": "Les Vaudou du Flamboyant",
+   "mbType": null,
+   "mbArea": null,
+   "mbAreaCountry": null,
+   "mbBeginArea": null,
+   "mbBeginAreaCountry": null,
+   "poolMbArea": "Burkina Faso",
    "mbDisambiguation": "",
    "class": "unplaced"
   },
@@ -28946,22 +25090,6 @@
    "class": "foreign-catalog"
   },
   {
-   "pool": "AL",
-   "gapFillName": "Goncalo M",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 830693,
-   "mbid": "fc836983-6036-4724-a1d7-ee9096027f1f",
-   "mbName": "Gonçalo M.",
-   "mbType": "Person",
-   "mbArea": "Portugal",
-   "mbAreaCountry": "PT",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Albania",
-   "mbDisambiguation": "Techno Producer",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "MD",
    "gapFillName": "Ethidium Imply",
    "gapFillSource": "discogs",
@@ -28994,22 +25122,6 @@
    "class": "unplaced"
   },
   {
-   "pool": "AL",
-   "gapFillName": "Brian Cid",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2920519,
-   "mbid": "fde7b513-b96c-4cb8-bae6-75deac21adb4",
-   "mbName": "Brian Cid",
-   "mbType": "Person",
-   "mbArea": "United States",
-   "mbAreaCountry": "US",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Albania",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
-  },
-  {
    "pool": "CD",
    "gapFillName": "Jean Serge Essous",
    "gapFillSource": "discogs",
@@ -29040,22 +25152,6 @@
    "poolMbArea": "Guyana",
    "mbDisambiguation": "",
    "class": "unplaced"
-  },
-  {
-   "pool": "HN",
-   "gapFillName": "Tropicalisimo Apache",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 2482622,
-   "mbid": "fe1f6b77-1c82-41d2-9b4a-7398a44127cb",
-   "mbName": "Tropicalísimo Apache",
-   "mbType": "Group",
-   "mbArea": "Coahuila",
-   "mbAreaCountry": "MX",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Honduras",
-   "mbDisambiguation": "",
-   "class": "foreign-catalog"
   },
   {
    "pool": "TT",
@@ -29234,36 +25330,20 @@
    "class": "local-dedup-miss"
   },
   {
-   "pool": "BF",
-   "gapFillName": "Diett Colaa",
+   "pool": "BJ",
+   "gapFillName": "Les Elèves Du P.S.J.A.",
    "gapFillSource": "discogs",
-   "discogsArtistId": 5727259,
-   "mbid": "ffc60130-61aa-434d-bc91-53fe54e24468",
-   "mbName": "Diett Colaa",
-   "mbType": "Person",
-   "mbArea": "Buenos Aires",
-   "mbAreaCountry": "AR",
+   "discogsArtistId": 5687374,
+   "mbid": "ff3983d0-bda5-4be3-9161-31ebe44f21bd",
+   "mbName": "Les Elèves Du P.S.J.A.",
+   "mbType": null,
+   "mbArea": null,
+   "mbAreaCountry": null,
    "mbBeginArea": null,
    "mbBeginAreaCountry": null,
-   "poolMbArea": "Burkina Faso",
-   "mbDisambiguation": "Vaporwave",
-   "class": "foreign-catalog"
-  },
-  {
-   "pool": "UG",
-   "gapFillName": "Nikita von Tiraspol",
-   "gapFillSource": "discogs",
-   "discogsArtistId": 5896619,
-   "mbid": "ffae38ff-2420-4be1-967a-d17f160ed082",
-   "mbName": "Nikita von Tiraspol",
-   "mbType": "Person",
-   "mbArea": "Germany",
-   "mbAreaCountry": "DE",
-   "mbBeginArea": null,
-   "mbBeginAreaCountry": null,
-   "poolMbArea": "Uganda",
+   "poolMbArea": "Benin",
    "mbDisambiguation": "",
-   "class": "foreign-catalog"
+   "class": "unplaced"
   },
   {
    "pool": "KP",

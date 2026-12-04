@@ -60,6 +60,13 @@
  *   node scripts/hold-origin-foreign-catalog.mjs            # dry run
  *   node scripts/hold-origin-foreign-catalog.mjs --write
  *   node scripts/hold-origin-foreign-catalog.mjs --release GH|dg|639889 --because "…" --write
+ *   node scripts/hold-origin-foreign-catalog.mjs --hold BJ|dg|4309888 --because "…" --write
+ *
+ * HAND-CHECKED HOLD (owner go, Dec 4 2026, the Dahomey / Upper Volta
+ * sweep). `--hold CC|dg|ID` holds one entry on a hand-check's evidence
+ * that the artist is from elsewhere and the local record is a pressing
+ * (a Discogs profile "Togolese band"), where MusicBrainz has no record
+ * to supply that evidence. Same move, same file, same `--release` back.
  */
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { byDatedThenPressed } from './lib/gapFillMerge.mjs'
@@ -95,6 +102,8 @@ const argv = process.argv.slice(2)
 const WRITE = argv.includes('--write')
 const releaseAt = argv.indexOf('--release')
 const RELEASE = releaseAt === -1 ? null : argv[releaseAt + 1]
+const holdAt = argv.indexOf('--hold')
+const HOLD_ONE = holdAt === -1 ? null : argv[holdAt + 1]
 const becauseAt = argv.indexOf('--because')
 const BECAUSE = becauseAt === -1 ? null : argv[becauseAt + 1]
 const crosswalkAt = argv.indexOf('--crosswalk')
@@ -294,5 +303,44 @@ function release(key) {
   )
 }
 
+function holdOne(key) {
+  if (!BECAUSE) throw new Error('--hold needs --because "<the evidence>"')
+  const [code, kind, id] = key.split('|')
+  if (kind !== 'dg' || !code || !id) throw new Error(`${key} is not a CC|dg|ID key`)
+  const held = loadHeld()
+  if (held.cases.some((item) => item.caseKey === key)) throw new Error(`${key} is already held`)
+  if ((held.released ?? []).some((item) => item.caseKey === key)) {
+    throw new Error(`${key} was released on evidence — not re-held here`)
+  }
+  const pool = readJson(POOL_PATH)
+  const list = pool.countries[code] ?? []
+  const entry = list.find((artist) => String(artist.discogsArtistId) === id)
+  if (!entry) throw new Error(`${key} is not in the ${code} pool`)
+  console.log(`hold ${key} (${entry.name}): ${BECAUSE}`)
+  if (!WRITE) {
+    console.log('dry run — nothing written (add --write)')
+    return
+  }
+  pool.countries[code] = list.filter((artist) => artist !== entry)
+  writeFileSync(POOL_PATH, `${JSON.stringify(pool, null, 2)}\n`)
+  const item = {
+    caseKey: key,
+    country: code,
+    name: entry.name,
+    discogsArtistId: entry.discogsArtistId,
+    reason: 'hand-checked-foreign',
+    ruledOn: TODAY,
+    heldOn: TODAY,
+    evidence: { source: 'hand-check', finding: BECAUSE },
+    edgeNeeded: 'performed or based in the pool country',
+    movedRecord: entry,
+  }
+  writeFileSync(
+    HELD_PATH,
+    `${JSON.stringify({ ...held, generatedAt: TODAY, cases: [...held.cases, item] }, null, 1)}\n`,
+  )
+}
+
 if (RELEASE) release(RELEASE)
+else if (HOLD_ONE) holdOne(HOLD_ONE)
 else hold()

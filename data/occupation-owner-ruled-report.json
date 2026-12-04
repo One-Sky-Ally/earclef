@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-10T09:00:44.293Z",
+  "generatedAt": "2026-12-04T14:00:55.997Z",
   "filter": "performer-allowlist-2026-09-21",
   "ownerRuling": {
     "ruledOn": "2026-09-21",
@@ -111,18 +111,6 @@
       "code": "SL",
       "wikidataId": "Q133860482",
       "name": "Elkan",
-      "classes": [
-        "Q183945"
-      ],
-      "discogsId": null,
-      "decision": "out",
-      "basis": "no Discogs id — no release evidence",
-      "discogsCandidate": false
-    },
-    {
-      "code": "BF",
-      "wikidataId": "Q131843974",
-      "name": "Aboudou Dabo Dabs",
       "classes": [
         "Q183945"
       ],
@@ -402,30 +390,6 @@
       "name": "Benedi",
       "classes": [
         "Q183945"
-      ],
-      "discogsId": null,
-      "decision": "out",
-      "basis": "no Discogs id — no release evidence",
-      "discogsCandidate": false
-    },
-    {
-      "code": "BJ",
-      "wikidataId": "Q109534596",
-      "name": "André Quenum",
-      "classes": [
-        "Q1643514"
-      ],
-      "discogsId": null,
-      "decision": "out",
-      "basis": "no Discogs id — no release evidence",
-      "discogsCandidate": false
-    },
-    {
-      "code": "BJ",
-      "wikidataId": "Q141191855",
-      "name": "Meko Prod",
-      "classes": [
-        "Q4087517"
       ],
       "discogsId": null,
       "decision": "out",
@@ -1431,6 +1395,42 @@
       "discogsId": "6108745",
       "decision": "out",
       "basis": "no main-credit release found",
+      "discogsCandidate": false
+    },
+    {
+      "code": "BJ",
+      "wikidataId": "Q109534596",
+      "name": "André Quenum",
+      "classes": [
+        "Q1643514"
+      ],
+      "discogsId": null,
+      "decision": "out",
+      "basis": "no Discogs id — no release evidence",
+      "discogsCandidate": false
+    },
+    {
+      "code": "BJ",
+      "wikidataId": "Q141191855",
+      "name": "Meko Prod",
+      "classes": [
+        "Q4087517"
+      ],
+      "discogsId": null,
+      "decision": "out",
+      "basis": "no Discogs id — no release evidence",
+      "discogsCandidate": false
+    },
+    {
+      "code": "BF",
+      "wikidataId": "Q131843974",
+      "name": "Aboudou Dabo Dabs",
+      "classes": [
+        "Q183945"
+      ],
+      "discogsId": null,
+      "decision": "out",
+      "basis": "no Discogs id — no release evidence",
       "discogsCandidate": false
     }
   ]

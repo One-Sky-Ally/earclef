@@ -49,7 +49,7 @@ import {
   judgeCandidate,
   titleKeys,
 } from './lib/dedup-rule.mjs'
-import { COUNTRIES } from './lib/gap-fill-countries.mjs'
+import { COUNTRIES, filedAfterNameEnded } from './lib/gap-fill-countries.mjs'
 import {
   artistRecord,
   plantSliceRows,
@@ -568,6 +568,7 @@ async function main() {
     let unfetchedSkipped = 0
     let countryMismatch = 0
     let noCountry = 0
+    let filedAfterRename = 0
     for (const release of state.releases) {
       const stored = state.credits[release.id]
       // Pre-guard checkpoints (LA/PY) stored bare credit arrays; those
@@ -627,6 +628,11 @@ async function main() {
           countryMismatch++
           continue
         }
+        // A historical name used after it ended is a filing error.
+        if (filedAfterNameEnded(config, recordCountry, release.year)) {
+          filedAfterRename++
+          continue
+        }
       }
       // Provenance fix-forward (owner, Aug 26 2026): when the record's
       // own country string is an approved HISTORICAL entity (config
@@ -666,14 +672,14 @@ async function main() {
         candidates.set(key, entry)
       }
     }
-    state.guard = { countryMismatch, noCountry, unfetchedSkipped }
+    state.guard = { countryMismatch, noCountry, unfetchedSkipped, filedAfterRename }
     console.log(
       `  credits resolved for ${state.releases.length - fallbackReleases}/${state.releases.length} releases` +
         ` (${fallbackReleases} on display-string fallback)`,
     )
     console.log(
       `  record guard: ${countryMismatch} country-mismatch, ${noCountry} no-country,` +
-        ` ${unfetchedSkipped} unfetched-skipped`,
+        ` ${unfetchedSkipped} unfetched-skipped, ${filedAfterRename} filed under a name that had ended`,
     )
     let foreignByOrigin = 0
     const ownerRuled = []

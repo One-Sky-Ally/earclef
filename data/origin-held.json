@@ -34555,6 +34555,798 @@
     "discogsArtistId": 5896619,
     "wikidataId": null
    }
+  },
+  {
+   "caseKey": "BJ|dg|3435020",
+   "country": "BJ",
+   "name": "Germaine Jourias",
+   "discogsArtistId": 3435020,
+   "reason": "foreign-catalog-unruled",
+   "ruledOn": "2026-12-02",
+   "heldOn": "2026-12-04",
+   "evidence": {
+    "source": "data/gapfill-crosswalk-local-report.json",
+    "method": "Local MusicBrainz dump: artist-links (MB url relation to discogs.com/artist/{id}) → linked MB artists → MB country (resolved from city areas too) vs pool country; begin area walked to its country. ID-level evidence only; no name matching anywhere.",
+    "musicbrainz": [
+     {
+      "mbid": "4d3485a2-12b0-4f04-b7d0-44474cdaff0f",
+      "mbName": "Germaine Jourias",
+      "mbArea": "Togo",
+      "mbAreaCountry": "TG",
+      "mbBeginArea": null,
+      "mbBeginAreaCountry": null,
+      "mbDisambiguation": ""
+     }
+    ]
+   },
+   "edgeNeeded": "performed or based in the pool country",
+   "movedRecord": {
+    "name": "Germaine Jourias",
+    "source": "discogs",
+    "firstYear": 1971,
+    "lastYear": 1971,
+    "styles": [
+     "African",
+     "Soul",
+     "Bolero"
+    ],
+    "releaseCount": 6,
+    "discogsArtistId": 3435020,
+    "wikidataId": null,
+    "aliases": [
+     "Germaine Jourias De Lome 'Togo'",
+     "Germaine Jourias De Lomé - Togo"
+    ],
+    "pressedAs": [
+     "Dahomey"
+    ]
+   }
+  },
+  {
+   "caseKey": "BJ|dg|2501635",
+   "country": "BJ",
+   "name": "L'Harmonie Voltaique",
+   "discogsArtistId": 2501635,
+   "reason": "foreign-catalog-unruled",
+   "ruledOn": "2026-12-02",
+   "heldOn": "2026-12-04",
+   "evidence": {
+    "source": "data/gapfill-crosswalk-local-report.json",
+    "method": "Local MusicBrainz dump: artist-links (MB url relation to discogs.com/artist/{id}) → linked MB artists → MB country (resolved from city areas too) vs pool country; begin area walked to its country. ID-level evidence only; no name matching anywhere.",
+    "musicbrainz": [
+     {
+      "mbid": "624c12e1-6d62-4061-8982-a5312769f21a",
+      "mbName": "L'Harmonie Voltaïque",
+      "mbArea": "Burkina Faso",
+      "mbAreaCountry": "BF",
+      "mbBeginArea": "Ouagadougou",
+      "mbBeginAreaCountry": "Burkina Faso",
+      "mbDisambiguation": ""
+     }
+    ]
+   },
+   "edgeNeeded": "performed or based in the pool country",
+   "movedRecord": {
+    "name": "L'Harmonie Voltaique",
+    "source": "discogs",
+    "firstYear": null,
+    "lastYear": null,
+    "styles": [
+     "African",
+     "Folk, World, & Country"
+    ],
+    "releaseCount": 1,
+    "discogsArtistId": 2501635,
+    "wikidataId": null,
+    "aliases": [
+     "L'Orchestre Harmonie Voltaique"
+    ],
+    "pressedAs": [
+     "Dahomey"
+    ]
+   }
+  },
+  {
+   "caseKey": "BJ|dg|5426007",
+   "country": "BJ",
+   "name": "Orchestre Daho-Melo",
+   "discogsArtistId": 5426007,
+   "reason": "foreign-catalog-unruled",
+   "ruledOn": "2026-12-02",
+   "heldOn": "2026-12-04",
+   "evidence": {
+    "source": "data/gapfill-crosswalk-local-report.json",
+    "method": "Local MusicBrainz dump: artist-links (MB url relation to discogs.com/artist/{id}) → linked MB artists → MB country (resolved from city areas too) vs pool country; begin area walked to its country. ID-level evidence only; no name matching anywhere.",
+    "musicbrainz": [
+     {
+      "mbid": "7423bf86-a87c-4066-9897-182cff100eb0",
+      "mbName": "Orchestre Daho-Mélo",
+      "mbArea": "Ghana",
+      "mbAreaCountry": "GH",
+      "mbBeginArea": null,
+      "mbBeginAreaCountry": null,
+      "mbDisambiguation": ""
+     }
+    ]
+   },
+   "edgeNeeded": "performed or based in the pool country",
+   "movedRecord": {
+    "name": "Orchestre Daho-Melo",
+    "source": "discogs",
+    "firstYear": 1965,
+    "lastYear": 1965,
+    "styles": [
+     "African",
+     "Rumba",
+     "Afro-Cuban"
+    ],
+    "releaseCount": 3,
+    "discogsArtistId": 5426007,
+    "wikidataId": null,
+    "pressedAs": [
+     "Dahomey"
+    ]
+   }
+  },
+  {
+   "caseKey": "BF|dg|2165062",
+   "country": "BF",
+   "name": "El Rego",
+   "discogsArtistId": 2165062,
+   "reason": "foreign-catalog-unruled",
+   "ruledOn": "2026-12-02",
+   "heldOn": "2026-12-04",
+   "evidence": {
+    "source": "data/gapfill-crosswalk-local-report.json",
+    "method": "Local MusicBrainz dump: artist-links (MB url relation to discogs.com/artist/{id}) → linked MB artists → MB country (resolved from city areas too) vs pool country; begin area walked to its country. ID-level evidence only; no name matching anywhere.",
+    "musicbrainz": [
+     {
+      "mbid": "a5f7a28a-ac92-4b0f-a64d-2c5429c32e85",
+      "mbName": "El Rego",
+      "mbArea": "Benin",
+      "mbAreaCountry": "BJ",
+      "mbBeginArea": "Porto-Novo",
+      "mbBeginAreaCountry": "Benin",
+      "mbDisambiguation": ""
+     }
+    ]
+   },
+   "edgeNeeded": "performed or based in the pool country",
+   "movedRecord": {
+    "name": "El Rego",
+    "source": "discogs",
+    "firstYear": null,
+    "lastYear": null,
+    "styles": [
+     "African",
+     "Folk, World, & Country"
+    ],
+    "releaseCount": 1,
+    "discogsArtistId": 2165062,
+    "wikidataId": null,
+    "aliases": [
+     "L'Orchestre Du Seigneur El Rego de Cotonou"
+    ],
+    "pressedAs": [
+     "Upper Volta"
+    ]
+   }
+  },
+  {
+   "caseKey": "BJ|dg|4309888",
+   "country": "BJ",
+   "name": "Age Vodu Band",
+   "discogsArtistId": 4309888,
+   "reason": "hand-checked-foreign",
+   "ruledOn": "2026-12-04",
+   "heldOn": "2026-12-04",
+   "evidence": {
+    "source": "hand-check",
+    "finding": "Togolese band (Discogs profile “Togolese band”); Ewe titles; four more singles filed under Ghana. The Dahomey singles are Palais du Disque pressings. Hand-check Dec 4 2026."
+   },
+   "edgeNeeded": "performed or based in the pool country",
+   "movedRecord": {
+    "name": "Age Vodu Band",
+    "source": "discogs",
+    "firstYear": 1972,
+    "lastYear": 1972,
+    "styles": [
+     "African",
+     "Folk, World, & Country"
+    ],
+    "releaseCount": 2,
+    "discogsArtistId": 4309888,
+    "wikidataId": null,
+    "pressedAs": [
+     "Dahomey"
+    ]
+   }
+  },
+  {
+   "caseKey": "BJ|dg|1393957",
+   "country": "BJ",
+   "name": "Orchestre Masano",
+   "discogsArtistId": 1393957,
+   "reason": "hand-checked-foreign",
+   "ruledOn": "2026-12-04",
+   "heldOn": "2026-12-04",
+   "evidence": {
+    "source": "hand-check",
+    "finding": "Congo-Brazzaville band (credited “Orchestre Masano De Brazzaville”, LP recorded at I.A.D. Studio, Brazzaville); the Cotonou single is a local issue of a track on their 1977 Pathé LP. Hand-check Dec 4 2026."
+   },
+   "edgeNeeded": "performed or based in the pool country",
+   "movedRecord": {
+    "name": "Orchestre Masano",
+    "source": "discogs",
+    "firstYear": null,
+    "lastYear": null,
+    "styles": [
+     "African",
+     "Rumba",
+     "Latin"
+    ],
+    "releaseCount": 1,
+    "discogsArtistId": 1393957,
+    "wikidataId": null,
+    "aliases": [
+     "Orchestre Masano De Brazzaville"
+    ],
+    "pressedAs": [
+     "Dahomey"
+    ]
+   }
+  },
+  {
+   "caseKey": "BJ|dg|1864945",
+   "country": "BJ",
+   "name": "Amédée Pierre",
+   "discogsArtistId": 1864945,
+   "reason": "hand-checked-foreign",
+   "ruledOn": "2026-12-04",
+   "heldOn": "2026-12-04",
+   "evidence": {
+    "source": "hand-check",
+    "finding": "Ivorian singer (Discogs profile “Musician from Ivory Coast (1937-2011)”; fr.wikipedia: born in Tabou); 47 Ivorian releases, the Dahomey records are Satel pressings. Hand-check Dec 4 2026."
+   },
+   "edgeNeeded": "performed or based in the pool country",
+   "movedRecord": {
+    "name": "Amédée Pierre",
+    "source": "discogs",
+    "firstYear": null,
+    "lastYear": null,
+    "styles": [
+     "African",
+     "Folk, World, & Country",
+     "Soukous"
+    ],
+    "releaseCount": 5,
+    "discogsArtistId": 1864945,
+    "wikidataId": null,
+    "aliases": [
+     "Amede Pierre"
+    ],
+    "pressedAs": [
+     "Dahomey"
+    ]
+   }
+  },
+  {
+   "caseKey": "BJ|dg|3926271",
+   "country": "BJ",
+   "name": "Audio Rama Orchestra",
+   "discogsArtistId": 3926271,
+   "reason": "hand-checked-foreign",
+   "ruledOn": "2026-12-04",
+   "heldOn": "2026-12-04",
+   "evidence": {
+    "source": "hand-check",
+    "finding": "Abidjan band: 45 Ivorian releases, several recorded at JBZ Recording Studio, Abidjan; the one Dahomey single is on a label otherwise filed under Ivory Coast. Hand-check Dec 4 2026."
+   },
+   "edgeNeeded": "performed or based in the pool country",
+   "movedRecord": {
+    "name": "Audio Rama Orchestra",
+    "source": "discogs",
+    "firstYear": null,
+    "lastYear": null,
+    "styles": [
+     "African",
+     "Folk, World, & Country"
+    ],
+    "releaseCount": 1,
+    "discogsArtistId": 3926271,
+    "wikidataId": null,
+    "aliases": [
+     "Orchestre Audio Rama"
+    ],
+    "pressedAs": [
+     "Dahomey"
+    ]
+   }
+  },
+  {
+   "caseKey": "BJ|dg|1864946",
+   "country": "BJ",
+   "name": "L'Ivoiro Star",
+   "discogsArtistId": 1864946,
+   "reason": "hand-checked-foreign",
+   "ruledOn": "2026-12-04",
+   "heldOn": "2026-12-04",
+   "evidence": {
+    "source": "hand-check",
+    "finding": "Amédée Pierre's Abidjan band (Discogs variant “Ivoiro Star D'Abidjan”; Music in Africa: Côte d'Ivoire's most popular orchestra c. 1965); the Dahomey record is a Satel pressing. Hand-check Dec 4 2026."
+   },
+   "edgeNeeded": "performed or based in the pool country",
+   "movedRecord": {
+    "name": "L'Ivoiro Star",
+    "source": "discogs",
+    "firstYear": null,
+    "lastYear": null,
+    "styles": [
+     "African",
+     "Folk, World, & Country"
+    ],
+    "releaseCount": 1,
+    "discogsArtistId": 1864946,
+    "wikidataId": null,
+    "aliases": [
+     "L'Orchestre Ivoir-o-star"
+    ],
+    "pressedAs": [
+     "Dahomey"
+    ]
+   }
+  },
+  {
+   "caseKey": "BJ|dg|5429606",
+   "country": "BJ",
+   "name": "Les Black-Men Du Togo",
+   "discogsArtistId": 5429606,
+   "reason": "hand-checked-foreign",
+   "ruledOn": "2026-12-04",
+   "heldOn": "2026-12-04",
+   "evidence": {
+    "source": "hand-check",
+    "finding": "Togolese band by name, with the A-side “Jeune Togolais”; its one record is on Albarika Store, which also issued Togolese and Congolese acts. Nothing links it to Benin. Hand-check Dec 4 2026."
+   },
+   "edgeNeeded": "performed or based in the pool country",
+   "movedRecord": {
+    "name": "Les Black-Men Du Togo",
+    "source": "discogs",
+    "firstYear": null,
+    "lastYear": null,
+    "styles": [
+     "Pachanga",
+     "Highlife",
+     "Latin"
+    ],
+    "releaseCount": 1,
+    "discogsArtistId": 5429606,
+    "wikidataId": null,
+    "pressedAs": [
+     "Dahomey"
+    ]
+   }
+  },
+  {
+   "caseKey": "BJ|dg|9523225",
+   "country": "BJ",
+   "name": "Mbondy Kollo Sadrack",
+   "discogsArtistId": 9523225,
+   "reason": "hand-checked-foreign",
+   "ruledOn": "2026-12-04",
+   "heldOn": "2026-12-04",
+   "evidence": {
+    "source": "hand-check",
+    "finding": "Cameroonian makossa percussionist (camer.be); singles on the Cameroonian label Editions Jicco; the Satel single is one of a run of Central African licences. Hand-check Dec 4 2026."
+   },
+   "edgeNeeded": "performed or based in the pool country",
+   "movedRecord": {
+    "name": "Mbondy Kollo Sadrack",
+    "source": "discogs",
+    "firstYear": null,
+    "lastYear": null,
+    "styles": [
+     "African",
+     "Folk, World, & Country"
+    ],
+    "releaseCount": 1,
+    "discogsArtistId": 9523225,
+    "wikidataId": null,
+    "pressedAs": [
+     "Dahomey"
+    ]
+   }
+  },
+  {
+   "caseKey": "BJ|dg|5116245",
+   "country": "BJ",
+   "name": "Orchestre Les Kolo Kolo",
+   "discogsArtistId": 5116245,
+   "reason": "hand-checked-foreign",
+   "ruledOn": "2026-12-04",
+   "heldOn": "2026-12-04",
+   "evidence": {
+    "source": "hand-check",
+    "finding": "Led by the Cameroonian percussionist Mbondy Kollo Sadrack (“Mbondy Kollo Sadrack Et Son Orchestre Los Kolo-Kolo”); other singles on the Cameroonian labels Disques Cousin and Editions Jicco, filed under Cameroon. Hand-check Dec 4 2026."
+   },
+   "edgeNeeded": "performed or based in the pool country",
+   "movedRecord": {
+    "name": "Orchestre Les Kolo Kolo",
+    "source": "discogs",
+    "firstYear": null,
+    "lastYear": null,
+    "styles": [
+     "African",
+     "Folk, World, & Country"
+    ],
+    "releaseCount": 2,
+    "discogsArtistId": 5116245,
+    "wikidataId": null,
+    "aliases": [
+     "Los Kolo Kolo",
+     "Orchestre Los Kolo-Kolo"
+    ],
+    "pressedAs": [
+     "Dahomey"
+    ]
+   }
+  },
+  {
+   "caseKey": "BJ|dg|6067340",
+   "country": "BJ",
+   "name": "Michel Ondong",
+   "discogsArtistId": 6067340,
+   "reason": "hand-checked-foreign",
+   "ruledOn": "2026-12-04",
+   "heldOn": "2026-12-04",
+   "evidence": {
+    "source": "hand-check",
+    "finding": "Libreville musician (Les Supers Stars De Libreville, Orchestre Massako; singles recorded at Radio Television Gabonaise); the Satel single is a Gabonese licence. Hand-check Dec 4 2026."
+   },
+   "edgeNeeded": "performed or based in the pool country",
+   "movedRecord": {
+    "name": "Michel Ondong",
+    "source": "discogs",
+    "firstYear": null,
+    "lastYear": null,
+    "styles": [
+     "African",
+     "Soukous",
+     "Folk, World, & Country"
+    ],
+    "releaseCount": 1,
+    "discogsArtistId": 6067340,
+    "wikidataId": null,
+    "aliases": [
+     "Ondong Micael",
+     "Ondong Michel Dit Kryss"
+    ],
+    "pressedAs": [
+     "Dahomey"
+    ]
+   }
+  },
+  {
+   "caseKey": "BJ|dg|3444536",
+   "country": "BJ",
+   "name": "Orchestre Melo-Togo",
+   "discogsArtistId": 3444536,
+   "reason": "hand-checked-foreign",
+   "ruledOn": "2026-12-04",
+   "heldOn": "2026-12-04",
+   "evidence": {
+    "source": "hand-check",
+    "finding": "Togolese band (Music in Africa; Discogs variant “Melo-Togo Dance Band - Lome”; six Ghana Philips releases); the Dahomey record is on its own Melo Togo label. Hand-check Dec 4 2026."
+   },
+   "edgeNeeded": "performed or based in the pool country",
+   "movedRecord": {
+    "name": "Orchestre Melo-Togo",
+    "source": "discogs",
+    "firstYear": null,
+    "lastYear": null,
+    "styles": [
+     "Highlife",
+     "Folk, World, & Country"
+    ],
+    "releaseCount": 1,
+    "discogsArtistId": 3444536,
+    "wikidataId": null,
+    "pressedAs": [
+     "Dahomey"
+    ],
+    "aliases": [
+     "Melo-Togo Dance Band - Lome"
+    ]
+   }
+  },
+  {
+   "caseKey": "BJ|dg|9523039",
+   "country": "BJ",
+   "name": "Orchestre Mushamba de Brazzaville",
+   "discogsArtistId": 9523039,
+   "reason": "hand-checked-foreign",
+   "ruledOn": "2026-12-04",
+   "heldOn": "2026-12-04",
+   "evidence": {
+    "source": "hand-check",
+    "finding": "Congo-Brazzaville band by name; its Satel single sits among Libreville and Cameroonian licences and was also issued in Paris. Nothing ties it to Benin. Hand-check Dec 4 2026."
+   },
+   "edgeNeeded": "performed or based in the pool country",
+   "movedRecord": {
+    "name": "Orchestre Mushamba de Brazzaville",
+    "source": "discogs",
+    "firstYear": null,
+    "lastYear": null,
+    "styles": [
+     "African",
+     "Folk, World, & Country"
+    ],
+    "releaseCount": 1,
+    "discogsArtistId": 9523039,
+    "wikidataId": null,
+    "pressedAs": [
+     "Dahomey"
+    ]
+   }
+  },
+  {
+   "caseKey": "BJ|dg|13313673",
+   "country": "BJ",
+   "name": "Oxygen",
+   "discogsArtistId": 13313673,
+   "reason": "hand-checked-foreign",
+   "ruledOn": "2026-12-04",
+   "heldOn": "2026-12-04",
+   "evidence": {
+    "source": "hand-check",
+    "finding": "Danish group: a cassette on the Danish label Foreningen For Musik & Lys, whose BMC series is filed under Denmark 1977–80; the Dahomey filing is a Discogs mis-click. Hand-check Dec 4 2026."
+   },
+   "edgeNeeded": "performed or based in the pool country",
+   "movedRecord": {
+    "name": "Oxygen",
+    "source": "discogs",
+    "firstYear": null,
+    "lastYear": null,
+    "styles": [
+     "Folk, World, & Country"
+    ],
+    "releaseCount": 1,
+    "discogsArtistId": 13313673,
+    "wikidataId": null,
+    "pressedAs": [
+     "Dahomey"
+    ]
+   }
+  },
+  {
+   "caseKey": "BF|dg|3138105",
+   "country": "BF",
+   "name": "Sonora Gentil",
+   "discogsArtistId": 3138105,
+   "reason": "hand-checked-foreign",
+   "ruledOn": "2026-12-04",
+   "heldOn": "2026-12-04",
+   "evidence": {
+    "source": "hand-check",
+    "finding": "Lagos-based Nigerian musician with Tabansi Stars International (African Music Library); his records are on Lagos labels. “Yaounde” is in the Nigerian/Cameroonian Music Hall series, not the Bobo-Dioulasso one. Hand-check Dec 4 2026."
+   },
+   "edgeNeeded": "performed or based in the pool country",
+   "movedRecord": {
+    "name": "Sonora Gentil",
+    "source": "discogs",
+    "firstYear": null,
+    "lastYear": null,
+    "styles": [
+     "African",
+     "Folk, World, & Country"
+    ],
+    "releaseCount": 1,
+    "discogsArtistId": 3138105,
+    "wikidataId": null,
+    "aliases": [
+     "Maitre Sonora Gentil"
+    ],
+    "pressedAs": [
+     "Upper Volta"
+    ]
+   }
+  },
+  {
+   "caseKey": "BF|dg|4378703",
+   "country": "BF",
+   "name": "The Joy Continental Orchestra",
+   "discogsArtistId": 4378703,
+   "reason": "hand-checked-foreign",
+   "ruledOn": "2026-12-04",
+   "heldOn": "2026-12-04",
+   "evidence": {
+    "source": "hand-check",
+    "finding": "Sonora Gentil's Nigerian band (Decca West Africa, Bogun Records); “Happy Festac” is filed under Ivory Coast; no tie to Upper Volta. Hand-check Dec 4 2026."
+   },
+   "edgeNeeded": "performed or based in the pool country",
+   "movedRecord": {
+    "name": "The Joy Continental Orchestra",
+    "source": "discogs",
+    "firstYear": null,
+    "lastYear": null,
+    "styles": [
+     "African",
+     "Folk, World, & Country"
+    ],
+    "releaseCount": 1,
+    "discogsArtistId": 4378703,
+    "wikidataId": null,
+    "aliases": [
+     "L'Orch. Joie Continentale"
+    ],
+    "pressedAs": [
+     "Upper Volta"
+    ]
+   }
+  },
+  {
+   "caseKey": "BJ|dg|5033430",
+   "country": "BJ",
+   "name": "Le Duo Emmanuel Assakpo - John Manyo",
+   "discogsArtistId": 5033430,
+   "reason": "hand-checked-foreign",
+   "ruledOn": "2026-12-04",
+   "heldOn": "2026-12-04",
+   "evidence": {
+    "source": "hand-check",
+    "finding": "Members of Les As du Bénin, a Lomé band (“Orchestre Les 'As' Du Benin - Lomé (Togo)”), which backs both their records; the Dahomey single is on Satel's Disques Tropiques, which also issued licensed foreign bands. Hand-check Dec 4 2026."
+   },
+   "edgeNeeded": "performed or based in the pool country",
+   "movedRecord": {
+    "name": "Le Duo Emmanuel Assakpo - John Manyo",
+    "source": "discogs",
+    "firstYear": null,
+    "lastYear": null,
+    "styles": [
+     "Highlife",
+     "Rumba",
+     "Latin"
+    ],
+    "releaseCount": 1,
+    "discogsArtistId": 5033430,
+    "wikidataId": null,
+    "aliases": [
+     "Le Duo John Manyo - Emmanuel Assakpo",
+     "Le Duo Emmanuel Assakpo et John Manyo"
+    ],
+    "pressedAs": [
+     "Dahomey"
+    ]
+   }
+  },
+  {
+   "caseKey": "BJ|dg|5054456",
+   "country": "BJ",
+   "name": "Les Negro Styl's",
+   "discogsArtistId": 5054456,
+   "reason": "hand-checked-foreign",
+   "ruledOn": "2026-12-04",
+   "heldOn": "2026-12-04",
+   "evidence": {
+    "source": "hand-check",
+    "finding": "Douala makossa band: the Dahomey single itself credits “Orchestre Negro Styl De Douala”, and its B-side also appears on a Cameroonian single with Nelle Eyoum; 11 Cameroonian releases. Hand-check Dec 4 2026."
+   },
+   "edgeNeeded": "performed or based in the pool country",
+   "movedRecord": {
+    "name": "Les Negro Styl's",
+    "source": "discogs",
+    "firstYear": null,
+    "lastYear": null,
+    "styles": [
+     "African",
+     "Folk, World, & Country"
+    ],
+    "releaseCount": 1,
+    "discogsArtistId": 5054456,
+    "wikidataId": null,
+    "aliases": [
+     "L'Orchestre Negro-Styl",
+     "Orchestre Negro Styl",
+     "Les Negro Styl",
+     "Orchestre Negro Styl De Douala"
+    ],
+    "pressedAs": [
+     "Dahomey"
+    ]
+   }
+  },
+  {
+   "caseKey": "BF|dg|1727919",
+   "country": "BF",
+   "name": "Marcel Bokali",
+   "discogsArtistId": 1727919,
+   "reason": "hand-checked-foreign",
+   "ruledOn": "2026-12-04",
+   "heldOn": "2026-12-04",
+   "evidence": {
+    "source": "hand-check",
+    "finding": "His LP was recorded at Otodi Studio, Lomé, arranged by Les As du Bénin (Lomé); the “Upper Volta” single (Music Hall MH 2) belongs to the label's Abidjan series of Nigerian, Cameroonian and Togolese acts, not its Bobo-Dioulasso MH 00x series. Hand-check Dec 4 2026."
+   },
+   "edgeNeeded": "performed or based in the pool country",
+   "movedRecord": {
+    "name": "Marcel Bokali",
+    "source": "discogs",
+    "firstYear": 1977,
+    "lastYear": 1977,
+    "styles": [
+     "African",
+     "Soukous",
+     "Folk, World, & Country"
+    ],
+    "releaseCount": 1,
+    "discogsArtistId": 1727919,
+    "wikidataId": null,
+    "pressedAs": [
+     "Upper Volta"
+    ]
+   }
+  },
+  {
+   "caseKey": "BF|dg|5940617",
+   "country": "BF",
+   "name": "Nzie Moise",
+   "discogsArtistId": 5940617,
+   "reason": "hand-checked-foreign",
+   "ruledOn": "2026-12-04",
+   "heldOn": "2026-12-04",
+   "evidence": {
+    "source": "hand-check",
+    "finding": "Only record is Music Hall MH 2 with Marcel Bokali, from the label's Abidjan series (MH 1–8: Nigerian, Cameroonian and Togolese acts), filed under Upper Volta by mistake; nothing ties the artist to Upper Volta. Hand-check Dec 4 2026."
+   },
+   "edgeNeeded": "performed or based in the pool country",
+   "movedRecord": {
+    "name": "Nzie Moise",
+    "source": "discogs",
+    "firstYear": 1977,
+    "lastYear": 1977,
+    "styles": [
+     "African",
+     "Soukous",
+     "Folk, World, & Country"
+    ],
+    "releaseCount": 1,
+    "discogsArtistId": 5940617,
+    "wikidataId": null,
+    "pressedAs": [
+     "Upper Volta"
+    ]
+   }
+  },
+  {
+   "caseKey": "BF|dg|12548315",
+   "country": "BF",
+   "name": "Freres Bonzi",
+   "discogsArtistId": 12548315,
+   "reason": "hand-checked-foreign",
+   "ruledOn": "2026-12-04",
+   "heldOn": "2026-12-04",
+   "evidence": {
+    "source": "hand-check",
+    "finding": "Only record is Music Hall MH 2 with Marcel Bokali, from the label's Abidjan series (MH 1–8: Nigerian, Cameroonian and Togolese acts), filed under Upper Volta by mistake; nothing ties the artist to Upper Volta. Hand-check Dec 4 2026."
+   },
+   "edgeNeeded": "performed or based in the pool country",
+   "movedRecord": {
+    "name": "Freres Bonzi",
+    "source": "discogs",
+    "firstYear": 1977,
+    "lastYear": 1977,
+    "styles": [
+     "African",
+     "Soukous",
+     "Folk, World, & Country"
+    ],
+    "releaseCount": 1,
+    "discogsArtistId": 12548315,
+    "wikidataId": null,
+    "pressedAs": [
+     "Upper Volta"
+    ]
+   }
   }
  ],
  "released": [

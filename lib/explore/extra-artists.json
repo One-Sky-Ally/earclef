@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-10",
+  "generatedAt": "2026-12-04",
   "countries": {
     "LA": [
       {
@@ -31117,6 +31117,142 @@
     ],
     "BF": [
       {
+        "name": "Orchestre Dafra Star De Bobo-Dioulasso",
+        "source": "discogs",
+        "firstYear": 1976,
+        "lastYear": 1977,
+        "styles": [
+          "African",
+          "Funk / Soul",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 9,
+        "discogsArtistId": 4158688,
+        "wikidataId": null,
+        "aliases": [
+          "L'Authentique Orchestre Dafra Star De Bobo-Dioulasso (Haute-Volta)",
+          "L'International Authentique Dafra Star de Bobo-Dioulasso - Haute-Volta",
+          "L'Orchestre Dafra Star",
+          "L'Authentique Dafra Star De Bobo Dioulasso"
+        ],
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
+        "name": "Sandwidi Pierre",
+        "source": "discogs",
+        "firstYear": 1975,
+        "lastYear": 1984,
+        "styles": [
+          "African",
+          "Reggae",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 9,
+        "discogsArtistId": 1604266,
+        "wikidataId": null,
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
+        "name": "Le Larle-Naaba Et Sa Troupe Folklorique",
+        "source": "discogs",
+        "firstYear": 1975,
+        "lastYear": 1977,
+        "styles": [
+          "Folk, World, & Country",
+          "African"
+        ],
+        "releaseCount": 6,
+        "discogsArtistId": 3906123,
+        "wikidataId": null,
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
+        "name": "Afro Soul System",
+        "source": "discogs",
+        "firstYear": 1976,
+        "lastYear": 1978,
+        "styles": [
+          "African",
+          "Rock",
+          "Funk / Soul"
+        ],
+        "releaseCount": 5,
+        "discogsArtistId": 2501674,
+        "wikidataId": null,
+        "aliases": [
+          "L'Orchestre Afro Soul System",
+          "Orchestre Afro Soul System",
+          "Orchestre Afro Soul",
+          "Orchestre Afro-Soul System de Ouagadougou"
+        ],
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
+        "name": "Cissé Abdoulaye",
+        "source": "discogs",
+        "firstYear": 1975,
+        "lastYear": 1975,
+        "styles": [
+          "African",
+          "Funk / Soul",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 4,
+        "discogsArtistId": 2501664,
+        "wikidataId": null,
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
+        "name": "Echo Del Africa",
+        "source": "discogs",
+        "firstYear": 1975,
+        "lastYear": 1975,
+        "styles": [
+          "African",
+          "Folk, World, & Country",
+          "Rumba"
+        ],
+        "releaseCount": 4,
+        "discogsArtistId": 3413426,
+        "wikidataId": null,
+        "aliases": [
+          "Echo-Del-Africa Bobo-Dioulasso (R.H.V.)"
+        ],
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
+        "name": "Maurice Sempore",
+        "source": "discogs",
+        "firstYear": 1975,
+        "lastYear": 1975,
+        "styles": [
+          "African",
+          "Afrobeat",
+          "Latin"
+        ],
+        "releaseCount": 3,
+        "discogsArtistId": 2780256,
+        "wikidataId": null,
+        "aliases": [
+          "Orchestre Rourougou Band de Sempore Maurice"
+        ],
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
         "name": "Amity Meria",
         "source": "discogs",
         "firstYear": 1981,
@@ -31144,6 +31280,21 @@
         "wikidataId": null
       },
       {
+        "name": "Georges Ouedraogo",
+        "source": "discogs",
+        "firstYear": 1962,
+        "lastYear": 1962,
+        "styles": [
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 1094693,
+        "wikidataId": "Q116638738",
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
         "name": "Ibrahim Keita",
         "source": "discogs",
         "firstYear": 2011,
@@ -31155,6 +31306,79 @@
         "releaseCount": 2,
         "discogsArtistId": 6929684,
         "wikidataId": null
+      },
+      {
+        "name": "Jean-Bernard Samboue",
+        "source": "discogs",
+        "firstYear": 1977,
+        "lastYear": 1977,
+        "styles": [
+          "African",
+          "Folk, World, & Country",
+          "Pop"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 3413425,
+        "wikidataId": null,
+        "aliases": [
+          "Le Professeur Jean Bernard Samboué"
+        ],
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
+        "name": "Joseph Salambere",
+        "source": "discogs",
+        "firstYear": 1975,
+        "lastYear": 1975,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 2840704,
+        "wikidataId": null,
+        "aliases": [
+          "Salambere Joseph Dit Salambo",
+          "Salambere Joseph dit Salambo"
+        ],
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
+        "name": "Kabore Oger",
+        "source": "discogs",
+        "firstYear": 1975,
+        "lastYear": 1975,
+        "styles": [
+          "African",
+          "Rock",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 2161446,
+        "wikidataId": null,
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
+        "name": "Monzing Teng Pagba",
+        "source": "discogs",
+        "firstYear": 1977,
+        "lastYear": 1977,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 5465230,
+        "wikidataId": null,
+        "pressedAs": [
+          "Upper Volta"
+        ]
       },
       {
         "name": "Nankama",
@@ -31170,6 +31394,44 @@
         "wikidataId": null
       },
       {
+        "name": "Orchestre Du Peuple Melodie Volta",
+        "source": "discogs",
+        "firstYear": 1976,
+        "lastYear": 1977,
+        "styles": [
+          "African",
+          "Folk, World, & Country",
+          "Afrobeat"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 1544465,
+        "wikidataId": null,
+        "aliases": [
+          "L'Orchestre Du Peuple Melodie Volta",
+          "Les Almamy Du Melodie Volta"
+        ],
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
+        "name": "Pivo Et Bougsaguilga",
+        "source": "discogs",
+        "firstYear": 1976,
+        "lastYear": 1976,
+        "styles": [
+          "African",
+          "Griot",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 7249011,
+        "wikidataId": null,
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
         "name": "Sami Rama",
         "source": "discogs",
         "firstYear": 1986,
@@ -31182,20 +31444,6 @@
         "releaseCount": 2,
         "discogsArtistId": 2296332,
         "wikidataId": "Q114731131"
-      },
-      {
-        "name": "Sandwidi Pierre",
-        "source": "discogs",
-        "firstYear": 1984,
-        "lastYear": 1984,
-        "styles": [
-          "African",
-          "Reggae",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 1604266,
-        "wikidataId": null
       },
       {
         "name": "3ème Régiment",
@@ -31223,6 +31471,23 @@
         "releaseCount": 1,
         "discogsArtistId": 7564860,
         "wikidataId": null
+      },
+      {
+        "name": "Ama Maïga",
+        "source": "discogs",
+        "firstYear": 1976,
+        "lastYear": 1976,
+        "styles": [
+          "African",
+          "Afrobeat",
+          "Funk"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 2383873,
+        "wikidataId": null,
+        "pressedAs": [
+          "Upper Volta"
+        ]
       },
       {
         "name": "Anol El Pemu",
@@ -31270,6 +31535,23 @@
         "wikidataId": "Q138793226"
       },
       {
+        "name": "Chorale Naaba-Sanom",
+        "source": "discogs",
+        "firstYear": 1977,
+        "lastYear": 1977,
+        "styles": [
+          "African",
+          "Gospel",
+          "Choral"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 4102334,
+        "wikidataId": null,
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
         "name": "Coalition Intègre du Burkina",
         "source": "discogs",
         "firstYear": 2006,
@@ -31307,16 +31589,21 @@
         "wikidataId": null
       },
       {
-        "name": "Georges Ouedraogo",
+        "name": "Gom Koudougou",
         "source": "discogs",
-        "firstYear": 1962,
-        "lastYear": 1962,
+        "firstYear": 1960,
+        "lastYear": 1960,
         "styles": [
-          "Folk, World, & Country"
+          "African",
+          "Field Recording",
+          "Non-Music"
         ],
         "releaseCount": 1,
-        "discogsArtistId": 1094693,
-        "wikidataId": "Q116638738"
+        "discogsArtistId": 4734816,
+        "wikidataId": null,
+        "pressedAs": [
+          "Upper Volta"
+        ]
       },
       {
         "name": "Hamidou Ouedraogo",
@@ -31414,6 +31701,22 @@
         "wikidataId": "Q87746010"
       },
       {
+        "name": "Meddah Francis",
+        "source": "discogs",
+        "firstYear": 1976,
+        "lastYear": 1976,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 10923592,
+        "wikidataId": null,
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
         "name": "Moussa Hema & Kaba-Kô",
         "source": "discogs",
         "firstYear": 2013,
@@ -31506,6 +31809,37 @@
         "releaseCount": 1,
         "discogsArtistId": 6825600,
         "wikidataId": null
+      },
+      {
+        "name": "Traore Ablo",
+        "source": "discogs",
+        "firstYear": 1977,
+        "lastYear": 1977,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 1544466,
+        "wikidataId": null,
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
+        "name": "Troupe Folklorique De Manega",
+        "source": "discogs",
+        "firstYear": 1976,
+        "lastYear": 1976,
+        "styles": [
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 4181642,
+        "wikidataId": null,
+        "pressedAs": [
+          "Upper Volta"
+        ]
       },
       {
         "name": "Adji",
@@ -32150,6 +32484,102 @@
         "wikidataId": "Q125244541"
       },
       {
+        "name": "Kaboré Mathias",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 4,
+        "discogsArtistId": 4143970,
+        "wikidataId": null,
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
+        "name": "Les Djins de Ouagadougou",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country",
+          "Pop"
+        ],
+        "releaseCount": 3,
+        "discogsArtistId": 3435003,
+        "wikidataId": null,
+        "aliases": [
+          "L'Orchestre Les Djins De Ouagadougou",
+          "Orchestre Les Djins",
+          "Orchestre Les Djins de Ouagadougou"
+        ],
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
+        "name": "Les Trésors Du Mogho",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 3,
+        "discogsArtistId": 5704827,
+        "wikidataId": null,
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
+        "name": "Les Vaudou Du Flamboyant",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "Afrobeat",
+          "African",
+          "Funk / Soul"
+        ],
+        "releaseCount": 3,
+        "discogsArtistId": 2224329,
+        "wikidataId": null,
+        "aliases": [
+          "Orch. Les Vaudou Du Flamboyant",
+          "Les Vaudous Du Flamboyant"
+        ],
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
+        "name": "Seydou Richard Traoré",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Funk / Soul",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 3,
+        "discogsArtistId": 2224328,
+        "wikidataId": null,
+        "aliases": [
+          "Traoré Seydou Richard",
+          "Traore Seydou Richard"
+        ],
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
         "name": "Aly Nikiess",
         "source": "discogs",
         "firstYear": null,
@@ -32161,6 +32591,110 @@
         "releaseCount": 2,
         "discogsArtistId": 13605823,
         "wikidataId": null
+      },
+      {
+        "name": "Dominique Sawadogo",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 3336815,
+        "wikidataId": null,
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
+        "name": "Guissou Armand Augustin",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "Folk",
+          "Latin",
+          "Funk / Soul"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 1176810,
+        "wikidataId": null,
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
+        "name": "Henri Tapsoba",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 4095628,
+        "wikidataId": null,
+        "aliases": [
+          "Tapsoba Henri"
+        ],
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
+        "name": "Orchestre Des Forces Armées Voltaïques",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Funk / Soul",
+          "Blues"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 5804775,
+        "wikidataId": null,
+        "aliases": [
+          "L'Orchestre Des F.A.V."
+        ],
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
+        "name": "Roger Tonde",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 5465240,
+        "wikidataId": null,
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
+        "name": "Barou Kante",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 1817294,
+        "wikidataId": null,
+        "pressedAs": [
+          "Upper Volta"
+        ]
       },
       {
         "name": "Clepto Gang",
@@ -32203,6 +32737,23 @@
         "wikidataId": null
       },
       {
+        "name": "Docteur Tonde Roger Et Les Djins de Ouagadougou",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Funk / Soul",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 7932059,
+        "wikidataId": null,
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
         "name": "Domboue Banfora",
         "source": "discogs",
         "firstYear": null,
@@ -32216,7 +32767,7 @@
         "wikidataId": null
       },
       {
-        "name": "Dominique Sawadogo",
+        "name": "Dominique Vallea",
         "source": "discogs",
         "firstYear": null,
         "lastYear": null,
@@ -32225,8 +32776,14 @@
           "Folk, World, & Country"
         ],
         "releaseCount": 1,
-        "discogsArtistId": 3336815,
-        "wikidataId": null
+        "discogsArtistId": 7566894,
+        "wikidataId": null,
+        "aliases": [
+          "Vallea Dominique"
+        ],
+        "pressedAs": [
+          "Upper Volta"
+        ]
       },
       {
         "name": "Doubassin Sanogo & Wapani",
@@ -32297,19 +32854,6 @@
         "wikidataId": null
       },
       {
-        "name": "Kaboré Mathias",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "African",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 4143970,
-        "wikidataId": null
-      },
-      {
         "name": "Kalm-Bangaa",
         "source": "discogs",
         "firstYear": null,
@@ -32363,6 +32907,41 @@
         "wikidataId": null
       },
       {
+        "name": "Kum Yamdaré",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 6041761,
+        "wikidataId": null,
+        "aliases": [
+          "Yamdaré"
+        ],
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
+        "name": "Le Larle Et Sa Troupe Folklorique",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 16628057,
+        "wikidataId": null,
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
         "name": "Les Freres Bamogo",
         "source": "discogs",
         "firstYear": null,
@@ -32375,6 +32954,25 @@
         "releaseCount": 1,
         "discogsArtistId": 13509649,
         "wikidataId": null
+      },
+      {
+        "name": "Les Messagers Du Promhotel",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 1817296,
+        "wikidataId": null,
+        "aliases": [
+          "L'Orchestre Les Messagers Du Promhotel"
+        ],
+        "pressedAs": [
+          "Upper Volta"
+        ]
       },
       {
         "name": "Lewis John Bicay",
@@ -32390,23 +32988,6 @@
         "wikidataId": null
       },
       {
-        "name": "Maurice Sempore",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "African",
-          "Afrobeat",
-          "Latin"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 2780256,
-        "wikidataId": null,
-        "aliases": [
-          "Orchestre Rourougou Band de Sempore Maurice"
-        ]
-      },
-      {
         "name": "Meltin",
         "source": "discogs",
         "firstYear": null,
@@ -32419,6 +33000,58 @@
         "releaseCount": 1,
         "discogsArtistId": 9722311,
         "wikidataId": null
+      },
+      {
+        "name": "Michel Dipama",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 4951149,
+        "wikidataId": null,
+        "aliases": [
+          "Dipama Michel"
+        ],
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
+        "name": "Nabollé John Oumar",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Disco",
+          "Funk / Soul"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 4882845,
+        "wikidataId": null,
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
+        "name": "Orchestre Les Prophètes Bourkimbi",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 3481537,
+        "wikidataId": null,
+        "pressedAs": [
+          "Upper Volta"
+        ]
       },
       {
         "name": "Ousséni Et Lassina Coulibaly",
@@ -32458,6 +33091,38 @@
         "releaseCount": 1,
         "discogsArtistId": 4530356,
         "wikidataId": null
+      },
+      {
+        "name": "Troupe Folklorique de Ouahigouya",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 7829913,
+        "wikidataId": null,
+        "pressedAs": [
+          "Upper Volta"
+        ]
+      },
+      {
+        "name": "Troupe Folklorique de Sabou",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 5345923,
+        "wikidataId": null,
+        "pressedAs": [
+          "Upper Volta"
+        ]
       },
       {
         "name": "Vitalo",
@@ -88721,14 +89386,14 @@
       {
         "name": "Yedenou Adjahoui & Son Groupe Folklorique D'Avrankou",
         "source": "discogs",
-        "firstYear": 1975,
+        "firstYear": 1969,
         "lastYear": 1988,
         "styles": [
           "African",
           "Folk, World, & Country",
           "Folk"
         ],
-        "releaseCount": 18,
+        "releaseCount": 27,
         "discogsArtistId": 1587264,
         "wikidataId": null,
         "aliases": [
@@ -88738,6 +89403,113 @@
           "Groupement Folklorique Yedenou Adjahoui Et Son Ensemble D'Avrankou Dahomey",
           "Groupement Folklorique Yedenou Adjahoui Et Son Ensemble - D'Avrankou Rep. Pop Du Benin",
           "Yedenou Adjahoui Et Son Ensemble D'Avrankou Dahomey"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Anatole Houndeffo Dit Allokpon Et Son Groupe",
+        "source": "discogs",
+        "firstYear": 1970,
+        "lastYear": 1970,
+        "styles": [
+          "Folk, World, & Country",
+          "African"
+        ],
+        "releaseCount": 21,
+        "discogsArtistId": 5746802,
+        "wikidataId": null,
+        "aliases": [
+          "Houndeffo Anatole Dit Alokpon Et Son Groupe Tchinkoumé De Ouesse Savalou",
+          "Houndefo Anatole \"Alokpon\" Et Son Group De Tchincounme",
+          "Alokpon De Savalou Dahomey",
+          "Anatole Houdeffo Dit Allokpon Et Son Groupe",
+          "Alokpon",
+          "Houndeffo Anatole (Dit Alokpon) Et Son Groupe Folklorique Tchingounmin De Savalou"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Super Star De Ouidah",
+        "source": "discogs",
+        "firstYear": 1965,
+        "lastYear": 1973,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 20,
+        "discogsArtistId": 4112919,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Clément Mêlomê",
+        "source": "discogs",
+        "firstYear": 1973,
+        "lastYear": 1973,
+        "styles": [
+          "Folk, World, & Country",
+          "African",
+          "Afrobeat"
+        ],
+        "releaseCount": 14,
+        "discogsArtistId": 1124415,
+        "wikidataId": null,
+        "aliases": [
+          "Mêlomé Clément",
+          "Melome Clement",
+          "Orchestre Melomey Clement",
+          "Melomey Clement"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Orchestre Anos Band De Parakou Nord - Dahomey",
+        "source": "discogs",
+        "firstYear": 1971,
+        "lastYear": 1974,
+        "styles": [
+          "African",
+          "Soukous",
+          "Funk"
+        ],
+        "releaseCount": 14,
+        "discogsArtistId": 1539013,
+        "wikidataId": null,
+        "aliases": [
+          "Anos-Band De Parakou",
+          "Orch. Anos Band Du Baltique Parakou"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Orchestre Renova-Band D'Abomey Dahomey",
+        "source": "discogs",
+        "firstYear": 1968,
+        "lastYear": 1972,
+        "styles": [
+          "African",
+          "Afro-Cuban",
+          "Latin"
+        ],
+        "releaseCount": 12,
+        "discogsArtistId": 4386884,
+        "wikidataId": null,
+        "aliases": [
+          "Orchestre Renova-Band D'Abomey"
+        ],
+        "pressedAs": [
+          "Dahomey"
         ]
       },
       {
@@ -88756,6 +89528,22 @@
         "aliases": [
           "Gnonnas Pedro & Ses Dadjes",
           "Gnonnas Pedro Et Ses Dadjes De Cotonou"
+        ]
+      },
+      {
+        "name": "Sunny Blacks Band",
+        "source": "discogs",
+        "firstYear": 1969,
+        "lastYear": 1969,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 8,
+        "discogsArtistId": 1724340,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
         ]
       },
       {
@@ -88778,6 +89566,29 @@
         ]
       },
       {
+        "name": "Les Sympathics",
+        "source": "discogs",
+        "firstYear": 1978,
+        "lastYear": 2014,
+        "styles": [
+          "African",
+          "Soukous",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 7,
+        "discogsArtistId": 1989421,
+        "wikidataId": null,
+        "aliases": [
+          "Orchestre International Sympathic De Porto-Novo Benin",
+          "L'Orchestre Les Sympathiques",
+          "Orchestre International Sympathic",
+          "Les Sympathics De Porto-Novo Benin"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "L'Orchestre Les Perles Noires Du Benin",
         "source": "discogs",
         "firstYear": 1976,
@@ -88797,23 +89608,19 @@
         ]
       },
       {
-        "name": "Les Sympathics",
+        "name": "Achille Johnny",
         "source": "discogs",
-        "firstYear": 1978,
-        "lastYear": 2014,
+        "firstYear": 1969,
+        "lastYear": 1969,
         "styles": [
           "African",
-          "Soukous",
           "Folk, World, & Country"
         ],
-        "releaseCount": 6,
-        "discogsArtistId": 1989421,
+        "releaseCount": 5,
+        "discogsArtistId": 4266717,
         "wikidataId": null,
-        "aliases": [
-          "Orchestre International Sympathic De Porto-Novo Benin",
-          "L'Orchestre Les Sympathiques",
-          "Orchestre International Sympathic",
-          "Les Sympathics De Porto-Novo Benin"
+        "pressedAs": [
+          "Dahomey"
         ]
       },
       {
@@ -88851,6 +89658,69 @@
         ]
       },
       {
+        "name": "Groupe Folklorique Goumbé De Kéré (Dassa Zoume)",
+        "source": "discogs",
+        "firstYear": 1977,
+        "lastYear": 1977,
+        "styles": [
+          "African",
+          "Folk",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 5,
+        "discogsArtistId": 10908472,
+        "wikidataId": null,
+        "aliases": [
+          "Ensemble Folklorique De Dassa-Zounme",
+          "Groupe Folklorique De Kéré (Dassa)"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Joachim Boya",
+        "source": "discogs",
+        "firstYear": 1977,
+        "lastYear": 1977,
+        "styles": [
+          "Afro-Cuban",
+          "Soukous",
+          "Latin"
+        ],
+        "releaseCount": 5,
+        "discogsArtistId": 1370998,
+        "wikidataId": null,
+        "aliases": [
+          "Boya Joachim"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Kohounfo Editchom Comlan Nathanael",
+        "source": "discogs",
+        "firstYear": 1977,
+        "lastYear": 1977,
+        "styles": [
+          "African",
+          "Folk",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 5,
+        "discogsArtistId": 4825607,
+        "wikidataId": null,
+        "aliases": [
+          "Kohounfo E. Nathenael",
+          "Kohounfo Comlan Nathanael",
+          "Kohounfo Editchom Comlan Nathanael dit \"Oliworo\""
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Lemed Janvier",
         "source": "discogs",
         "firstYear": 1982,
@@ -88884,57 +89754,40 @@
         ]
       },
       {
-        "name": "Groupe Folklorique Goumbé De Kéré (Dassa Zoume)",
+        "name": "Alabi Souradjou Et Son Groupe D'Apala De Porto-Novo Dahomey",
         "source": "discogs",
-        "firstYear": 1977,
-        "lastYear": 1977,
+        "firstYear": 1984,
+        "lastYear": 1984,
         "styles": [
           "African",
-          "Folk",
           "Folk, World, & Country"
         ],
         "releaseCount": 4,
-        "discogsArtistId": 10908472,
+        "discogsArtistId": 9478003,
         "wikidataId": null,
         "aliases": [
-          "Ensemble Folklorique De Dassa-Zounme",
-          "Groupe Folklorique De Kéré (Dassa)"
-        ]
-      },
-      {
-        "name": "Joachim Boya",
-        "source": "discogs",
-        "firstYear": 1977,
-        "lastYear": 1977,
-        "styles": [
-          "Afro-Cuban",
-          "Soukous",
-          "Latin"
+          "Suradjou Alabi Et Son Groupe Apala (Federal-Club)",
+          "Suradjou Alabi Et Son Groupe Apala De Porto-Novo (Rép.Pop Du Bénin)"
         ],
-        "releaseCount": 4,
-        "discogsArtistId": 1370998,
-        "wikidataId": null,
-        "aliases": [
-          "Boya Joachim"
+        "pressedAs": [
+          "Dahomey"
         ]
       },
       {
-        "name": "Kohounfo Editchom Comlan Nathanael",
+        "name": "Dji-Kins",
         "source": "discogs",
-        "firstYear": 1977,
-        "lastYear": 1977,
+        "firstYear": 1971,
+        "lastYear": 1975,
         "styles": [
           "African",
-          "Folk",
-          "Folk, World, & Country"
+          "Funk / Soul",
+          "Pop"
         ],
         "releaseCount": 4,
-        "discogsArtistId": 4825607,
+        "discogsArtistId": 4382182,
         "wikidataId": null,
-        "aliases": [
-          "Kohounfo E. Nathenael",
-          "Kohounfo Comlan Nathanael",
-          "Kohounfo Editchom Comlan Nathanael dit \"Oliworo\""
+        "pressedAs": [
+          "Dahomey"
         ]
       },
       {
@@ -88963,23 +89816,6 @@
         "releaseCount": 4,
         "discogsArtistId": 4916827,
         "wikidataId": null
-      },
-      {
-        "name": "Alabi Souradjou Et Son Groupe D'Apala De Porto-Novo Dahomey",
-        "source": "discogs",
-        "firstYear": 1984,
-        "lastYear": 1984,
-        "styles": [
-          "African",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 3,
-        "discogsArtistId": 9478003,
-        "wikidataId": null,
-        "aliases": [
-          "Suradjou Alabi Et Son Groupe Apala (Federal-Club)",
-          "Suradjou Alabi Et Son Groupe Apala De Porto-Novo (Rép.Pop Du Bénin)"
-        ]
       },
       {
         "name": "Bylledey Guissey",
@@ -89016,6 +89852,25 @@
         ]
       },
       {
+        "name": "Groupe de Toba-Hanyé - Koutago (Kpataba) Savalou",
+        "source": "discogs",
+        "firstYear": 1979,
+        "lastYear": 1979,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 3,
+        "discogsArtistId": 11235908,
+        "wikidataId": null,
+        "aliases": [
+          "Groupe Traditionnel De Savalou Koutago-Benin"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Guenshi-Ever",
         "source": "discogs",
         "firstYear": 1988,
@@ -89028,6 +89883,22 @@
         "releaseCount": 3,
         "discogsArtistId": 4830763,
         "wikidataId": "Q110281911"
+      },
+      {
+        "name": "Houezenou Boureima Et Son Groupe Kpalongo Azooulisse - Benin",
+        "source": "discogs",
+        "firstYear": 1979,
+        "lastYear": 1979,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 3,
+        "discogsArtistId": 5699708,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
       },
       {
         "name": "Okonfo Atchingali Temple State",
@@ -89089,6 +89960,23 @@
         "wikidataId": null,
         "aliases": [
           "Yiegn's Cabrel dit Radio Moustique"
+        ]
+      },
+      {
+        "name": "Akpla Ballo Simon",
+        "source": "discogs",
+        "firstYear": 1969,
+        "lastYear": 1969,
+        "styles": [
+          "African",
+          "Rumba",
+          "Cha-Cha"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 4115237,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
         ]
       },
       {
@@ -89211,22 +90099,6 @@
         ]
       },
       {
-        "name": "Groupe de Toba-Hanyé - Koutago (Kpataba) Savalou",
-        "source": "discogs",
-        "firstYear": 1979,
-        "lastYear": 1979,
-        "styles": [
-          "African",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 11235908,
-        "wikidataId": null,
-        "aliases": [
-          "Groupe Traditionnel De Savalou Koutago-Benin"
-        ]
-      },
-      {
         "name": "Jomion Et Les Uklo's",
         "source": "discogs",
         "firstYear": 2007,
@@ -89300,6 +90172,26 @@
         "releaseCount": 2,
         "discogsArtistId": 4898925,
         "wikidataId": null
+      },
+      {
+        "name": "Orchestre De La Gendarmerie Nationale De La Republique Du Dahomey",
+        "source": "discogs",
+        "firstYear": 1965,
+        "lastYear": 1965,
+        "styles": [
+          "Marches",
+          "Military",
+          "Brass & Military"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 7513759,
+        "wikidataId": null,
+        "aliases": [
+          "L'Orchestre De La Gendarmerie Nationale Du Dahomey"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
       },
       {
         "name": "Orchestre Les Axes 80 De Porto-Novo",
@@ -89478,6 +90370,26 @@
         "wikidataId": null
       },
       {
+        "name": "Amakpavi Djifa",
+        "source": "discogs",
+        "firstYear": 1972,
+        "lastYear": 1972,
+        "styles": [
+          "African",
+          "Afrobeat",
+          "Folk"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 3371872,
+        "wikidataId": null,
+        "aliases": [
+          "Amakpavi Djyffa"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Ambroise Fidegnon",
         "source": "discogs",
         "firstYear": 1977,
@@ -89602,20 +90514,6 @@
         "releaseCount": 1,
         "discogsArtistId": 3544579,
         "wikidataId": "Q117314770"
-      },
-      {
-        "name": "Dji-Kins",
-        "source": "discogs",
-        "firstYear": 1972,
-        "lastYear": 1972,
-        "styles": [
-          "African",
-          "Funk / Soul",
-          "Pop"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 4382182,
-        "wikidataId": null
       },
       {
         "name": "Djibs",
@@ -89774,19 +90672,6 @@
         ]
       },
       {
-        "name": "Houezenou Boureima Et Son Groupe Kpalongo Azooulisse - Benin",
-        "source": "discogs",
-        "firstYear": 1979,
-        "lastYear": 1979,
-        "styles": [
-          "African",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 5699708,
-        "wikidataId": null
-      },
-      {
         "name": "Houssou A. Segni Et Son Groupe Folklorique Megnon De Gogankomey Porto-Novo",
         "source": "discogs",
         "firstYear": 1983,
@@ -89871,6 +90756,42 @@
         "releaseCount": 1,
         "discogsArtistId": 5334051,
         "wikidataId": null
+      },
+      {
+        "name": "Koffi Negro",
+        "source": "discogs",
+        "firstYear": 1974,
+        "lastYear": 1974,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 4825492,
+        "wikidataId": null,
+        "aliases": [
+          "Koffi Negro Jimmy-Pop"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Les Elèves Du P.S.J.A.",
+        "source": "discogs",
+        "firstYear": 1973,
+        "lastYear": 1973,
+        "styles": [
+          "African",
+          "Rumba",
+          "Religious"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 5687374,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
       },
       {
         "name": "Luther M'pongo",
@@ -89959,6 +90880,22 @@
         "wikidataId": null
       },
       {
+        "name": "Optat Do Behanzin",
+        "source": "discogs",
+        "firstYear": 1968,
+        "lastYear": 1968,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 4115263,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Orchestre Echos National",
         "source": "discogs",
         "firstYear": 1976,
@@ -90010,6 +90947,23 @@
         ]
       },
       {
+        "name": "Orchestre Precious Stones",
+        "source": "discogs",
+        "firstYear": 1972,
+        "lastYear": 1972,
+        "styles": [
+          "African",
+          "Blues Rock",
+          "Rock"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 5964767,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Ouinsou Corneille",
         "source": "discogs",
         "firstYear": 1979,
@@ -90050,6 +91004,26 @@
         "releaseCount": 1,
         "discogsArtistId": 2353853,
         "wikidataId": null
+      },
+      {
+        "name": "Pierre Moussougan",
+        "source": "discogs",
+        "firstYear": 1974,
+        "lastYear": 1974,
+        "styles": [
+          "African",
+          "Rumba",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 5518465,
+        "wikidataId": null,
+        "aliases": [
+          "Moussougan Pierre Le Petit Jésus"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
       },
       {
         "name": "Robert Nkwitchoua",
@@ -90098,6 +91072,26 @@
         "wikidataId": null
       },
       {
+        "name": "Thomas Codo",
+        "source": "discogs",
+        "firstYear": 1969,
+        "lastYear": 1969,
+        "styles": [
+          "African",
+          "Cha-Cha",
+          "Rumba"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 5606437,
+        "wikidataId": null,
+        "aliases": [
+          "Codo Thomas"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "vibro success intercontinental orchestra",
         "source": "discogs",
         "firstYear": 1981,
@@ -90114,6 +91108,23 @@
           "Orchestre \"Vibro-Succès\"",
           "L'Orchestre Vibro Succes",
           "L'Intercontinental Orchestre Vibro-Succes"
+        ]
+      },
+      {
+        "name": "Victor Hountondji",
+        "source": "discogs",
+        "firstYear": 1972,
+        "lastYear": 1972,
+        "styles": [
+          "African",
+          "Blues Rock",
+          "Rock"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 5964768,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
         ]
       },
       {
@@ -90718,27 +91729,6 @@
         "wikidataId": "Q109356212"
       },
       {
-        "name": "Anatole Houndeffo Dit Allokpon Et Son Groupe",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Folk, World, & Country",
-          "African"
-        ],
-        "releaseCount": 18,
-        "discogsArtistId": 5746802,
-        "wikidataId": null,
-        "aliases": [
-          "Houndeffo Anatole Dit Alokpon Et Son Groupe Tchinkoumé De Ouesse Savalou",
-          "Houndefo Anatole \"Alokpon\" Et Son Group De Tchincounme",
-          "Alokpon De Savalou Dahomey",
-          "Anatole Houdeffo Dit Allokpon Et Son Groupe",
-          "Alokpon",
-          "Houndeffo Anatole (Dit Alokpon) Et Son Groupe Folklorique Tchingounmin De Savalou"
-        ]
-      },
-      {
         "name": "Ezin Gangnon Et Son Groupe Toba Hanye De Mondji Codji Savalou",
         "source": "discogs",
         "firstYear": null,
@@ -90748,33 +91738,140 @@
           "Folk",
           "Folk, World, & Country"
         ],
-        "releaseCount": 10,
+        "releaseCount": 14,
         "discogsArtistId": 4179213,
         "wikidataId": null,
         "aliases": [
           "Ezin Gangnon Et Son Groupe Folklorique Toba-Hanye De Mondji Codji Savalou",
           "Ezin Gagnon & Son Groupe Folklorique",
           "Ezin Gangnon Et Son Groupe Folklorique De Mondji Codji Savalou"
+        ],
+        "pressedAs": [
+          "Dahomey"
         ]
       },
       {
-        "name": "Clément Mêlomê",
+        "name": "Gnonnas Pedro Y Sus Pancho De Cotonou",
         "source": "discogs",
         "firstYear": null,
         "lastYear": null,
         "styles": [
-          "Folk, World, & Country",
           "African",
-          "Afrobeat"
+          "Highlife",
+          "Rock & Roll"
         ],
-        "releaseCount": 5,
-        "discogsArtistId": 1124415,
+        "releaseCount": 9,
+        "discogsArtistId": 2607391,
         "wikidataId": null,
         "aliases": [
-          "Mêlomé Clément",
-          "Melome Clement",
-          "Orchestre Melomey Clement",
-          "Melomey Clement"
+          "Orchestre Gnonnas Pedro Y Sus Panchos De Cotonou (Dahomey)",
+          "Gnonnas Pedro Ysus Panchos De Cotonou",
+          "Pedro Gnonnas Et Ses Panchos",
+          "L'Orchestre Pedro Gnonnas Et Ses Panchos",
+          "Gnonnas Pedro Y Sus Panchos De Cotonou",
+          "Gnonnas Pedro Et Ses Panchos"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Alognon Degbevi",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Highlife",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 8,
+        "discogsArtistId": 2156904,
+        "wikidataId": null,
+        "aliases": [
+          "Philosophe Alognon Degbevi",
+          "Allognon Degbevi Et Sa Guitare"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Nestor Gansou Et Son Ensemble Folklorique",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 8,
+        "discogsArtistId": 7413240,
+        "wikidataId": null,
+        "aliases": [
+          "Gansou Nestor Dit Gbegnon Et Son Groupe De Tchinkounme Cotonou",
+          "Gansou Nestor Dit Gbegnon Et Son Groupe Folklorique De Tchingounmé",
+          "Gansou Nestor Et Son Groupe Folklorique Tchincounme"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Akpovi Athanase Et Son Groupe Traditionnel De Cotonou Dahomey",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 7,
+        "discogsArtistId": 3673552,
+        "wikidataId": null,
+        "aliases": [
+          "Akpovi Houévègnon Athanase Et Son Groupe Traditionnel (Tchingounme)"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Ahouangnimon Sébastien Pynasco",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "Afrobeat",
+          "African",
+          "Funk / Soul"
+        ],
+        "releaseCount": 6,
+        "discogsArtistId": 1538868,
+        "wikidataId": null,
+        "aliases": [
+          "Ahouangnimon Sébastien Dit Pynasco",
+          "Ahouangnimon Sébastien"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Dehoumon Adjagnon",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Non-Music",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 6,
+        "discogsArtistId": 3751295,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
         ]
       },
       {
@@ -90807,6 +91904,26 @@
         "wikidataId": null
       },
       {
+        "name": "Les Astronautes De Cotonou",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Reggae",
+          "Folk"
+        ],
+        "releaseCount": 5,
+        "discogsArtistId": 1544544,
+        "wikidataId": null,
+        "aliases": [
+          "Les Astronautes"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Memey-Negro Sedhom",
         "source": "discogs",
         "firstYear": null,
@@ -90823,6 +91940,25 @@
           "Memey-Negro Sedhom (Jimmy-Pop)",
           "Memey Sedhom A. (Jimmy-Pop) Et Son Groupe Folklorique De St Basile Du Benin",
           "Memey Negro Sedhom (Jimmy-Pop)"
+        ]
+      },
+      {
+        "name": "Ablessou Seraphin",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 4,
+        "discogsArtistId": 3751254,
+        "wikidataId": null,
+        "aliases": [
+          "Ablèssou Séraphin Et Son Groupe De Houédé"
+        ],
+        "pressedAs": [
+          "Dahomey"
         ]
       },
       {
@@ -90844,39 +91980,142 @@
         ]
       },
       {
-        "name": "Ahouangnimon Sébastien Pynasco",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "Afrobeat",
-          "African",
-          "Funk / Soul"
-        ],
-        "releaseCount": 4,
-        "discogsArtistId": 1538868,
-        "wikidataId": null,
-        "aliases": [
-          "Ahouangnimon Sébastien Dit Pynasco",
-          "Ahouangnimon Sébastien"
-        ]
-      },
-      {
-        "name": "Alognon Degbevi",
+        "name": "Assocle Guedenon Et Son Ensemble De Houndoto Avrankou-Dahomey",
         "source": "discogs",
         "firstYear": null,
         "lastYear": null,
         "styles": [
           "African",
-          "Highlife",
           "Folk, World, & Country"
         ],
         "releaseCount": 4,
-        "discogsArtistId": 2156904,
+        "discogsArtistId": 5429609,
         "wikidataId": null,
         "aliases": [
-          "Philosophe Alognon Degbevi",
-          "Allognon Degbevi Et Sa Guitare"
+          "Assocle Guedenon & Son Ensemble de Houndoto - S/P - Avrankou",
+          "Assocle Guedenon Et Son Ensemble De Houndoto S/P Avrankou-Dahomey",
+          "Assocle Guedenon Et Son Ensemble De Houndoto S/P Avrankou - Dahomey"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Avohou Pierre",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Afro-Cuban",
+          "Reggae"
+        ],
+        "releaseCount": 4,
+        "discogsArtistId": 1342142,
+        "wikidataId": null,
+        "aliases": [
+          "L'International Avohou Pierre"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "El Régo Et Son Ensemble Typique",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country",
+          "Bolero"
+        ],
+        "releaseCount": 4,
+        "discogsArtistId": 4536419,
+        "wikidataId": null,
+        "aliases": [
+          "El Rego Et Son Orchestre Typique",
+          "Orchestre Typique \"El Rego\""
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Gansou Nestor",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 4,
+        "discogsArtistId": 2331485,
+        "wikidataId": null,
+        "aliases": [
+          "Gansou Nestor Et Son Ensemble de Chincounmé"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Houétchéhoun Kossou Et Son Groupe",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 4,
+        "discogsArtistId": 5746748,
+        "wikidataId": null,
+        "aliases": [
+          "Houétchéhoun Et Son Ensemble Folklorique",
+          "Groupement Traditionnel Kossou Houetchehoun Et Son Ensemble D'Abomey Dahomey"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Les Troubadours De Ouidah",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Rumba",
+          "Latin"
+        ],
+        "releaseCount": 4,
+        "discogsArtistId": 4332323,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Moussa Mama Franco",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Afrobeat",
+          "Funk / Soul"
+        ],
+        "releaseCount": 4,
+        "discogsArtistId": 1538875,
+        "wikidataId": null,
+        "aliases": [
+          "Moussa Mama"
+        ],
+        "pressedAs": [
+          "Dahomey"
         ]
       },
       {
@@ -90912,7 +92151,7 @@
         ]
       },
       {
-        "name": "Ablessou Seraphin",
+        "name": "Amasse Tougan Thomas Et Son Groupe Zinli D'Abomey",
         "source": "discogs",
         "firstYear": null,
         "lastYear": null,
@@ -90921,10 +92160,13 @@
           "Folk, World, & Country"
         ],
         "releaseCount": 3,
-        "discogsArtistId": 3751254,
+        "discogsArtistId": 7386788,
         "wikidataId": null,
         "aliases": [
-          "Ablèssou Séraphin Et Son Groupe De Houédé"
+          "et son ensemble folklorique"
+        ],
+        "pressedAs": [
+          "Dahomey"
         ]
       },
       {
@@ -90942,23 +92184,6 @@
         "wikidataId": null,
         "aliases": [
           "Akoha Ambroise"
-        ]
-      },
-      {
-        "name": "Avohou Pierre",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "African",
-          "Afro-Cuban",
-          "Reggae"
-        ],
-        "releaseCount": 3,
-        "discogsArtistId": 1342142,
-        "wikidataId": null,
-        "aliases": [
-          "L'International Avohou Pierre"
         ]
       },
       {
@@ -90995,20 +92220,6 @@
         ]
       },
       {
-        "name": "Dehoumon Adjagnon",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "African",
-          "Non-Music",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 3,
-        "discogsArtistId": 3751295,
-        "wikidataId": null
-      },
-      {
         "name": "Dossou Azonsi Doudji Et Son Groupe Toba Des Savalois À Parakou",
         "source": "discogs",
         "firstYear": null,
@@ -91025,23 +92236,6 @@
         ]
       },
       {
-        "name": "Gansou Nestor",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "African",
-          "Folk",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 3,
-        "discogsArtistId": 2331485,
-        "wikidataId": null,
-        "aliases": [
-          "Gansou Nestor Et Son Ensemble de Chincounmé"
-        ]
-      },
-      {
         "name": "Groupe Folklorique De Oumako",
         "source": "discogs",
         "firstYear": null,
@@ -91055,20 +92249,42 @@
         "wikidataId": null
       },
       {
-        "name": "Les Astronautes De Cotonou",
+        "name": "Jean-Bernard Samboue",
         "source": "discogs",
         "firstYear": null,
         "lastYear": null,
         "styles": [
           "African",
-          "Reggae",
-          "Folk"
+          "Soukous",
+          "Folk, World, & Country"
         ],
         "releaseCount": 3,
-        "discogsArtistId": 1544544,
+        "discogsArtistId": 3413425,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Les Genis de Cotonou-Dahomey",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "Afrobeat",
+          "Pachanga",
+          "African"
+        ],
+        "releaseCount": 3,
+        "discogsArtistId": 4817936,
         "wikidataId": null,
         "aliases": [
-          "Les Astronautes"
+          "Orchestre Les Genis De Cotonou-Dahomey",
+          "Les Grands Génies De Cotonou",
+          "Orchestre Les Genis De Cotonou - Dahomey"
+        ],
+        "pressedAs": [
+          "Dahomey"
         ]
       },
       {
@@ -91089,21 +92305,25 @@
         ]
       },
       {
-        "name": "Nestor Gansou Et Son Ensemble Folklorique",
+        "name": "Les Mongols de Cotonou",
         "source": "discogs",
         "firstYear": null,
         "lastYear": null,
         "styles": [
           "African",
-          "Folk, World, & Country"
+          "Funk",
+          "Funk / Soul"
         ],
         "releaseCount": 3,
-        "discogsArtistId": 7413240,
+        "discogsArtistId": 3776658,
         "wikidataId": null,
         "aliases": [
-          "Gansou Nestor Dit Gbegnon Et Son Groupe De Tchinkounme Cotonou",
-          "Gansou Nestor Dit Gbegnon Et Son Groupe Folklorique De Tchingounmé",
-          "Gansou Nestor Et Son Groupe Folklorique Tchincounme"
+          "Orchestre - Les Mongols De Cotonou Dahomey",
+          "Orchestre \"Les Mongols\" De Cotonou",
+          "Les Mongoles De Cotonou"
+        ],
+        "pressedAs": [
+          "Dahomey"
         ]
       },
       {
@@ -91119,24 +92339,6 @@
         "releaseCount": 3,
         "discogsArtistId": 5549769,
         "wikidataId": null
-      },
-      {
-        "name": "Orchestre Anos Band De Parakou Nord - Dahomey",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "African",
-          "Soukous",
-          "Funk"
-        ],
-        "releaseCount": 3,
-        "discogsArtistId": 1539013,
-        "wikidataId": null,
-        "aliases": [
-          "Anos-Band De Parakou",
-          "Orch. Anos Band Du Baltique Parakou"
-        ]
       },
       {
         "name": "Orchestre Les Veterans Jazz",
@@ -91174,6 +92376,23 @@
         ]
       },
       {
+        "name": "African Succes National De Porto-Novo",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Funk / Soul",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 4973048,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Agboti Yawo",
         "source": "discogs",
         "firstYear": null,
@@ -91206,22 +92425,6 @@
         ]
       },
       {
-        "name": "Amasse Tougan Thomas Et Son Groupe Zinli D'Abomey",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "African",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 2,
-        "discogsArtistId": 7386788,
-        "wikidataId": null,
-        "aliases": [
-          "et son ensemble folklorique"
-        ]
-      },
-      {
         "name": "Barthelemy Bossou",
         "source": "discogs",
         "firstYear": null,
@@ -91235,6 +92438,39 @@
         "wikidataId": null,
         "aliases": [
           "Bossou Barthelemy (Dit Adjeoda)"
+        ]
+      },
+      {
+        "name": "Charles Rodriguez",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Afro-Cuban",
+          "Latin"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 5205379,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Chorale Adjogan De Notre-Dame De Porto-Novo",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 9725917,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
         ]
       },
       {
@@ -91359,6 +92595,40 @@
         ]
       },
       {
+        "name": "Gnintoleome Et Son Group",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Afrobeat",
+          "Funk / Soul"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 6325446,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Goguin Hounzinmè Et Son Groupe Folklorique",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Afro-Cuban",
+          "Rumba"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 6365973,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Gougla Patou",
         "source": "discogs",
         "firstYear": null,
@@ -91407,6 +92677,26 @@
         ]
       },
       {
+        "name": "Isaac Dossou",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "Afrobeat",
+          "Rumba",
+          "Pachanga"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 4898476,
+        "wikidataId": null,
+        "aliases": [
+          "Dossou Isaac-Doslac"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "John Godonou Dossou",
         "source": "discogs",
         "firstYear": null,
@@ -91435,6 +92725,27 @@
         "releaseCount": 2,
         "discogsArtistId": 7413369,
         "wikidataId": null
+      },
+      {
+        "name": "L'Orchestre Les Supers Stars De Libreville",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 6282535,
+        "wikidataId": null,
+        "aliases": [
+          "L'Orchestre Super Star De Libreville, Gabon",
+          "L'Orchestre Les Super Star De Ben Ali Bongo Libreville",
+          "Super Star de Libreville"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
       },
       {
         "name": "Le Taximen Djossou François Dit Hantchégbé",
@@ -91471,18 +92782,20 @@
         ]
       },
       {
-        "name": "Les Troubadours De Ouidah",
+        "name": "Mewenou Pierre Et Son Groupe Djêgbé Sokomey",
         "source": "discogs",
         "firstYear": null,
         "lastYear": null,
         "styles": [
           "African",
-          "Rumba",
-          "Latin"
+          "Folk, World, & Country"
         ],
         "releaseCount": 2,
-        "discogsArtistId": 4332323,
-        "wikidataId": null
+        "discogsArtistId": 5852006,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
       },
       {
         "name": "Mig-Tino",
@@ -91513,6 +92826,43 @@
         "wikidataId": null
       },
       {
+        "name": "Orchestre Le Grand Maselay",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country",
+          "Soukous"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 5743575,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Orchestre Les Amis Cotonois",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "Bolero",
+          "Highlife",
+          "Cha-Cha"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 4387829,
+        "wikidataId": null,
+        "aliases": [
+          "Les Amis Cotonois"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Orchestre Les Black Finger's",
         "source": "discogs",
         "firstYear": null,
@@ -91527,6 +92877,25 @@
         "wikidataId": null,
         "aliases": [
           "The Black Fingers"
+        ]
+      },
+      {
+        "name": "Pierre Dossia Dassabouté",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 5965339,
+        "wikidataId": null,
+        "aliases": [
+          "Dassaboute"
+        ],
+        "pressedAs": [
+          "Dahomey"
         ]
       },
       {
@@ -91547,6 +92916,25 @@
         ]
       },
       {
+        "name": "Robert Degbevi",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 7662320,
+        "wikidataId": null,
+        "aliases": [
+          "Robert Degboevi"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Roger Tchaou",
         "source": "discogs",
         "firstYear": null,
@@ -91559,6 +92947,26 @@
         "releaseCount": 2,
         "discogsArtistId": 2058441,
         "wikidataId": null
+      },
+      {
+        "name": "Sihoun Agbahoune",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 4817925,
+        "wikidataId": null,
+        "aliases": [
+          "Sihoun Agbahoune de Segboroue",
+          "Sihoun Agbahounde de Segboroue \"Dahomey\""
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
       },
       {
         "name": "Sonora Gentil",
@@ -91575,7 +92983,7 @@
         "wikidataId": null
       },
       {
-        "name": "Super Star De Ouidah",
+        "name": "The Porto Novo Singers",
         "source": "discogs",
         "firstYear": null,
         "lastYear": null,
@@ -91584,8 +92992,27 @@
           "Folk, World, & Country"
         ],
         "releaseCount": 2,
-        "discogsArtistId": 4112919,
-        "wikidataId": null
+        "discogsArtistId": 12777995,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Tokpon Et Son Groupe",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 17788632,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
       },
       {
         "name": "Abbe Penoukou",
@@ -91631,17 +93058,38 @@
         ]
       },
       {
-        "name": "Achille Johnny",
+        "name": "Achille Johnny Et Son Ensemble",
         "source": "discogs",
         "firstYear": null,
         "lastYear": null,
         "styles": [
           "African",
+          "Blues",
           "Folk, World, & Country"
         ],
         "releaseCount": 1,
-        "discogsArtistId": 4266717,
-        "wikidataId": null
+        "discogsArtistId": 4972589,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Adikpon Fek Pon Et Son Groupe",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 8136566,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
       },
       {
         "name": "Adjakpon Rock Yves & L'Orchestre African Sunshine",
@@ -91655,6 +93103,38 @@
         "releaseCount": 1,
         "discogsArtistId": 7669364,
         "wikidataId": null
+      },
+      {
+        "name": "Affanou Demanya Et Son Ensemble",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 17331112,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Affokpe Louis Adisso",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 18156912,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
       },
       {
         "name": "African Systeme",
@@ -91724,6 +93204,40 @@
         "wikidataId": null
       },
       {
+        "name": "Agouessou Djossou & Son Groupe",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 4916108,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Agountin Kpatassou",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 12889925,
+        "wikidataId": null,
+        "aliases": [
+          "Agountin Kpatassou et la Groupe"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Agoutonnagnon hyppolyte et son groupe folklorique",
         "source": "discogs",
         "firstYear": null,
@@ -91762,6 +93276,22 @@
         "wikidataId": null
       },
       {
+        "name": "Ahouangnimon Sébastien et l'Orchestre Les Todemas",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 16735159,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Aimé Loba",
         "source": "discogs",
         "firstYear": null,
@@ -91774,6 +93304,58 @@
         "releaseCount": 1,
         "discogsArtistId": 2970092,
         "wikidataId": null
+      },
+      {
+        "name": "Aime Orchis Mathey",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Highlife",
+          "Funk / Soul"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 5377119,
+        "wikidataId": null,
+        "aliases": [
+          "Aime Orchis De Lome"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Akohoue Et Son Groupe",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 14653116,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Akouete Zamba Et Son Ensemble",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 3467185,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
       },
       {
         "name": "Akpla Aballo Simon",
@@ -91816,7 +93398,7 @@
         "wikidataId": null
       },
       {
-        "name": "Akpovi Athanase Et Son Groupe Traditionnel De Cotonou Dahomey",
+        "name": "Alabi Shaina Et Son Groupe D'apala Daho - Felista De Cotonou \"Dahomey\"",
         "source": "discogs",
         "firstYear": null,
         "lastYear": null,
@@ -91825,10 +93407,26 @@
           "Folk, World, & Country"
         ],
         "releaseCount": 1,
-        "discogsArtistId": 3673552,
+        "discogsArtistId": 9460660,
         "wikidataId": null,
-        "aliases": [
-          "Akpovi Houévègnon Athanase Et Son Groupe Traditionnel (Tchingounme)"
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Alangba Gomez And Chorus",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 17788590,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
         ]
       },
       {
@@ -91845,6 +93443,25 @@
         "wikidataId": null
       },
       {
+        "name": "Alidou Boukari",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 1538841,
+        "wikidataId": null,
+        "aliases": [
+          "Boukary Alidou Nonsou"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Alognon Degbevi Et L'orchestre Les Mastros De Lome",
         "source": "discogs",
         "firstYear": null,
@@ -91855,6 +93472,42 @@
         "releaseCount": 1,
         "discogsArtistId": 2173047,
         "wikidataId": null
+      },
+      {
+        "name": "Amegashie Mawuvi",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "Highlife",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 4753887,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Amenoudji",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Latin",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 511080,
+        "wikidataId": null,
+        "aliases": [
+          "Aménoudji Joseph Vicky"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
       },
       {
         "name": "Amidou Ouedraogo",
@@ -91902,6 +93555,43 @@
         "wikidataId": null
       },
       {
+        "name": "Antoine Aballo",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Afro-Cuban",
+          "Pachanga"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 5638006,
+        "wikidataId": null,
+        "aliases": [
+          "Aballo Antoine"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Atekpo Baffo",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Soul",
+          "Funk / Soul"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 4109934,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Athanase Akpovi",
         "source": "discogs",
         "firstYear": null,
@@ -91912,6 +93602,76 @@
         "releaseCount": 1,
         "discogsArtistId": 17251219,
         "wikidataId": null
+      },
+      {
+        "name": "Attohoun Azaad Sylvain-Kpinda",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Soukous",
+          "Bolero"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 4817908,
+        "wikidataId": null,
+        "aliases": [
+          "Attohoun Azaad (Kpinda)"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Awelehi Danghbe & His Group",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 12551381,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Awessin Made Et Son Groupe",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 8136567,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Ayaka A. Sass",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Funk / Soul",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 8064733,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
       },
       {
         "name": "Ayedelo De Mamihokon",
@@ -91926,6 +93686,57 @@
         "releaseCount": 1,
         "discogsArtistId": 7247820,
         "wikidataId": null
+      },
+      {
+        "name": "Aziagnon Et Son Groupe",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 5161665,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Aziakpon And His Group",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 3556250,
+        "wikidataId": null,
+        "aliases": [
+          "Aziakpon et son groupe"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Aziatin Nasla And His Group",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 17788674,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
       },
       {
         "name": "Aziza-Joymakers De Porto-Novo",
@@ -91997,6 +93808,23 @@
         "wikidataId": null
       },
       {
+        "name": "B.K.A. Jazz De Kandi",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Rumba",
+          "Latin"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 8883751,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Baaton Keu Soosiobun Wuuru",
         "source": "discogs",
         "firstYear": null,
@@ -92007,6 +93835,23 @@
         "releaseCount": 1,
         "discogsArtistId": 15786435,
         "wikidataId": null
+      },
+      {
+        "name": "Bab's",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk",
+          "Highlife"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 1314049,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
       },
       {
         "name": "Bagan Justin Et Son Groupe Folklorique de Cotonou",
@@ -92063,6 +93908,23 @@
         "wikidataId": null
       },
       {
+        "name": "Bernard Dakpogan",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Afro-Cuban",
+          "Rumba"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 6365994,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Chorale \"Cité de Grace\" de Porto-Novo",
         "source": "discogs",
         "firstYear": null,
@@ -92077,7 +93939,24 @@
         "wikidataId": null
       },
       {
-        "name": "Chorale Adjogan De Notre-Dame De Porto-Novo",
+        "name": "Chorale Catholique Goun De Sado District D'Adjarra-Dahomey",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Gospel",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 4817946,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Chorale Protestante Méthodiste Bethel Cotonou",
         "source": "discogs",
         "firstYear": null,
         "lastYear": null,
@@ -92086,8 +93965,27 @@
           "Folk, World, & Country"
         ],
         "releaseCount": 1,
-        "discogsArtistId": 9725917,
-        "wikidataId": null
+        "discogsArtistId": 6411000,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Christophe Ichola Et Son Groupe",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 12461794,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
       },
       {
         "name": "Cicacy Mathey (Junior)",
@@ -92147,6 +94045,42 @@
         ]
       },
       {
+        "name": "Clément Hounsounnou",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 5526110,
+        "wikidataId": null,
+        "aliases": [
+          "Hounsounnou Clément"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Coovi Hato Et Son Groupe",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Funk / Soul",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 6032849,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Cyrille Amade",
         "source": "discogs",
         "firstYear": null,
@@ -92161,6 +94095,23 @@
         "wikidataId": null,
         "aliases": [
           "Amade Cyrille"
+        ]
+      },
+      {
+        "name": "Da Conceicao Gratien",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Afrobeat",
+          "Funk"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 14589403,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
         ]
       },
       {
@@ -92246,6 +94197,22 @@
         "wikidataId": null
       },
       {
+        "name": "Dossou Kiossou Latre",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 18183741,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Doyo Ehou",
         "source": "discogs",
         "firstYear": null,
@@ -92259,6 +94226,42 @@
         "wikidataId": null
       },
       {
+        "name": "Eblah Mensah Et Son Groupe",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 10917001,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Edmond Glele",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Afro-Cuban",
+          "Pachanga"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 5637998,
+        "wikidataId": null,
+        "aliases": [
+          "Glele Edmond"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Ekpehami Doubogan akpoli et son groupe folklorique Atcha d'Abomey",
         "source": "discogs",
         "firstYear": null,
@@ -92270,6 +94273,22 @@
         "releaseCount": 1,
         "discogsArtistId": 17577960,
         "wikidataId": null
+      },
+      {
+        "name": "El Hadji Alfa Issa",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 17792988,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
       },
       {
         "name": "El-Em-Fanaja",
@@ -92380,6 +94399,23 @@
         "wikidataId": null
       },
       {
+        "name": "Gaba Gregeoire Nappoin",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Rumba",
+          "Soul"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 4928259,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Gankpon Gbesse",
         "source": "discogs",
         "firstYear": null,
@@ -92448,6 +94484,43 @@
         "releaseCount": 1,
         "discogsArtistId": 6886966,
         "wikidataId": null
+      },
+      {
+        "name": "Gosse Glele And His Group",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 18027789,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Grégoire Lawani",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Bolero",
+          "Latin"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 800263,
+        "wikidataId": null,
+        "aliases": [
+          "Gregoire Lavvani",
+          "Lawani Gregeoire De Lome"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
       },
       {
         "name": "Groupe Babamongba ouidah par Fabikan Babamongba",
@@ -92540,6 +94613,22 @@
         "wikidataId": null
       },
       {
+        "name": "Groupement Des Originaires De Savalon",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 4817950,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Groupement Traditionnel \"Miyigbe Nou Goufifon\" De Cotonou I",
         "source": "discogs",
         "firstYear": null,
@@ -92607,6 +94696,23 @@
         "wikidataId": null
       },
       {
+        "name": "Isaac A. Sunday",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Funk",
+          "Funk / Soul"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 5642985,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Jackson Berry",
         "source": "discogs",
         "firstYear": null,
@@ -92634,20 +94740,6 @@
         "aliases": [
           "Adomou S. Jacqueline"
         ]
-      },
-      {
-        "name": "Jean-Bernard Samboue",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "African",
-          "Soukous",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 3413425,
-        "wikidataId": null
       },
       {
         "name": "Jerome Sihounzo Et Son Groupe Folklorique Chingounme",
@@ -92819,24 +94911,6 @@
         "wikidataId": null
       },
       {
-        "name": "L'Orchestre Les Supers Stars De Libreville",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "African",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 6282535,
-        "wikidataId": null,
-        "aliases": [
-          "L'Orchestre Super Star De Libreville, Gabon",
-          "L'Orchestre Les Super Star De Ben Ali Bongo Libreville",
-          "Super Star de Libreville"
-        ]
-      },
-      {
         "name": "Le Groupe Folklorique Agbe",
         "source": "discogs",
         "firstYear": null,
@@ -92892,6 +94966,23 @@
         "wikidataId": "Q116830555"
       },
       {
+        "name": "Les Kings Porto-Novo, Dahomey",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Rumba",
+          "Afrobeat"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 14659242,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Les Lycéens",
         "source": "discogs",
         "firstYear": null,
@@ -92903,6 +94994,43 @@
         "releaseCount": 1,
         "discogsArtistId": 4825602,
         "wikidataId": null
+      },
+      {
+        "name": "Les Requins",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Latin",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 7119432,
+        "wikidataId": null,
+        "aliases": [
+          "Orchestre Les Requins"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Les Rizos De Lome",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Rumba",
+          "Funk / Soul"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 6377380,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
       },
       {
         "name": "Los Novels Y Magaly Rivera",
@@ -92930,6 +95058,23 @@
         "releaseCount": 1,
         "discogsArtistId": 11372876,
         "wikidataId": null
+      },
+      {
+        "name": "Martin Daniel",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Afro-Cuban",
+          "Rumba"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 4536393,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
       },
       {
         "name": "Mathias \"Ollode\" Okry Affoudji",
@@ -92960,6 +95105,26 @@
         "releaseCount": 1,
         "discogsArtistId": 2639353,
         "wikidataId": null
+      },
+      {
+        "name": "Mathias Houessou Malaya",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Afro-Cuban",
+          "Bolero"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 5468112,
+        "wikidataId": null,
+        "aliases": [
+          "Mathias Malaya"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
       },
       {
         "name": "Mathilde Yanclo",
@@ -92993,6 +95158,22 @@
         "wikidataId": null
       },
       {
+        "name": "Mehouenou Pierre Et Son Groupe Traditionnel De Porto-Novo Dahomey",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 9450394,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Menes Pearse",
         "source": "discogs",
         "firstYear": null,
@@ -93006,6 +95187,22 @@
         "wikidataId": null,
         "aliases": [
           "Menes"
+        ]
+      },
+      {
+        "name": "Mi Douhoué",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 7583972,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
         ]
       },
       {
@@ -93023,6 +95220,78 @@
         "wikidataId": null,
         "aliases": [
           "Cornaire Salifou Michel (Dit Miguelito Cuini)"
+        ]
+      },
+      {
+        "name": "Moussa Yessoufou",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Afro-Cuban",
+          "Rumba"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 5852002,
+        "wikidataId": null,
+        "aliases": [
+          "Yessoufou Moussa"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Mr Fatondji Félix Dit Enquetteur A Oumako",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 10917004,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Napo Et Son Ensemble",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 4918857,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Negro-Jazz De Cotonou",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Afro-Cuban",
+          "Bolero"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 4115247,
+        "wikidataId": null,
+        "aliases": [
+          "Orchestre Negro-Jazz De Cotonou"
+        ],
+        "pressedAs": [
+          "Dahomey"
         ]
       },
       {
@@ -93086,6 +95355,39 @@
         "releaseCount": 1,
         "discogsArtistId": 4113103,
         "wikidataId": null
+      },
+      {
+        "name": "Orchestre Diamant Noir De Bohicon",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 5707898,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Orchestre Electro Succès",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Bolero",
+          "Rumba"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 7466060,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
       },
       {
         "name": "Orchestre Gnonnas Pedro",
@@ -93159,20 +95461,19 @@
         "wikidataId": null
       },
       {
-        "name": "Orchestre Renova-Band D'Abomey Dahomey",
+        "name": "Orchestre Surboum Seke-Seke",
         "source": "discogs",
         "firstYear": null,
         "lastYear": null,
         "styles": [
           "African",
-          "Afro-Cuban",
-          "Latin"
+          "Folk, World, & Country"
         ],
         "releaseCount": 1,
-        "discogsArtistId": 4386884,
+        "discogsArtistId": 5746807,
         "wikidataId": null,
-        "aliases": [
-          "Orchestre Renova-Band D'Abomey"
+        "pressedAs": [
+          "Dahomey"
         ]
       },
       {
@@ -93204,6 +95505,26 @@
         "wikidataId": null
       },
       {
+        "name": "Paul Behanzin",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Rumba",
+          "Latin"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 5518487,
+        "wikidataId": null,
+        "aliases": [
+          "Behanzin Paulin"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Petit Yodé",
         "source": "discogs",
         "firstYear": null,
@@ -93228,22 +95549,6 @@
         "releaseCount": 1,
         "discogsArtistId": 4073785,
         "wikidataId": null
-      },
-      {
-        "name": "Pierre Dossia Dassabouté",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "African",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 5965339,
-        "wikidataId": null,
-        "aliases": [
-          "Dassaboute"
-        ]
       },
       {
         "name": "Pierre Ze Medou",
@@ -93340,22 +95645,6 @@
         ]
       },
       {
-        "name": "Robert Degbevi",
-        "source": "discogs",
-        "firstYear": null,
-        "lastYear": null,
-        "styles": [
-          "African",
-          "Folk, World, & Country"
-        ],
-        "releaseCount": 1,
-        "discogsArtistId": 7662320,
-        "wikidataId": null,
-        "aliases": [
-          "Robert Degboevi"
-        ]
-      },
-      {
         "name": "Roger Aguidissou Et son Groupe Folklorique de Ouidah",
         "source": "discogs",
         "firstYear": null,
@@ -93379,6 +95668,22 @@
         "releaseCount": 1,
         "discogsArtistId": 5465240,
         "wikidataId": null
+      },
+      {
+        "name": "Sagbo Houndjo",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 9478099,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
       },
       {
         "name": "Sassou Faustin Et Son Groupe Folklorique Azigba De Assogbénou Daho",
@@ -93408,17 +95713,38 @@
         "wikidataId": null
       },
       {
-        "name": "Sunny Blacks Band",
+        "name": "Sicko Appiah",
         "source": "discogs",
         "firstYear": null,
         "lastYear": null,
         "styles": [
           "African",
+          "Highlife",
           "Folk, World, & Country"
         ],
         "releaseCount": 1,
-        "discogsArtistId": 1724340,
-        "wikidataId": null
+        "discogsArtistId": 5596611,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Solisoli Du Congo",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Soukous",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 9508723,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
       },
       {
         "name": "Super 5 International",
@@ -93433,6 +95759,26 @@
         "releaseCount": 1,
         "discogsArtistId": 2528816,
         "wikidataId": null
+      },
+      {
+        "name": "Super Jheevs Des Paillotes De Bohican",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Afro-Cuban",
+          "Afrobeat"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 1124438,
+        "wikidataId": null,
+        "aliases": [
+          "Super Jheevs des Paillotes de Bohicon"
+        ],
+        "pressedAs": [
+          "Dahomey"
+        ]
       },
       {
         "name": "Super Rio",
@@ -93516,6 +95862,38 @@
         "wikidataId": null
       },
       {
+        "name": "Tossa Symphorien Et Son Groupe",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 14653113,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
+        "name": "Vincent Awassi Assignamey Et Son Ensemble Folklorique Tchingounmè D'Abomey",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 5051508,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Yapi Jean Prince",
         "source": "discogs",
         "firstYear": null,
@@ -93557,6 +95935,23 @@
         "wikidataId": null
       },
       {
+        "name": "Yéyé Placodji",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "Afrobeat",
+          "African",
+          "Funk / Soul"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 10114486,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
+      },
+      {
         "name": "Youri Félix",
         "source": "discogs",
         "firstYear": null,
@@ -93580,6 +95975,22 @@
         "releaseCount": 1,
         "discogsArtistId": 9740332,
         "wikidataId": null
+      },
+      {
+        "name": "Zekpon Et Son Groupe De Djègbé",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 5596750,
+        "wikidataId": null,
+        "pressedAs": [
+          "Dahomey"
+        ]
       },
       {
         "name": "Zephirin De Sogba Kinigbe Accompagné Par L'Orchestre Super Rio De Cotonou",

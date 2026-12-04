@@ -13,6 +13,11 @@
  *             is a token of another Discogs country, so a release whose
  *             detail fetch failed cannot be attributed on the record;
  *             it is skipped and counted instead (rule on the record)
+ *   historicalUntil — (owner go, Dec 4, 2026) the last year a historical
+ *             string was the country's name. A release filed under it
+ *             but dated later is a filing error (a 1996 Mozart CD under
+ *             "Dahomey") and is skipped by the record guard; undated
+ *             releases stand.
  *   plantSlices — (owner go, Sep 7, 2026) CANDIDATE POOLS carved out of
  *             a multi-state country string by the record's own pressing
  *             plant ("USSR" pressed at the Tashkent plant). A plant is
@@ -76,7 +81,15 @@ export const COUNTRIES = {
   TM: { qid: 'Q874', name: 'Turkmenistan', mbArea: 'Turkmenistan', discogs: ['Turkmenistan'], plantSlices: [TASHKENT] },
   KG: { qid: 'Q813', name: 'Kyrgyzstan', mbArea: 'Kyrgyzstan', discogs: ['Kyrgyzstan'], plantSlices: [TASHKENT] },
   SL: { qid: 'Q1044', name: 'Sierra Leone', mbArea: 'Sierra Leone', discogs: ['Sierra Leone'] },
-  BF: { qid: 'Q965', name: 'Burkina Faso', mbArea: 'Burkina Faso', discogs: ['Burkina Faso'] },
+  // "Upper Volta" (137 releases) is the pre-1984 name — same historical-
+  // entity treatment as South Vietnam/Zaire (owner go, Dec 4 2026: found
+  // when Amadou Balaké's 14 Upper Volta releases never counted for BF).
+  BF: {
+    qid: 'Q965', name: 'Burkina Faso', mbArea: 'Burkina Faso',
+    discogs: ['Burkina Faso', 'Upper Volta'],
+    historical: ['Upper Volta'],
+    historicalUntil: { 'Upper Volta': 1984 },
+  },
   NA: { qid: 'Q1030', name: 'Namibia', mbArea: 'Namibia', discogs: ['Namibia'] },
   ER: { qid: 'Q986', name: 'Eritrea', mbArea: 'Eritrea', discogs: ['Eritrea'] },
   TL: { qid: 'Q574', name: 'Timor-Leste', mbArea: 'Timor-Leste', discogs: ['East Timor'] },
@@ -107,7 +120,15 @@ export const COUNTRIES = {
   ML: { qid: 'Q912', name: 'Mali', mbArea: 'Mali', discogs: ['Mali'] },
   GN: { qid: 'Q1006', name: 'Guinea', mbArea: 'Guinea', discogs: ['Guinea'], noFallback: true },
   SD: { qid: 'Q1049', name: 'Sudan', mbArea: 'Sudan', discogs: ['Sudan'], noFallback: true },
-  BJ: { qid: 'Q962', name: 'Benin', mbArea: 'Benin', discogs: ['Benin'] },
+  // "Dahomey" (495 releases) is the pre-1975 name — same historical-
+  // entity treatment (owner go, Dec 4 2026: Achille Johnny was held as a
+  // foreign catalogue because his four Dahomey singles never counted).
+  BJ: {
+    qid: 'Q962', name: 'Benin', mbArea: 'Benin',
+    discogs: ['Benin', 'Dahomey'],
+    historical: ['Dahomey'],
+    historicalUntil: { Dahomey: 1975 },
+  },
   HN: { qid: 'Q783', name: 'Honduras', mbArea: 'Honduras', discogs: ['Honduras'] },
   KW: { qid: 'Q817', name: 'Kuwait', mbArea: 'Kuwait', discogs: ['Kuwait'] },
   AM: { qid: 'Q399', name: 'Armenia', mbArea: 'Armenia', discogs: ['Armenia'] },
@@ -164,4 +185,13 @@ export const COUNTRIES = {
     noFallback: true,
   },
   TT: { qid: 'Q754', name: 'Trinidad & Tobago', mbArea: 'Trinidad and Tobago', discogs: ['Trinidad & Tobago'] },
+}
+
+/**
+ * True when a release is filed under one of the country's historical
+ * names but dated after that name ended (see historicalUntil).
+ */
+export function filedAfterNameEnded(config, recordCountry, year) {
+  const lastYear = config.historicalUntil?.[recordCountry]
+  return Boolean(lastYear && year && year > lastYear)
 }
