@@ -18,6 +18,7 @@ export type TallyKind = (typeof TALLY_KINDS)[number]
 
 export const TALLY_SECTIONS = [
   'home',
+  'discover',
   'feed',
   'explore',
   'on-this-day',
@@ -34,6 +35,7 @@ export type TallySection = (typeof TALLY_SECTIONS)[number]
 /** Plain-language names for the Studio panel. */
 export const SECTION_LABELS: Record<TallySection, string> = {
   home: 'Home page',
+  discover: 'Discover',
   feed: 'Feed',
   explore: 'Explore',
   'on-this-day': 'On This Day',
@@ -62,6 +64,9 @@ export function sectionOf(pathname: string): TallySection {
   const parts = pathname.split(/[?#]/)[0].split('/').filter(Boolean)
   if (parts.length === 0) return 'home'
   const [first] = parts
+  // Discover and its past picks (owner, Dec 4 2026: its own line; until
+  // then /discover fell through to "artist").
+  if (first === 'discover') return 'discover'
   if (first === 'feed') return 'feed'
   if (first === 'explore') return 'explore'
   if (first === 'on-this-day') return 'on-this-day'

@@ -1,11 +1,20 @@
 /**
  * Transactional email via the Resend HTTP API — plain fetch, no SDK.
- * Three sends exist, total: the magic link, the ~2-weeks-out expiry
- * reminder, and one gentle post-expiry note. That is the whole email
- * surface of the No-Inertia model; nothing here is a campaign.
+ * Three sends to people exist, total: the magic link, the ~2-weeks-out
+ * expiry reminder, and one gentle post-expiry note. That is the whole
+ * email surface of the No-Inertia model; nothing here is a campaign.
+ * The one other send goes to the site's owner, never to a visitor: the
+ * weekly summary of anonymous totals (lib/report; Dec 4 2026). The
+ * privacy page lists all four — change one, check the other.
  */
 
 const RESEND_ENDPOINT = 'https://api.resend.com/emails'
+/**
+ * How long a send may take. Without a limit a stalled reply could hold
+ * a scheduled function until the host stops it — and a weekly summary
+ * that did go out would never be marked as sent, so it would go again.
+ */
+const SEND_TIMEOUT_MS = 10_000
 
 export function emailConfigured(): boolean {
   return Boolean(process.env.RESEND_API_KEY)
@@ -35,6 +44,7 @@ async function sendEmail(args: {
         subject: args.subject,
         text: args.text,
       }),
+      signal: AbortSignal.timeout(SEND_TIMEOUT_MS),
     })
     if (!res.ok) {
       console.error('Resend send failed:', res.status, await res.text())
@@ -111,4 +121,16 @@ export function sendExpiryFollowup(args: {
       "Either way, this is the last note we'll send about it.",
     ].join('\n'),
   })
+}
+
+/**
+ * The weekly summary of totals (lib/report/layout.ts), to the owner's
+ * address from the WEEKLY_REPORT_TO setting (lib/report/recipient.ts).
+ */
+export function sendOwnerSummary(args: {
+  to: string
+  subject: string
+  text: string
+}): Promise<boolean> {
+  return sendEmail(args)
 }

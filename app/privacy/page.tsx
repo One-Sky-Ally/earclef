@@ -19,7 +19,12 @@ export const metadata: Metadata = {
  * 30 days (lib/play/queue/cacheEntry.ts + sweep.ts); play/save/share
  * counts are lib/tally/ (Nov 22 2026); Discover "Played" marks are
  * lib/discover/played.ts (browser; sent only when signed in) and
- * FanRecord.discoverPlayed via /api/fan/played (Nov 23 2026). Change the
+ * FanRecord.discoverPlayed via /api/fan/played (Nov 23 2026); the weekly
+ * summary to the owner is lib/report/ — its Cloudflare figures
+ * (lib/report/cloudflare.ts: visits, page views, countries, sending
+ * sites), the new-account count (lib/fans/store.ts listFanCreatedDates,
+ * dates only), what it keeps (lib/report/store.ts) and its send
+ * (lib/membership/email.ts sendOwnerSummary) (Dec 4 2026). Change the
  * code, check this page.
  */
 export default function PrivacyPage() {
@@ -116,9 +121,10 @@ export default function PrivacyPage() {
             <p>
               We use Cloudflare Web Analytics to count page views in
               aggregate — which pages get read, roughly how many people
-              visit. It sets no cookies, uses no fingerprinting, and
-              cannot follow you as an individual, here or anywhere else.
-              We see totals, never people.
+              visit, which countries those visits come from, and which
+              websites sent them here. It sets no cookies, uses no
+              fingerprinting, and cannot follow you as an individual,
+              here or anywhere else. We see totals, never people.
             </p>
             <p>
               We also count how often songs are played, saved and shared, so
@@ -131,6 +137,21 @@ export default function PrivacyPage() {
               Global Privacy Control or Do Not Track, nothing is counted.
             </p>
             <p>
+              We also count how many new accounts are created each week.
+              It is a number and nothing else: the count uses only the
+              date each account was created, never whose it is or what is
+              in it.
+            </p>
+            <p>
+              Once a week these totals — visits and page views, the
+              countries and websites visits came from, plays, saves and
+              shares, and the number of new accounts — are put into a
+              short summary and emailed to the site&rsquo;s owner. The
+              summary holds totals only; nothing in it is about any one
+              visitor or account. So that one week can be set beside the
+              next, we keep each week&rsquo;s visit and page-view totals.
+            </p>
+            <p>
               If part of the site breaks in your browser, it sends a short
               error report — what failed, and your browser&rsquo;s name and
               version — to our server logs so it can be fixed. It carries
@@ -141,7 +162,10 @@ export default function PrivacyPage() {
             <p>
               We send sign-in links when you ask for one, one reminder
               before a membership year ends, and one note after it ends.
-              Nothing renews on its own, and there is no mailing list.
+              Nothing renews on its own, and there is no mailing list. The
+              only other email the site sends is the weekly summary of
+              totals described above, and that goes to the site&rsquo;s
+              owner, never to you.
             </p>
 
             <h2>Payments</h2>
@@ -166,7 +190,9 @@ export default function PrivacyPage() {
               The site runs on Netlify, email goes through Resend,
               payments go through Stripe, aggregate page counts go
               through Cloudflare, play, save and share totals are kept on
-              Netlify, and songs play through YouTube (Google).
+              Netlify, the weekly summary of totals is sent through Resend
+              to the owner&rsquo;s own inbox, and songs play through
+              YouTube (Google).
               Nobody&rsquo;s data is sold, shared, or used for anything
               beyond running the features described above.
             </p>

@@ -1,0 +1,248 @@
+/**
+ * One week of Cloudflare Web Analytics for the site, read through
+ * Cloudflare's GraphQL Analytics API with a read-only key the owner
+ * sets (CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID). It asks for
+ * totals only — per day, per page address, per country, per sending
+ * site — which is all Cloudflare holds: no visitor is in the answer.
+ * Page addresses are folded into sections before anything is written
+ * down (lib/report/summary.ts); they never reach the email.
+ *
+ * Without the key the answer is "not-configured"; a silent or refusing
+ * Cloudflare is "failed" with the reason. Neither is ever a zero.
+ */
+import { weekInstants, type ReportWeek } from './week'
+
+const ENDPOINT = 'https://api.cloudflare.com/client/v4/graphql'
+const DATASET = 'rumPageloadEventsAdaptiveGroups'
+/** The address visitors use; Cloudflare files its counts under it. */
+export const SITE_HOST = 'earclef.com'
+
+/** Rows asked for per list. A full page list is reported as partial. */
+export const PATH_LIMIT = 1000
+const DAY_LIMIT = 31
+const COUNTRY_LIMIT = 300
+const REFERRER_LIMIT = 500
+
+// Two tries of six seconds, plus the email send's ten, stay well inside
+// the thirty seconds a scheduled function is given.
+const ATTEMPTS = 2
+const TIMEOUT_MS = 6000
+const DETAIL_LENGTH = 300
+
+const ACCOUNT_SHAPE = /^[0-9a-f]{32}$/
+const HOST_SHAPE = /^[a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)+$/
+const INSTANT_SHAPE = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/
+
+export interface CloudflareWeek {
+  /** Only days with at least one page view. */
+  days: { day: string; visits: number; pageViews: number }[]
+  paths: { path: string; pageViews: number }[]
+  /** False when the page list came back full, so some pages are missing. */
+  pathsComplete: boolean
+  countries: { name: string; visits: number }[]
+  /** Host of the sending site; "" is a direct arrival. */
+  referrers: { host: string; visits: number }[]
+  /** True when Cloudflare sampled the week, so its figures are estimates. */
+  sampled: boolean
+}
+
+export type CloudflareResult =
+  | { status: 'ok'; data: CloudflareWeek }
+  | { status: 'not-configured' }
+  | { status: 'failed'; reason: string; detail?: string }
+
+export type CloudflareEnv = Record<string, string | undefined>
+
+interface QueryArgs {
+  accountTag: string
+  host: string
+  from: string
+  until: string
+}
+
+/**
+ * The GraphQL question. Values are written into the text, so each one
+ * must match its plain shape first — nothing else can get in.
+ */
+export function cloudflareQuery({ accountTag, host, from, until }: QueryArgs): string {
+  if (!ACCOUNT_SHAPE.test(accountTag)) throw new Error('The account id is not in the expected form')
+  if (!HOST_SHAPE.test(host)) throw new Error('The site address is not in the expected form')
+  if (!INSTANT_SHAPE.test(from) || !INSTANT_SHAPE.test(until)) {
+    throw new Error('The week is not in the expected form')
+  }
+  const filter = `{ datetime_geq: "${from}", datetime_lt: "${until}", requestHost: "${host}", bot: 0 }`
+  const list = (limit: number, order: string) =>
+    `${DATASET}(filter: ${filter}, limit: ${limit}, orderBy: [${order}])`
+  return `{
+  viewer {
+    accounts(filter: { accountTag: "${accountTag}" }) {
+      byDay: ${list(DAY_LIMIT, 'date_ASC')} {
+        count
+        sum { visits }
+        avg { sampleInterval }
+        dimensions { date }
+      }
+      byPath: ${list(PATH_LIMIT, 'count_DESC')} {
+        count
+        dimensions { requestPath }
+      }
+      byCountry: ${list(COUNTRY_LIMIT, 'sum_visits_DESC')} {
+        count
+        sum { visits }
+        dimensions { countryName }
+      }
+      byReferrer: ${list(REFERRER_LIMIT, 'sum_visits_DESC')} {
+        count
+        sum { visits }
+        dimensions { refererHost }
+      }
+    }
+  }
+}`
+}
+
+type Json = Record<string, unknown>
+
+const isRecord = (value: unknown): value is Json =>
+  typeof value === 'object' && value !== null && !Array.isArray(value)
+
+function total(value: unknown, what: string): number {
+  if (typeof value !== 'number' || !Number.isFinite(value) || value < 0) {
+    throw new Error(`Cloudflare's answer has ${what} that is not a count`)
+  }
+  return Math.round(value)
+}
+
+function field(row: Json, group: string, name: string): unknown {
+  const inner = row[group]
+  return isRecord(inner) ? inner[name] : undefined
+}
+
+function label(row: Json, name: string): string {
+  const value = field(row, 'dimensions', name)
+  if (typeof value !== 'string') throw new Error(`Cloudflare's answer has a row with no ${name}`)
+  return value
+}
+
+function rows(account: Json, name: string): Json[] {
+  const list = account[name]
+  if (!Array.isArray(list) || !list.every(isRecord)) {
+    throw new Error(`Cloudflare's answer has no "${name}" list`)
+  }
+  return list
+}
+
+function firstError(body: Json): string | null {
+  const { errors } = body
+  if (!Array.isArray(errors) || errors.length === 0) return null
+  const [first] = errors
+  const message = isRecord(first) && typeof first.message === 'string' ? first.message : 'no message'
+  return message.slice(0, DETAIL_LENGTH)
+}
+
+const visitsOf = (row: Json): number => total(field(row, 'sum', 'visits'), 'visits')
+
+/** Cloudflare's answer as plain totals; throws with the reason when it is anything else. */
+export function parseCloudflare(body: unknown): CloudflareWeek {
+  if (!isRecord(body)) throw new Error("Cloudflare's answer was not readable")
+  const error = firstError(body)
+  if (error) throw new Error(`Cloudflare answered with an error: ${error}`)
+  const viewer = isRecord(body.data) ? body.data.viewer : undefined
+  const accounts = isRecord(viewer) ? viewer.accounts : undefined
+  const account = Array.isArray(accounts) ? accounts[0] : undefined
+  if (!isRecord(account)) throw new Error("Cloudflare's answer has no account in it")
+
+  const byDay = rows(account, 'byDay')
+  const byPath = rows(account, 'byPath')
+  return {
+    days: byDay.map((row) => ({
+      day: label(row, 'date'),
+      visits: visitsOf(row),
+      pageViews: total(row.count, 'page views'),
+    })),
+    paths: byPath.map((row) => ({
+      path: label(row, 'requestPath'),
+      pageViews: total(row.count, 'page views'),
+    })),
+    pathsComplete: byPath.length < PATH_LIMIT,
+    countries: rows(account, 'byCountry')
+      .map((row) => ({ name: label(row, 'countryName'), visits: visitsOf(row) }))
+      .filter((row) => row.visits > 0),
+    referrers: rows(account, 'byReferrer')
+      .map((row) => ({ host: label(row, 'refererHost'), visits: visitsOf(row) }))
+      .filter((row) => row.visits > 0),
+    sampled: byDay.some((row) => {
+      const interval = field(row, 'avg', 'sampleInterval')
+      return typeof interval === 'number' && interval > 1
+    }),
+  }
+}
+
+export function cloudflareKeys(
+  env: CloudflareEnv,
+): { token: string; accountTag: string } | null {
+  const token = env.CLOUDFLARE_API_TOKEN?.trim()
+  const accountTag = env.CLOUDFLARE_ACCOUNT_ID?.trim().toLowerCase()
+  return token && accountTag ? { token, accountTag } : null
+}
+
+/**
+ * Sends one GraphQL question. Returns the parsed body, or null when
+ * Cloudflare stayed silent (asked ATTEMPTS times). The key travels only
+ * in the Authorization header.
+ */
+export async function askCloudflare(
+  query: string,
+  token: string,
+  fetcher: typeof fetch,
+): Promise<unknown | null> {
+  for (let attempt = 0; attempt < ATTEMPTS; attempt++) {
+    try {
+      const response = await fetcher(ENDPOINT, {
+        method: 'POST',
+        headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ query }),
+        signal: AbortSignal.timeout(TIMEOUT_MS),
+      })
+      // A refusal still carries a JSON body saying why; a 5xx is worth another try.
+      if (response.status >= 500) continue
+      return await response.json()
+    } catch {
+      // Silence, a timeout or an unreadable body: ask again.
+    }
+  }
+  return null
+}
+
+const withoutKey = (text: string, token: string): string =>
+  text.split(token).join('[key]').slice(0, DETAIL_LENGTH)
+
+export async function fetchCloudflareWeek(
+  week: ReportWeek,
+  env: CloudflareEnv = process.env,
+  fetcher: typeof fetch = fetch,
+): Promise<CloudflareResult> {
+  const keys = cloudflareKeys(env)
+  if (!keys) return { status: 'not-configured' }
+  let query: string
+  try {
+    query = cloudflareQuery({ accountTag: keys.accountTag, host: SITE_HOST, ...weekInstants(week) })
+  } catch (error) {
+    return { status: 'failed', reason: (error as Error).message }
+  }
+  const body = await askCloudflare(query, keys.token, fetcher)
+  if (body === null) return { status: 'failed', reason: 'Cloudflare did not answer' }
+  try {
+    return { status: 'ok', data: parseCloudflare(body) }
+  } catch (error) {
+    const detail = withoutKey((error as Error).message, keys.token)
+    const refused = detail.startsWith('Cloudflare answered with an error')
+    return {
+      status: 'failed',
+      reason: refused
+        ? 'Cloudflare answered with an error'
+        : "Cloudflare's answer was not in the expected form",
+      detail,
+    }
+  }
+}

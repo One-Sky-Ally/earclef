@@ -14,6 +14,15 @@ test('sections come from the first part of the path only', () => {
   assert.equal(sectionOf('/something/deeper'), 'other')
 })
 
+test('Discover is its own section, past picks included', () => {
+  assert.equal(sectionOf('/discover'), 'discover')
+  assert.equal(sectionOf('/discover/past'), 'discover')
+  assert.equal(sectionOf('/discover?from=feed'), 'discover')
+  assert.ok(isTallySection('discover'))
+  // An artist whose page address merely starts the same way is still an artist page.
+  assert.equal(sectionOf('/discovery-band'), 'artist')
+})
+
 test('only known kinds and sections are accepted', () => {
   assert.ok(isTallyKind('play'))
   assert.ok(!isTallyKind('view'))

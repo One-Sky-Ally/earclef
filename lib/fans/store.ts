@@ -10,7 +10,7 @@
 import { randomBytes } from 'node:crypto'
 import { getStore } from '@netlify/blobs'
 import { followTiers, isArtistTier, type ArtistTier } from '../tiers'
-import { normalizeEmail } from '../membership/types'
+import { EMAIL_PATTERN, normalizeEmail } from '../membership/types'
 import { mbidOfKey, promoteRostered, type PagelessArtist } from './artistKeys'
 import { ensureFollowNumber } from './followNumbers'
 import {
@@ -73,6 +73,7 @@ export interface FanRecord {
 }
 
 const MAX_FOLLOWS = 200
+const CREATED_DATES_BATCH = 50
 export const MAX_DISPLAY_NAME = 40
 
 // Dev fallback state lives on globalThis: Next dev compiles route
@@ -99,6 +100,39 @@ export async function getFan(email: string): Promise<FanRecord | null> {
       null) as FanRecord | null
   } catch {
     return devFans.get(key) ?? null
+  }
+}
+
+/**
+ * When each account was created — the dates and nothing else. The
+ * weekly summary counts how many fall in the week (lib/report/
+ * accounts.ts); the privacy page says exactly that. Share and
+ * first-fan-number entries live in the same store under other keys, so
+ * only keys that are an email address are accounts. Null when the store
+ * could not be read and there is no local dev data to stand in.
+ */
+export async function listFanCreatedDates(): Promise<string[] | null> {
+  try {
+    const listing = await store().list()
+    const keys = listing.blobs.map((blob) => blob.key).filter((key) => EMAIL_PATTERN.test(key))
+    let created: string[] = []
+    // A batch at a time, so a large number of accounts is never read all at once.
+    for (let from = 0; from < keys.length; from += CREATED_DATES_BATCH) {
+      const records = await Promise.all(
+        keys
+          .slice(from, from + CREATED_DATES_BATCH)
+          .map((key) => store().get(key, { type: 'json' }) as Promise<FanRecord | null>),
+      )
+      created = [
+        ...created,
+        ...records.flatMap((record) =>
+          typeof record?.createdAt === 'string' ? [record.createdAt] : [],
+        ),
+      ]
+    }
+    return created
+  } catch {
+    return devFans.size > 0 ? [...devFans.values()].map((record) => record.createdAt) : null
   }
 }
 
