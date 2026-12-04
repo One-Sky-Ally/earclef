@@ -1,0 +1,1956 @@
+{
+ "about": "Owner request, Dec 3 2026: verify each of the 276 artists held on Dec 2 2026 (data/origin-held.json) and bring back only those with evidence they made music in the country they were listed under. Released cases went back through scripts/hold-origin-foreign-catalog.mjs --release; the rest stay held.",
+ "standard": "Made music there: lived or was based there while making music, recorded there, or played there regularly as part of the local scene. Not enough: a release on a label based there, a local pressing or licensed edition of music made elsewhere, a single concert, festival or tour stop (even with a live album), chart success, honorary titles.",
+ "sources": "Discogs dump (profile, every release, credits), MusicBrainz (dump + API relations), Wikidata (birth, residence, formation, work places), Wikipedia (English and the local language, full text), and targeted web research for the open cases; identity checked by ID, never by name. Every released case was hand-checked by a separate reviewer reading the cited sources.",
+ "reviewedOn": "2026-12-04",
+ "counts": {
+  "reviewed": 276,
+  "released": 11,
+  "held": 265
+ },
+ "cases": [
+  {
+   "caseKey": "TT|dg|701295",
+   "name": "Winston Jones",
+   "country": "TT",
+   "verdict": "held",
+   "reason": "No source places their music-making in Trinidad & Tobago. The only link is one release issued in Trinidad & Tobago (Strakers Recording), among 66 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Jamaican reggae artist/producer, Jamaica, JM."
+  },
+  {
+   "caseKey": "VN|dg|3206423",
+   "name": "譚順成",
+   "country": "VN",
+   "verdict": "held",
+   "reason": "No source places their music-making in Vietnam. The only link is one release issued in Vietnam (百代唱片), among 120 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Taiwan, TW."
+  },
+  {
+   "caseKey": "FJ|dg|6992540",
+   "name": "Manila Ice",
+   "country": "FJ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Fiji. The only link is 3 releases issued in Fiji (永遠に B O G U S // COLLECTIVE, Bogus Collective), among 33 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Formally \"Manila Ice\", Denver, US."
+  },
+  {
+   "caseKey": "AL|dg|2322342",
+   "name": "Tomy Montana",
+   "country": "AL",
+   "verdict": "held",
+   "reason": "No source places their music-making in Albania. The only link is one release issued in Albania (Gramma Rec): a label or pressing there, not music made there. MusicBrainz: Kovács Tamás, Hungary, HU."
+  },
+  {
+   "caseKey": "XK|dg|3630515",
+   "name": "Primal Beat",
+   "country": "XK",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kosovo. The only link is one release issued in Kosovo (TMM Records): a label or pressing there, not music made there. MusicBrainz: Lugano, CH."
+  },
+  {
+   "caseKey": "NI|dg|867991",
+   "name": "George Weldon",
+   "country": "NI",
+   "verdict": "held",
+   "reason": "No source places their music-making in Nicaragua. The only link is one release issued in Nicaragua (Odeon), among 302 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: conductor, United Kingdom, GB."
+  },
+  {
+   "caseKey": "AL|dg|751609",
+   "name": "Chappell",
+   "country": "AL",
+   "verdict": "held",
+   "reason": "No source places their music-making in Albania. The only link is one release issued in Albania (Gramma Rec), among 32 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Netherlands, NL."
+  },
+  {
+   "caseKey": "KZ|dg|7072157",
+   "name": "Seethr",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is one release issued in Kazakhstan (Red Truth Records): a label or pressing there, not music made there. MusicBrainz: Belgian sludge / black metal band, Belgium, BE."
+  },
+  {
+   "caseKey": "XK|dg|5297096",
+   "name": "Ricky Cross",
+   "country": "XK",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kosovo. The only link is 3 releases issued in Kosovo (TMM Records), among 27 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Techno Producer, Viana do Castelo, PT."
+  },
+  {
+   "caseKey": "LY|dg|3820391",
+   "name": "أمين عبد القادر",
+   "country": "LY",
+   "verdict": "held",
+   "reason": "All his singles came out on Bourini Records of Benghazi but were manufactured by Sono Cairo; no source places him or the recordings in Libya. MusicBrainz: Sheikh Amin Abdel Qader, Alexandria, EG."
+  },
+  {
+   "caseKey": "TT|dg|1727573",
+   "name": "Ophélia Olivaccé-Marie",
+   "country": "TT",
+   "verdict": "held",
+   "reason": "No source places their music-making in Trinidad & Tobago. The only link is one release issued in Trinidad & Tobago (Saultone), among 30 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Ophelia Marie, Dominican singer, Dominica, DM."
+  },
+  {
+   "caseKey": "PY|dg|2562988",
+   "name": "Hugo Bistolfi",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "Argentine keyboardist living in Capilla del Monte; “Viaje al Cosmos – Paraguay” (2018) features six Paraguayan singers on a Paraguayan label and had a launch show there, but no source says where it was recorded, and one launch concert does not count. MusicBrainz: Argentina, AR."
+  },
+  {
+   "caseKey": "CM|dg|3696327",
+   "name": "Pambou-Tchicaya Tchico",
+   "country": "CM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Cameroon. The only link is one release issued in Cameroon (Disques Africambiance), among 77 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Congolese musician, Congo, CG."
+  },
+  {
+   "caseKey": "CD|dg|466636",
+   "name": "Franco Rago",
+   "country": "CD",
+   "verdict": "held",
+   "reason": "Italian producer; the one Zairean single on his Discogs page (CEFA) does not fit his career and looks misattributed. MusicBrainz: Italy, IT."
+  },
+  {
+   "caseKey": "PY|dg|3918794",
+   "name": "RRayen",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is one release issued in Paraguay (Pohañaná Records): a label or pressing there, not music made there. MusicBrainz: Argentina, AR."
+  },
+  {
+   "caseKey": "ZM|dg|1774544",
+   "name": "Bozi Boziana",
+   "country": "ZM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Zambia. The only link is 3 releases issued in Zambia (Editions Veve International, Not On Label), among 98 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: singer, Kinshasa, CD."
+  },
+  {
+   "caseKey": "KZ|dg|8161475",
+   "name": "Morbid Gorgeous Girl",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is one release issued in Kazakhstan (Impaled Ximena Records): a label or pressing there, not music made there. MusicBrainz: Costa Rica, CR."
+  },
+  {
+   "caseKey": "AM|dg|9699919",
+   "name": "Hedström & Pflug",
+   "country": "AM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Armenia. The only link is one release issued in Armenia (Death Bell Records): a label or pressing there, not music made there. MusicBrainz: Heidelberg, DE."
+  },
+  {
+   "caseKey": "ZM|dg|30719",
+   "name": "Maze Featuring Frankie Beverly",
+   "country": "ZM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Zambia. The only link is one release issued in Zambia (Capitol Records), among 520 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: US funk/disco group, featuring Frankie Beverly, San Francisco, US."
+  },
+  {
+   "caseKey": "ZM|dg|3480905",
+   "name": "Sunburst",
+   "country": "ZM",
+   "verdict": "released",
+   "evidence": "Moved to Zambia and recorded there: “In 1974, Sunburst met Zambian musician Rikki Ililonga … and he invited them to Zambia”; first full album made “in 1976 in Lusaka”; Ave Africa credits “Recorded At: DB Studios, Lusaka”. Two members are already on Ear Clef under Zambia.",
+   "source": "https://www.discogs.com/artist/3480905 (profile and the Ave Africa credits)"
+  },
+  {
+   "caseKey": "GH|dg|307015",
+   "name": "Segun Bucknor & His Revolution",
+   "country": "GH",
+   "verdict": "held",
+   "reason": "No source places their music-making in Ghana. The only link is one release issued in Ghana (Polydor): a label or pressing there, not music made there. MusicBrainz: Nigeria, NG."
+  },
+  {
+   "caseKey": "GH|dg|1536122",
+   "name": "The Flames",
+   "country": "GH",
+   "verdict": "held",
+   "reason": "No source places their music-making in Ghana. The only link is one release issued in Ghana (Fontana), among 89 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: 1960s-1970s South African/UK/US band, South Africa, ZA."
+  },
+  {
+   "caseKey": "LK|dg|1372316",
+   "name": "Juan Deminicis",
+   "country": "LK",
+   "verdict": "held",
+   "reason": "No source places their music-making in Sri Lanka. The only link is one release issued in Sri Lanka (Serendeep), among 50 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Electronic music DJ & producer from Buenos Aires, Argentina, Buenos Aires, AR."
+  },
+  {
+   "caseKey": "MD|dg|6597831",
+   "name": "Jaki Nelson",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is one release issued in Moldova (Find Your Harmony): a label or pressing there, not music made there. MusicBrainz: Los Angeles, US."
+  },
+  {
+   "caseKey": "ZM|dg|2999094",
+   "name": "Lady Isa",
+   "country": "ZM",
+   "verdict": "held",
+   "reason": "The Zambian records (Kariba) are local editions of albums also issued in Zaire/France, Kenya, Zimbabwe and South Africa; “Malembe” was recorded in Belgium. No source places her in Zambia. MusicBrainz: Congolese/Zairean singer, Democratic Republic of the Congo, CD."
+  },
+  {
+   "caseKey": "ZM|dg|1811307",
+   "name": "Faya Tess",
+   "country": "ZM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Zambia. The only link is one release issued in Zambia (Genidia), among 43 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Democratic Republic of the Congo, CD."
+  },
+  {
+   "caseKey": "GA|dg|1787599",
+   "name": "Musique Des Gardiens De La Paix",
+   "country": "GA",
+   "verdict": "held",
+   "reason": "No source places their music-making in Gabon. The only link is one release issued in Gabon (Not On Label), among 181 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: subgroup, Paris, FR."
+  },
+  {
+   "caseKey": "KZ|dg|5922084",
+   "name": "Sangue Nero",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is one release issued in Kazakhstan (Narcoleptica Productions): a label or pressing there, not music made there. MusicBrainz: Italy, IT."
+  },
+  {
+   "caseKey": "QA|dg|1589023",
+   "name": "Danny Serrano",
+   "country": "QA",
+   "verdict": "held",
+   "reason": "No source places their music-making in Qatar. The only link is one release issued in Qatar (Superstitious), among 62 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Spanish DJ/producer based in Madrid, Madrid, ES."
+  },
+  {
+   "caseKey": "AM|dg|3620818",
+   "name": "Sontraud Speidel",
+   "country": "AM",
+   "verdict": "held",
+   "reason": "German pianist on an “Armenian Classics” album issued by an Armenian label; no source says it was recorded in Armenia. MusicBrainz: pianist/teacher, Germany, DE."
+  },
+  {
+   "caseKey": "KZ|dg|2795163",
+   "name": "Six-Score",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is one release issued in Kazakhstan (Red Truth Productions): a label or pressing there, not music made there. MusicBrainz: Austrian grindcore, Austria, AT."
+  },
+  {
+   "caseKey": "AL|dg|541917",
+   "name": "Michael Lepond",
+   "country": "AL",
+   "verdict": "held",
+   "reason": "American bassist (Symphony X) guesting on an Albanian artist's self-released album; no sign he worked in Albania. MusicBrainz: United States, US."
+  },
+  {
+   "caseKey": "GH|dg|348505",
+   "name": "Harvey Scales",
+   "country": "GH",
+   "verdict": "held",
+   "reason": "No source places their music-making in Ghana. The only link is one release issued in Ghana (Polydor Records Limited (Ghana)), among 72 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: United States, US."
+  },
+  {
+   "caseKey": "XK|dg|5684494",
+   "name": "Ana Rs",
+   "country": "XK",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kosovo. The only link is one release issued in Kosovo (TMM Records): a label or pressing there, not music made there. MusicBrainz: Techno DJ and producer, Herceg Novi, ME."
+  },
+  {
+   "caseKey": "MD|dg|7002840",
+   "name": "Sișu Tudor",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "Bucharest rapper (La Familia); his debut had a Moldovan edition, nothing places him in Moldova. MusicBrainz: Romanian artist, Romania, RO."
+  },
+  {
+   "caseKey": "NP|dg|2727322",
+   "name": "Dáša Fon Fľaša",
+   "country": "NP",
+   "verdict": "held",
+   "reason": "No source places their music-making in Nepal. The only link is one release issued in Nepal (Burina Records): a label or pressing there, not music made there. MusicBrainz: Slovak acoustic punk performer, owner of the Burina Records., Slovakia, SK."
+  },
+  {
+   "caseKey": "PY|dg|3772755",
+   "name": "Desangre",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is one release issued in Paraguay (Headbanger Force Productions): a label or pressing there, not music made there. MusicBrainz: Death Metal Band, Mexico, MX."
+  },
+  {
+   "caseKey": "KZ|dg|2827826",
+   "name": "Alex Zadvorniy",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is one release issued in Kazakhstan (TLRecords): a label or pressing there, not music made there. MusicBrainz: techno producer, Ukraine, UA."
+  },
+  {
+   "caseKey": "PY|dg|589134",
+   "name": "Radek Kopel",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is 5 releases issued in Paraguay (Korova HTM Rec, Poco Creativo Records), among 784 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: noise musician, Most, CZ."
+  },
+  {
+   "caseKey": "KZ|dg|4763300",
+   "name": "Psychic Dose",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is one release issued in Kazakhstan (Narcoleptica Productions): a label or pressing there, not music made there. MusicBrainz: Fort Myers, US."
+  },
+  {
+   "caseKey": "AM|dg|6787711",
+   "name": "Bynomic",
+   "country": "AM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Armenia. The only link is one release issued in Armenia (Kitchen Recordings (2)), among 20 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: electronic music producer, Rüti, CH."
+  },
+  {
+   "caseKey": "BZ|dg|4924229",
+   "name": "Jizz",
+   "country": "BZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Belize. The only link is one release issued in Belize (Mind & Me Music), among 20 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: DJ and producer from south of Mexico, Yucatán, MX."
+  },
+  {
+   "caseKey": "FJ|dg|6341124",
+   "name": "Generaction X",
+   "country": "FJ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Fiji. The only link is one release issued in Fiji (永遠に B O G U S // COLLECTIVE), among 73 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: vaporwave, Amsterdam, NL."
+  },
+  {
+   "caseKey": "KZ|dg|5948619",
+   "name": "Shitstormtrooper",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is one release issued in Kazakhstan (Red Truth Records): a label or pressing there, not music made there. MusicBrainz: Houston, TX powerviolence, Houston, US."
+  },
+  {
+   "caseKey": "SR|dg|3447292",
+   "name": "Is Haryanto",
+   "country": "SR",
+   "verdict": "held",
+   "reason": "No source places their music-making in Suriname. The only link is one release issued in Suriname (MFP Records): a label or pressing there, not music made there. MusicBrainz: Indonesia, ID."
+  },
+  {
+   "caseKey": "AM|dg|7468964",
+   "name": "Nicolas Leonelli",
+   "country": "AM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Armenia. The only link is one release issued in Armenia (Kitchen Recordings (2)): a label or pressing there, not music made there. MusicBrainz: DJ/producer, Buenos Aires, AR."
+  },
+  {
+   "caseKey": "AM|dg|5226876",
+   "name": "Dylan Deck",
+   "country": "AM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Armenia. The only link is one release issued in Armenia (Kitchen Recordings (2)): a label or pressing there, not music made there. MusicBrainz: DJ/producer, Ħamrun, MT."
+  },
+  {
+   "caseKey": "XK|dg|5051316",
+   "name": "Pushmann",
+   "country": "XK",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kosovo. The only link is one release issued in Kosovo (TMM Records), among 40 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Spanish techno DJ/producer Victor M. Villa, Spain, ES."
+  },
+  {
+   "caseKey": "PY|dg|124497",
+   "name": "Joe Cocker",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is 2 releases issued in Paraguay (IFSA), among 4186 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: United Kingdom, GB."
+  },
+  {
+   "caseKey": "NP|dg|179738",
+   "name": "Jean-Philippe Rykiel",
+   "country": "NP",
+   "verdict": "held",
+   "reason": "French keyboardist on “The Lama's Chant” (Sony Classical); no source places the recording in Nepal. MusicBrainz: France, FR."
+  },
+  {
+   "caseKey": "PY|dg|87582",
+   "name": "Enrique Iglesias",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is one release issued in Paraguay (Lating Music), among 1561 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Spanish pop singer, Spain, ES."
+  },
+  {
+   "caseKey": "MD|dg|5855785",
+   "name": "Flavigula",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is one release issued in Moldova (Silent Flow): a label or pressing there, not music made there. MusicBrainz: Earth, US."
+  },
+  {
+   "caseKey": "TT|dg|4892076",
+   "name": "Naked Feet",
+   "country": "TT",
+   "verdict": "held",
+   "reason": "A cadence-lypso band from Dominica; the Trinidad issue is credited “Produced At: KH Records” and its title track had already appeared on their 1970 Dominica LP. No source places a session in Trinidad. MusicBrainz: Cadense lypso band from Dominica., Dominica, DM."
+  },
+  {
+   "caseKey": "KZ|dg|9155578",
+   "name": "Catharsis Fatalis",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is one release issued in Kazakhstan (Narcoleptica Productions): a label or pressing there, not music made there. MusicBrainz: Belgian black metal, Belgium, BE."
+  },
+  {
+   "caseKey": "ZM|dg|1272023",
+   "name": "Toto Guillaume",
+   "country": "ZM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Zambia. The only link is one release issued in Zambia (New Afrika), among 23 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Cameroon, CM."
+  },
+  {
+   "caseKey": "MD|dg|3732228",
+   "name": "Alexey Union",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is 2 releases issued in Moldova (Moom Records), among 66 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Russian DJ/producer, Sankt-Peterburg, RU."
+  },
+  {
+   "caseKey": "PY|dg|69722",
+   "name": "Lionel Richie",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is one release issued in Paraguay (Motown), among 2234 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: United States, US."
+  },
+  {
+   "caseKey": "TT|dg|423959",
+   "name": "Ranford \"Rannie Bop\" Williams",
+   "country": "TT",
+   "verdict": "held",
+   "reason": "No source places their music-making in Trinidad & Tobago. The only link is one release issued in Trinidad & Tobago (Pama Records), among 65 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Jamaica, JM."
+  },
+  {
+   "caseKey": "ZM|dg|77007",
+   "name": "Margaret Singana",
+   "country": "ZM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Zambia. The only link is one release issued in Zambia (R & T), among 175 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: South Africa, ZA."
+  },
+  {
+   "caseKey": "PY|dg|4050642",
+   "name": "Sepulchral Voices",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is one release issued in Paraguay (Necroblasphemy Productions): a label or pressing there, not music made there. MusicBrainz: Belgian trash / black metal band, Belgium, BE."
+  },
+  {
+   "caseKey": "SN|dg|1017937",
+   "name": "Sekou Bembeya Diabate",
+   "country": "SN",
+   "verdict": "held",
+   "reason": "No source places their music-making in Senegal. The only link is one release issued in Senegal (Not On Label): a label or pressing there, not music made there. MusicBrainz: Guinea, GN."
+  },
+  {
+   "caseKey": "MD|dg|913883",
+   "name": "Titus1",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is 2 releases issued in Moldova (Deeper Harmonies), among 106 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Chilean house/electro producer & DJ based in Canada, Calgary, CA."
+  },
+  {
+   "caseKey": "AM|dg|3412161",
+   "name": "Adiss Harmandian",
+   "country": "AM",
+   "verdict": "held",
+   "reason": "Armenian-diaspora singer based in Beirut, then Los Angeles; “Adiss in Yerevan” is a title on a US label with no recording place given, and his Armenian links in the sources are awards. MusicBrainz: Lebanese-Armenian pop singer, Los Angeles, US."
+  },
+  {
+   "caseKey": "MD|dg|6741896",
+   "name": "Daijo",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is one release issued in Moldova (Find Your Harmony): a label or pressing there, not music made there. MusicBrainz: Vancouver, CA."
+  },
+  {
+   "caseKey": "ZM|dg|2902117",
+   "name": "Orchestre Sega Sega",
+   "country": "ZM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Zambia. The only link is one release issued in Zambia (Mutomboko Records), among 41 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Kenya, KE."
+  },
+  {
+   "caseKey": "PY|dg|2613760",
+   "name": "Inti Raymi",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "The Discogs page mixes several unrelated “Inti Raymi” acts (a Bolivian duo recording in the UK, Peruvian, French and German items); the Paraguayan release is an uncredited pan-flute covers album tied to none of them. MusicBrainz: Bahía Blanca, AR."
+  },
+  {
+   "caseKey": "VN|dg|1955988",
+   "name": "Agnes Chan",
+   "country": "VN",
+   "verdict": "held",
+   "reason": "No source places their music-making in Vietnam. The only link is one release issued in Vietnam (樂風), among 196 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Hong Kong, HK."
+  },
+  {
+   "caseKey": "FJ|dg|12308935",
+   "name": "dystopian exoplanet",
+   "country": "FJ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Fiji. The only link is 2 releases issued in Fiji (Bogus Collective): a label or pressing there, not music made there. MusicBrainz: South Carolina, US."
+  },
+  {
+   "caseKey": "SN|dg|1135474",
+   "name": "Tata Dindin",
+   "country": "SN",
+   "verdict": "held",
+   "reason": "Gambian kora player based in Europe since 1992; one cassette was mixed and duplicated at Studio 2000 in Dakar, but no source says it was recorded there or that he worked in Senegal regularly. MusicBrainz: Gambia, GM."
+  },
+  {
+   "caseKey": "BJ|dg|4266717",
+   "name": "Achille Johnny",
+   "country": "BJ",
+   "verdict": "released",
+   "evidence": "Member of T.P. Orchestre Poly-Rythmo (Cotonou) in 1967 per MusicBrainz, and all five of his releases were issued in Dahomey/Benin (Achille Johnny et Son Ensemble).",
+   "source": "https://musicbrainz.org/artist/5014b243-003c-4616-870f-42a0df923aff"
+  },
+  {
+   "caseKey": "MD|dg|4285370",
+   "name": "Maurice Giovannini",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is 2 releases issued in Moldova (Mind&Vision, Sensibil): a label or pressing there, not music made there. MusicBrainz: Canadian DJ and producer, Montréal, CA."
+  },
+  {
+   "caseKey": "AL|dg|2067074",
+   "name": "Adoo",
+   "country": "AL",
+   "verdict": "held",
+   "reason": "No source places their music-making in Albania. The only link is 2 releases issued in Albania (Gramma Rec, Gramma Limited), among 27 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: DJ/producer, Pula, HR."
+  },
+  {
+   "caseKey": "PY|dg|180585",
+   "name": "Jimmy Page",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is one release issued in Paraguay (Ensa), among 1212 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: United Kingdom, GB."
+  },
+  {
+   "caseKey": "KZ|dg|8529510",
+   "name": "Yezdin",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is one release issued in Kazakhstan (Narcoleptica Productions): a label or pressing there, not music made there. MusicBrainz: Slovenian chiptune black metal band, Slovenia, SI."
+  },
+  {
+   "caseKey": "NI|dg|2223730",
+   "name": "Los Darts",
+   "country": "NI",
+   "verdict": "held",
+   "reason": "No source places their music-making in Nicaragua. The only link is 3 releases issued in Nicaragua (Istmo), among 39 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Caracas, VE."
+  },
+  {
+   "caseKey": "LK|dg|8867128",
+   "name": "Sistersweet",
+   "country": "LK",
+   "verdict": "held",
+   "reason": "No source places their music-making in Sri Lanka. The only link is 2 releases issued in Sri Lanka (La Foresta Recordings, Time After Time Records), among 20 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: DJ/producer, Moscow, RU."
+  },
+  {
+   "caseKey": "AM|dg|8867128",
+   "name": "Sistersweet",
+   "country": "AM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Armenia. The only link is one release issued in Armenia (Kitchen Recordings (2)), among 20 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: DJ/producer, Moscow, RU."
+  },
+  {
+   "caseKey": "XK|dg|4829794",
+   "name": "Modular Phaze",
+   "country": "XK",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kosovo. The only link is one release issued in Kosovo (TMM Records), among 113 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Cali, CO."
+  },
+  {
+   "caseKey": "XK|dg|2709268",
+   "name": "Ronan Teague",
+   "country": "XK",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kosovo. The only link is 2 releases issued in Kosovo (TMM Records): a label or pressing there, not music made there. MusicBrainz: Irish techno/tech house DJ, Belfast, GB."
+  },
+  {
+   "caseKey": "KZ|dg|3779328",
+   "name": "Demonification",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is one release issued in Kazakhstan (Narcoleptica Productions): a label or pressing there, not music made there. MusicBrainz: Singapore, SG."
+  },
+  {
+   "caseKey": "NI|dg|3295142",
+   "name": "Los Kipus",
+   "country": "NI",
+   "verdict": "held",
+   "reason": "No source places their music-making in Nicaragua. The only link is one release issued in Nicaragua (Istmo), among 72 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Peru, PE."
+  },
+  {
+   "caseKey": "PY|dg|5247548",
+   "name": "Pope Francis",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "Spoken word: his speeches recorded on the 2015 papal visit, not music. MusicBrainz: Jorge Mario Bergoglio, Vatican City, VA."
+  },
+  {
+   "caseKey": "KZ|dg|9992182",
+   "name": "Ecpatia",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is one release issued in Kazakhstan (Narcoleptica Productions): a label or pressing there, not music made there. MusicBrainz: Costa Rica, CR."
+  },
+  {
+   "caseKey": "XK|dg|1392420",
+   "name": "Aerodrömme",
+   "country": "XK",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kosovo. The only link is 2 releases issued in Kosovo (TMM Records): a label or pressing there, not music made there. MusicBrainz: Psy Techno Duo, Toronto, CA."
+  },
+  {
+   "caseKey": "LK|dg|3909077",
+   "name": "Openmind",
+   "country": "LK",
+   "verdict": "held",
+   "reason": "No source places their music-making in Sri Lanka. The only link is one release issued in Sri Lanka (Spirited Records (2)): a label or pressing there, not music made there. MusicBrainz: psy-trance, Athens, GR."
+  },
+  {
+   "caseKey": "KZ|dg|15620127",
+   "name": "Illegal Nobility",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is one release issued in Kazakhstan (УРБАН): a label or pressing there, not music made there. MusicBrainz: Moscow, RU."
+  },
+  {
+   "caseKey": "PY|dg|885069",
+   "name": "Enanitos Verdes",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "Toured Paraguay (24 shows across the Americas in 2024) but based and recording in Argentina; a tour stop does not count. MusicBrainz: Argentina, AR."
+  },
+  {
+   "caseKey": "AL|dg|10957553",
+   "name": "Vekh",
+   "country": "AL",
+   "verdict": "held",
+   "reason": "No source places their music-making in Albania. The only link is one release issued in Albania (Paroxysm): a label or pressing there, not music made there. MusicBrainz: Techno DJ & producer, Marseille, FR."
+  },
+  {
+   "caseKey": "ZM|dg|1390274",
+   "name": "Youlou Mabiala",
+   "country": "ZM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Zambia. The only link is one release issued in Zambia (Tshondo Editions), among 87 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Congo, CG."
+  },
+  {
+   "caseKey": "IQ|dg|4603079",
+   "name": "Figure With Meat",
+   "country": "IQ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Iraq. The only link is one release issued in Iraq (Erie Tapes), among 21 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Ohio, US."
+  },
+  {
+   "caseKey": "ZM|dg|1359242",
+   "name": "Verckys",
+   "country": "ZM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Zambia. The only link is one release issued in Zambia (Editions Veve International), among 109 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Democratic Republic of the Congo, CD."
+  },
+  {
+   "caseKey": "MD|dg|5913002",
+   "name": "Ozgun",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is 2 releases issued in Moldova (SubHarmony), among 25 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: EDM artist, Ankara, TR."
+  },
+  {
+   "caseKey": "ZM|dg|931279",
+   "name": "The New Black Eagles",
+   "country": "ZM",
+   "verdict": "held",
+   "reason": "A Zimbabwean band based in Chegutu that recorded in Harare; the Zambian single is a WEA licensed issue of a 1982 Zimbabwean single. Robson Banda was born in Zambia, but before his music career. MusicBrainz: Zimbabwe, ZW."
+  },
+  {
+   "caseKey": "UZ|dg|1022966",
+   "name": "Carlos Casas",
+   "country": "UZ",
+   "verdict": "released",
+   "evidence": "Recorded in Uzbekistan: Mahalla Soundscape was “recorded in Tashkent, the capital of Uzbekistan, while visiting mahallas”, for the Uzbekistan Pavilion at the 17th International Architecture Exhibition.",
+   "source": "https://www.slowdown.media/article/this-soundscape-brings-an-age-old-model-of-communal-living-to-life and https://www.discogs.com/release/18809602"
+  },
+  {
+   "caseKey": "MD|dg|4922256",
+   "name": "Omrr",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is one release issued in Moldova (Silent Flow): a label or pressing there, not music made there. MusicBrainz: Cairo, EG."
+  },
+  {
+   "caseKey": "BS|dg|276915",
+   "name": "K.B.",
+   "country": "BS",
+   "verdict": "held",
+   "reason": "Identity problem: the Discogs page is the Houston rapper K.B. da Kidnappa, while the Bahamian release belongs to a different K.B. (Kirkland Bodie, a Bahamian singer). The record would need splitting before the Bahamian K.B. could be listed. MusicBrainz: Houston TX Rapper, Houston, US."
+  },
+  {
+   "caseKey": "LK|dg|5631094",
+   "name": "Art Alien",
+   "country": "LK",
+   "verdict": "held",
+   "reason": "No source places their music-making in Sri Lanka. The only link is one release issued in Sri Lanka (Spirited Records (2)): a label or pressing there, not music made there. MusicBrainz: psytrance, Kyïv, UA."
+  },
+  {
+   "caseKey": "PY|dg|3005848",
+   "name": "María Martha Serra Lima",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is 3 releases issued in Paraguay (CBS (2), Sony Discos), among 176 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Argentina, AR."
+  },
+  {
+   "caseKey": "UG|dg|7832924",
+   "name": "Lord Spikeheart",
+   "country": "UG",
+   "verdict": "released",
+   "evidence": "Recorded in Kampala: his band Duma's debut album was “Recorded at Nyege Nyege Studios in Kampala over three months in mid 2019”, and the Discogs credits list him on it with “Recorded At – Nyege Nyege Studios”.",
+   "source": "https://nyegenyegetapes.bandcamp.com/album/duma and https://www.discogs.com/release/16029040"
+  },
+  {
+   "caseKey": "MD|dg|8133210",
+   "name": "Mark Roma",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is one release issued in Moldova (Deeper Harmonies): a label or pressing there, not music made there. MusicBrainz: DJ/producer, United Kingdom, GB."
+  },
+  {
+   "caseKey": "HN|dg|250957",
+   "name": "Angel Costa",
+   "country": "HN",
+   "verdict": "held",
+   "reason": "No source places their music-making in Honduras. The only link is one release issued in Honduras (Truetype Tracks): a label or pressing there, not music made there. MusicBrainz: Palma, ES."
+  },
+  {
+   "caseKey": "CD|dg|468406",
+   "name": "Deborah Fraser",
+   "country": "CD",
+   "verdict": "held",
+   "reason": "No source places their music-making in DR Congo. The only link is one release issued in DR Congo (Gospel Records (6)): a label or pressing there, not music made there. MusicBrainz: South Africa, ZA."
+  },
+  {
+   "caseKey": "KZ|dg|3498511",
+   "name": "The Nefarious Integration",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is one release issued in Kazakhstan (Narcoleptica Productions): a label or pressing there, not music made there. MusicBrainz: Rotterdam, NL."
+  },
+  {
+   "caseKey": "KZ|dg|5252494",
+   "name": "Suicide Forest",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is one release issued in Kazakhstan (Narcoleptica Productions), among 44 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Japanese, Japan, JP."
+  },
+  {
+   "caseKey": "GH|dg|4254088",
+   "name": "Dr. Nelson Ochieng Mengo",
+   "country": "GH",
+   "verdict": "held",
+   "reason": "No source places their music-making in Ghana. The only link is one release issued in Ghana (Stateside): a label or pressing there, not music made there. MusicBrainz: Kenya, KE."
+  },
+  {
+   "caseKey": "MD|dg|4081542",
+   "name": "Attila Syah",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is one release issued in Moldova (Find Your Harmony), among 101 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Malang, ID."
+  },
+  {
+   "caseKey": "IQ|dg|620635",
+   "name": "Maskinanlegg",
+   "country": "IQ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Iraq. The only link is one release issued in Iraq (Not On Label (Maskinanlegg Self-released)), among 26 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: experimental musician, Oslo, NO."
+  },
+  {
+   "caseKey": "TT|dg|201528",
+   "name": "Winston Francis",
+   "country": "TT",
+   "verdict": "held",
+   "reason": "No source places their music-making in Trinidad & Tobago. The only link is one release issued in Trinidad & Tobago (Telco), among 241 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Jamaica, JM."
+  },
+  {
+   "caseKey": "ET|dg|6034629",
+   "name": "Tesfa Mariam Kidane",
+   "country": "ET",
+   "verdict": "released",
+   "evidence": "“Got his start with the Police Orchestra in Asmara” (then part of Ethiopia) and played with the Ras Band and The All Star Band before leaving for the US in 1972; his 1969 single came out on Amha Records, Addis Ababa.",
+   "source": "https://www.discogs.com/artist/6034629 and https://musicbrainz.org/artist/6d94a315-19f8-4bd0-9846-99f381a4a172"
+  },
+  {
+   "caseKey": "ZM|dg|2285868",
+   "name": "Super Tens",
+   "country": "ZM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Zambia. The only link is one release issued in Zambia (Beat City): a label or pressing there, not music made there. MusicBrainz: South African group, South Africa, ZA."
+  },
+  {
+   "caseKey": "MD|dg|4911775",
+   "name": "Omar El Abd",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is one release issued in Moldova (Silent Flow): a label or pressing there, not music made there. MusicBrainz: Cairo, EG."
+  },
+  {
+   "caseKey": "TT|dg|2067110",
+   "name": "Relatives",
+   "country": "TT",
+   "verdict": "held",
+   "reason": "The MusicBrainz “Relatives” is a New York folk duo, not this 1990 soca act; no source says where the soca act was based, and “Workey Workey” is a cover of an Antiguan song. MusicBrainz: New York, US."
+  },
+  {
+   "caseKey": "AL|dg|3750039",
+   "name": "Aman Anand",
+   "country": "AL",
+   "verdict": "held",
+   "reason": "No source places their music-making in Albania. The only link is one release issued in Albania (Vitium Records), among 33 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Indian DJ & producer, India, IN."
+  },
+  {
+   "caseKey": "UZ|dg|2617530",
+   "name": "Vla-D",
+   "country": "UZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Uzbekistan. The only link is one release issued in Uzbekistan (See The Sea Records): a label or pressing there, not music made there. MusicBrainz: Electronic music producer Vladimir Nikolov, Bulgaria, BG."
+  },
+  {
+   "caseKey": "MD|dg|8273233",
+   "name": "ro_mo",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is one release issued in Moldova (Conceptual Deep): a label or pressing there, not music made there. MusicBrainz: Argentinian electronic music producer and DJ, Mar del Plata, AR."
+  },
+  {
+   "caseKey": "MD|dg|1656334",
+   "name": "Sean Ryan",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is 2 releases issued in Moldova (Find Your Harmony), among 20 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: American singer-songwriter, Austin, US."
+  },
+  {
+   "caseKey": "MD|dg|1993628",
+   "name": "Sourcee",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is one release issued in Moldova (Deeper Harmonies): a label or pressing there, not music made there. MusicBrainz: São Paulo, BR."
+  },
+  {
+   "caseKey": "MD|dg|7610024",
+   "name": "Amin Salmee",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is 2 releases issued in Moldova (Find Your Harmony), among 39 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Kuala Lumpur, MY."
+  },
+  {
+   "caseKey": "AL|dg|3022008",
+   "name": "DDei&Estate",
+   "country": "AL",
+   "verdict": "held",
+   "reason": "No source places their music-making in Albania. The only link is one release issued in Albania (Noevo Records), among 30 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Essen, DE."
+  },
+  {
+   "caseKey": "XK|dg|258770",
+   "name": "Ganez The Terrible",
+   "country": "XK",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kosovo. The only link is one release issued in Kosovo (TMM Records), among 239 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: hard techno/acid, Rennes, FR."
+  },
+  {
+   "caseKey": "KZ|dg|5613555",
+   "name": "Adrestia",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is one release issued in Kazakhstan (Red Truth Records), among 20 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Swedish crust/death metal, Sweden, SE."
+  },
+  {
+   "caseKey": "PY|dg|7378083",
+   "name": "Nothingness",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is 2 releases issued in Paraguay (Black Fish Distro), among 37 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Pirot, Serbia, Serbia, RS."
+  },
+  {
+   "caseKey": "PY|dg|2327232",
+   "name": "Zeitgeist",
+   "country": "PY",
+   "verdict": "released",
+   "evidence": "A gothic metal band from Asunción, formed 2007, with the same releases as on Discogs (Zeitgeist demo 2010, “Shallow Play” 2013, “Mind” 2017, all Paraguayan); Última Hora lists it among “las bandas paraguayas de metal más representativas”. The MusicBrainz link (US grindcore) is a different band.",
+   "source": "https://www.spirit-of-metal.com/es/band/Zeitgeist_(PAR) and https://www.ultimahora.com/lanzaran-compilado-metal-paraguayo-2017-n1040044"
+  },
+  {
+   "caseKey": "AM|dg|6495966",
+   "name": "Gutenn",
+   "country": "AM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Armenia. The only link is one release issued in Armenia (Kitchen Recordings (2)): a label or pressing there, not music made there. MusicBrainz: DJ/producer, Beirut, LB."
+  },
+  {
+   "caseKey": "CD|dg|871607",
+   "name": "Pamelo Mounk'a",
+   "country": "CD",
+   "verdict": "released",
+   "evidence": "Based in Kinshasa as a member of a Kinshasa band: “En avril 1964, Pablito fait défection des Bantous et traverse à nouveau le Pool Malebo pour intégrer à Kinshasa le groupe African Fiesta”; 1959–62 he travelled regularly to Kinshasa to compose for Tabu Ley.",
+   "source": "https://fr.wikipedia.org/wiki/Pam%C3%A9lo_Mounka"
+  },
+  {
+   "caseKey": "CD|dg|3499951",
+   "name": "Muchi",
+   "country": "CD",
+   "verdict": "held",
+   "reason": "One Zairean rumba single (Londende) with L'Orch. B.B. Zikita; no source says where Muchi lived or recorded, and a pressing alone does not count. The MusicBrainz record (Scotland, no releases) looks like a wrong link. MusicBrainz: Scotland, GB."
+  },
+  {
+   "caseKey": "MD|dg|3889332",
+   "name": "Walt Thisney",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is one release issued in Moldova (Silent Flow), among 132 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: synthwave, Oeiras, PT."
+  },
+  {
+   "caseKey": "NP|dg|3542834",
+   "name": "Thunderwar",
+   "country": "NP",
+   "verdict": "held",
+   "reason": "No source places their music-making in Nepal. The only link is 2 releases issued in Nepal (Support Nepalese Rock And Metal Bands): a label or pressing there, not music made there. MusicBrainz: Polish death metal band, Warsaw, PL."
+  },
+  {
+   "caseKey": "MD|dg|209619",
+   "name": "Maryn",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is 3 releases issued in Moldova (Find Your Harmony), among 26 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Netherlands based Rotterdam, Rotterdam, NL."
+  },
+  {
+   "caseKey": "PY|dg|2303277",
+   "name": "Los Hermanos Arriagada",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is one release issued in Paraguay (Odeon (2)), among 131 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Chile, CL."
+  },
+  {
+   "caseKey": "HN|dg|3792341",
+   "name": "Pedro Neira",
+   "country": "HN",
+   "verdict": "held",
+   "reason": "No source places their music-making in Honduras. The only link is one release issued in Honduras (Discos de Centroamérica): a label or pressing there, not music made there. MusicBrainz: Colombian singer, Colombia, CO."
+  },
+  {
+   "caseKey": "MD|dg|9280444",
+   "name": "Waves_On_Waves",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is one release issued in Moldova (Find Your Harmony), among 104 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Los Angeles, US."
+  },
+  {
+   "caseKey": "AM|dg|115581",
+   "name": "Nuclear Losь",
+   "country": "AM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Armenia. The only link is 3 releases issued in Armenia (FatMix Records): a label or pressing there, not music made there. MusicBrainz: Novosibirskaya oblast', RU."
+  },
+  {
+   "caseKey": "PY|dg|2168509",
+   "name": "Reynaldo Jiménez",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "Peruvian poet; the Paraguayan release is a poetry anthology, not music. MusicBrainz: Peru, PE."
+  },
+  {
+   "caseKey": "AM|dg|5512484",
+   "name": "Mischa Meyer",
+   "country": "AM",
+   "verdict": "held",
+   "reason": "German cellist on an “Armenian Classics” album issued by an Armenian label; no source says it was recorded in Armenia. MusicBrainz: Germany, DE."
+  },
+  {
+   "caseKey": "PY|dg|1259101",
+   "name": "Johann Strauss Jr.",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is 2 releases issued in Paraguay (Not On Label, Musimundo), among 6473 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Austro-German composer, „Walzerkönig“, Johann Strauss II, Sohn, Jr., the Younger, the Son, Austria, AT."
+  },
+  {
+   "caseKey": "MD|dg|13007703",
+   "name": "Enveak",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is one release issued in Moldova (SubHarmony): a label or pressing there, not music made there. MusicBrainz: Enveak / techno artist, Paris, FR."
+  },
+  {
+   "caseKey": "PY|dg|314766",
+   "name": "José Luis Perales",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is one release issued in Paraguay (Palermo Records), among 819 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Spain, ES."
+  },
+  {
+   "caseKey": "SL|dg|6027445",
+   "name": "Vanguardist",
+   "country": "SL",
+   "verdict": "held",
+   "reason": "No source places their music-making in Sierra Leone. The only link is one release issued in Sierra Leone (HouseOnWax): a label or pressing there, not music made there. MusicBrainz: Buenos Aires, AR."
+  },
+  {
+   "caseKey": "MD|dg|6505973",
+   "name": "Nash",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is 2 releases issued in Moldova (Find Your Harmony), among 22 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: DJ and Electronic Dance Music producer from Manchester, UK, Manchester, GB."
+  },
+  {
+   "caseKey": "GY|dg|411187",
+   "name": "Hot Rod All Stars",
+   "country": "GY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Guyana. The only link is 2 releases issued in Guyana (Vee's Records, Hot Cock), among 45 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: British reggae band, went by many names, incl. Hot Rod All Stars, The Corporation, United Kingdom, GB."
+  },
+  {
+   "caseKey": "NI|dg|510959",
+   "name": "Bo Donaldson & The Heywoods",
+   "country": "NI",
+   "verdict": "held",
+   "reason": "No source places their music-making in Nicaragua. The only link is one release issued in Nicaragua (Probe), among 147 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: United States, US."
+  },
+  {
+   "caseKey": "MD|dg|620502",
+   "name": "Denisa",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "Romanian manele singer; one Moldovan edition of a compilation. MusicBrainz: Romanian manele singer, Vâlcea, RO."
+  },
+  {
+   "caseKey": "PY|dg|11136",
+   "name": "Peter Gabriel",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is one release issued in Paraguay (EMI), among 3969 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: formerly of Genesis, United Kingdom, GB."
+  },
+  {
+   "caseKey": "VN|dg|8964832",
+   "name": "Vandelor",
+   "country": "VN",
+   "verdict": "held",
+   "reason": "No source places their music-making in Vietnam. The only link is one release issued in Vietnam (Holy Grail Music): a label or pressing there, not music made there. MusicBrainz: Peruvian DJ/producer, Lima, PE."
+  },
+  {
+   "caseKey": "MD|dg|4150060",
+   "name": "Jeef B",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is one release issued in Moldova (Find Your Harmony), among 33 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: producer from Morocco., Rabat, MA."
+  },
+  {
+   "caseKey": "ZM|dg|1999610",
+   "name": "Victoria Eleison",
+   "country": "ZM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Zambia. The only link is one release issued in Zambia (Editions Veve International), among 86 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: band from Kinshasa, Kinshasa, CD."
+  },
+  {
+   "caseKey": "BJ|dg|627725",
+   "name": "Amadou Balaké",
+   "country": "BJ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Benin. The only link is one release issued in Benin (Disques CVD (Club Voltaïque Du Disque)), among 39 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Burkina Faso, BF."
+  },
+  {
+   "caseKey": "GH|dg|627725",
+   "name": "Amadou Balaké",
+   "country": "GH",
+   "verdict": "held",
+   "reason": "No source places their music-making in Ghana. The only link is one release issued in Ghana (UPDEA), among 39 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Burkina Faso, BF."
+  },
+  {
+   "caseKey": "KZ|dg|25222",
+   "name": "Cuts",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is one release issued in Kazakhstan (Grave Attire Production): a label or pressing there, not music made there. MusicBrainz: UK techno group Nick Spice & Simon Winter, United Kingdom, GB."
+  },
+  {
+   "caseKey": "XK|dg|433176",
+   "name": "Marco Asoleda",
+   "country": "XK",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kosovo. The only link is 2 releases issued in Kosovo (Alhena Records, TMM Records): a label or pressing there, not music made there. MusicBrainz: French DJ and producer, Bordeaux, FR."
+  },
+  {
+   "caseKey": "BJ|dg|3364637",
+   "name": "Itadi K. Bonney",
+   "country": "BJ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Benin. The only link is one release issued in Benin (Disques Tropiques): a label or pressing there, not music made there. MusicBrainz: Lomé, TG."
+  },
+  {
+   "caseKey": "GY|dg|1983591",
+   "name": "Dropati",
+   "country": "GY",
+   "verdict": "held",
+   "reason": "The Guyana single is “Licensed From – Windsor Records” and repeats two tracks of her Windsor LP: a licensed edition. No source says she recorded or performed in Guyana. MusicBrainz: Suriname, SR."
+  },
+  {
+   "caseKey": "KZ|dg|1552990",
+   "name": "Heretical",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is one release issued in Kazakhstan (Careless Records), among 20 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Caltanissetta, IT."
+  },
+  {
+   "caseKey": "AL|dg|3211101",
+   "name": "Dunkelheit",
+   "country": "AL",
+   "verdict": "held",
+   "reason": "No source places their music-making in Albania. The only link is one release issued in Albania (Medieval Werewolf Antiquarium Label): a label or pressing there, not music made there. MusicBrainz: black/symphonic metal, Gliwice, PL."
+  },
+  {
+   "caseKey": "PY|dg|450676",
+   "name": "The Routers",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is one release issued in Paraguay (Buena Vista Records), among 148 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: 60s instrumental group, United States, US."
+  },
+  {
+   "caseKey": "MD|dg|6272267",
+   "name": "LightControl",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is one release issued in Moldova (Find Your Harmony), among 43 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Germany, DE."
+  },
+  {
+   "caseKey": "MN|dg|37258",
+   "name": "K-Rad",
+   "country": "MN",
+   "verdict": "held",
+   "reason": "No source places their music-making in Mongolia. The only link is one release issued in Mongolia (Peak Time Dance Music), among 36 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: sound engineer Chris Grabowski, Chicago, US."
+  },
+  {
+   "caseKey": "PY|dg|217655",
+   "name": "Alejandro Sanz",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is one release issued in Paraguay (The Remix Club), among 585 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Spain, ES."
+  },
+  {
+   "caseKey": "PS|dg|3507048",
+   "name": "فايزة أحمد",
+   "country": "PS",
+   "verdict": "held",
+   "reason": "No source places their music-making in Palestine. The only link is one release issued in Palestine (Not On Label), among 330 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Arab Syrian-Egyptian-Lebanese singer and actress, Syria, SY."
+  },
+  {
+   "caseKey": "KW|dg|3507048",
+   "name": "فايزة أحمد",
+   "country": "KW",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kuwait. The only link is one release issued in Kuwait (النظائر), among 330 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Arab Syrian-Egyptian-Lebanese singer and actress, Syria, SY."
+  },
+  {
+   "caseKey": "NI|dg|566927",
+   "name": "Mrs. Mills",
+   "country": "NI",
+   "verdict": "held",
+   "reason": "No source places their music-making in Nicaragua. The only link is 2 releases issued in Nicaragua (Sisa Records, Odeon), among 297 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: United Kingdom, GB."
+  },
+  {
+   "caseKey": "PY|dg|520695",
+   "name": "The Honeys",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is 2 releases issued in Paraguay (Not On Label (The Honeys)), among 40 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: 1960s “girl group”, United States, US."
+  },
+  {
+   "caseKey": "PY|dg|11012",
+   "name": "Rod Stewart",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is one release issued in Paraguay (Warner Bros. Records), among 7434 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: United Kingdom, GB."
+  },
+  {
+   "caseKey": "VN|dg|7162958",
+   "name": "Ikuko Kawai",
+   "country": "VN",
+   "verdict": "held",
+   "reason": "No source places their music-making in Vietnam. The only link is one release issued in Vietnam (Phương Nam Film), among 39 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Japan, JP."
+  },
+  {
+   "caseKey": "AL|dg|7419652",
+   "name": "Lindsey Herbert",
+   "country": "AL",
+   "verdict": "held",
+   "reason": "No source places their music-making in Albania. The only link is one release issued in Albania (Paroxysm): a label or pressing there, not music made there. MusicBrainz: Techno DJane from Los Angeles, United States, US."
+  },
+  {
+   "caseKey": "UG|dg|11607032",
+   "name": "Clube Tormenta",
+   "country": "UG",
+   "verdict": "held",
+   "reason": "No source places their music-making in Uganda. The only link is one release issued in Uganda (Nyege Nyege Tapes): a label or pressing there, not music made there. MusicBrainz: São Paulo, BR."
+  },
+  {
+   "caseKey": "VN|dg|7359119",
+   "name": "Soyro",
+   "country": "VN",
+   "verdict": "held",
+   "reason": "No source places their music-making in Vietnam. The only link is one release issued in Vietnam (Rhanamh): a label or pressing there, not music made there. MusicBrainz: Israel, IL."
+  },
+  {
+   "caseKey": "MD|dg|11141234",
+   "name": "INViDA",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is one release issued in Moldova (Deeper Harmonies): a label or pressing there, not music made there. MusicBrainz: New York, US."
+  },
+  {
+   "caseKey": "XK|dg|1964829",
+   "name": "Energun",
+   "country": "XK",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kosovo. The only link is one release issued in Kosovo (TMM Records), among 91 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Minsk, BY."
+  },
+  {
+   "caseKey": "MD|dg|5960240",
+   "name": "Dustin Husain",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is one release issued in Moldova (Find Your Harmony), among 66 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: LA trance DJ, Los Angeles, US."
+  },
+  {
+   "caseKey": "MD|dg|6614734",
+   "name": "Boris Foong",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is one release issued in Moldova (Find Your Harmony), among 34 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Kuala Lumpur, MY."
+  },
+  {
+   "caseKey": "TT|dg|405451",
+   "name": "Pam Hall",
+   "country": "TT",
+   "verdict": "held",
+   "reason": "No source places their music-making in Trinidad & Tobago. The only link is one release issued in Trinidad & Tobago (K & K Records), among 222 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Jamaica, JM."
+  },
+  {
+   "caseKey": "NP|dg|941417",
+   "name": "Lama Gyurme",
+   "country": "NP",
+   "verdict": "held",
+   "reason": "Bhutanese lama living in France since 1974; “The Lama's Chant” is a Sony Classical record, not made in Nepal per any source. MusicBrainz: Buddhist Bhutanese Lama & musician, France, FR."
+  },
+  {
+   "caseKey": "XK|dg|5382028",
+   "name": "Oruam Zior",
+   "country": "XK",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kosovo. The only link is one release issued in Kosovo (TMM Records), among 24 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Techno artist, Buenos Aires, AR."
+  },
+  {
+   "caseKey": "UG|dg|14565301",
+   "name": "Maiko",
+   "country": "UG",
+   "verdict": "held",
+   "reason": "Tanzanian singeli producer based in Dar es Salaam; Kampala is only the label's address, and no source says where the album was recorded. MusicBrainz: Tanzanian producer and keyboardist, Morogoro, TZ."
+  },
+  {
+   "caseKey": "PY|dg|13911",
+   "name": "Eurythmics",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is one release issued in Paraguay (BMG International), among 3197 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: United Kingdom, GB."
+  },
+  {
+   "caseKey": "SR|dg|1416437",
+   "name": "Sylviane Cédia",
+   "country": "SR",
+   "verdict": "held",
+   "reason": "Born in Cayenne and raised in Saint-Laurent-du-Maroni, French Guiana, on the Suriname border; one record was distributed by Sureco of Paramaribo, but no source says she recorded or worked in Suriname. MusicBrainz: France, FR."
+  },
+  {
+   "caseKey": "ZM|dg|496265",
+   "name": "Bo Kirkland",
+   "country": "ZM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Zambia. The only link is one release issued in Zambia (EMI International), among 46 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: soul musician, United States, US."
+  },
+  {
+   "caseKey": "ZM|dg|3334319",
+   "name": "Orchestre Bella Bella",
+   "country": "ZM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Zambia. The only link is one release issued in Zambia (Pathé), among 252 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Democratic Republic of the Congo, CD."
+  },
+  {
+   "caseKey": "KZ|dg|3278917",
+   "name": "O.D.R.A",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is one release issued in Kazakhstan (Red Truth Records): a label or pressing there, not music made there. MusicBrainz: Polish sludge / stoner rock band, Poland, PL."
+  },
+  {
+   "caseKey": "HN|dg|5311519",
+   "name": "Monolyth",
+   "country": "HN",
+   "verdict": "held",
+   "reason": "No source places their music-making in Honduras. The only link is one release issued in Honduras (Truetype Tracks): a label or pressing there, not music made there. MusicBrainz: Techno DJ and producer from Italy, Italy, IT."
+  },
+  {
+   "caseKey": "PY|dg|94066",
+   "name": "Van Halen",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is one release issued in Paraguay (IFSA), among 4122 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: American hard rock band, United States, US."
+  },
+  {
+   "caseKey": "GY|dg|378910",
+   "name": "The Gaylettes",
+   "country": "GY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Guyana. The only link is one release issued in Guyana (Gaydisc), among 54 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Jamaica, JM."
+  },
+  {
+   "caseKey": "PY|dg|281994",
+   "name": "Ray Conniff",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is 4 releases issued in Paraguay (IFSA, CBS (2)), among 2035 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: United States, US."
+  },
+  {
+   "caseKey": "NI|dg|510217",
+   "name": "Los Wawanco",
+   "country": "NI",
+   "verdict": "held",
+   "reason": "No source places their music-making in Nicaragua. The only link is one release issued in Nicaragua (Odeon), among 419 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: La Plata, AR."
+  },
+  {
+   "caseKey": "MD|dg|4253596",
+   "name": "Orrorin Daydream",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is one release issued in Moldova (Silent Flow): a label or pressing there, not music made there. MusicBrainz: Belgian lo-fi ambient solo artist, Liège, BE."
+  },
+  {
+   "caseKey": "MD|dg|4993953",
+   "name": "Téa Petrovic",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is 2 releases issued in Moldova (Find Your Harmony, RISING HRMNY): a label or pressing there, not music made there. MusicBrainz: Vancouver, CA."
+  },
+  {
+   "caseKey": "CD|dg|1655658",
+   "name": "Extra Musica",
+   "country": "CD",
+   "verdict": "held",
+   "reason": "Brazzaville band (Republic of the Congo); performed and won awards in Kinshasa, but no source places the band in DR Congo. MusicBrainz: Group from Congo, Brazzaville, CG."
+  },
+  {
+   "caseKey": "AL|dg|2282748",
+   "name": "CCO",
+   "country": "AL",
+   "verdict": "held",
+   "reason": "No source places their music-making in Albania. The only link is one release issued in Albania (Bigroom Records (2)): a label or pressing there, not music made there. MusicBrainz: House DJ & producer from Catania, Sicily, Italy, Catania, IT."
+  },
+  {
+   "caseKey": "TT|dg|69198",
+   "name": "City Limits",
+   "country": "TT",
+   "verdict": "held",
+   "reason": "No source places their music-making in Trinidad & Tobago. The only link is one release issued in Trinidad & Tobago (TSOP): a label or pressing there, not music made there. MusicBrainz: soul vocal quartet from Philadelphia, Philadelphia, US."
+  },
+  {
+   "caseKey": "PY|dg|180586",
+   "name": "Robert Plant",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is one release issued in Paraguay (Ensa), among 2040 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: of Led Zeppelin, United Kingdom, GB."
+  },
+  {
+   "caseKey": "ZM|dg|1956636",
+   "name": "Quatre Etoiles",
+   "country": "ZM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Zambia. The only link is 2 releases issued in Zambia (A.I.T. Records), among 38 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Democratic Republic of the Congo, CD."
+  },
+  {
+   "caseKey": "NP|dg|1241943",
+   "name": "Hideki Mitsumori",
+   "country": "NP",
+   "verdict": "held",
+   "reason": "Japanese musician; the Nepal cassette is a local edition of his 1990 Japanese CD “Colours”. No source places him in Nepal. MusicBrainz: Japan, JP."
+  },
+  {
+   "caseKey": "ZM|dg|364093",
+   "name": "Atkins",
+   "country": "ZM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Zambia. The only link is one release issued in Zambia (Warner Bros. Records): a label or pressing there, not music made there. MusicBrainz: Los Angeles, US."
+  },
+  {
+   "caseKey": "ZM|dg|2345643",
+   "name": "Kisangani Esperant",
+   "country": "ZM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Zambia. The only link is one release issued in Zambia (Tshondo Editions): a label or pressing there, not music made there. MusicBrainz: Congolese singer, Kinshasa, CD."
+  },
+  {
+   "caseKey": "MD|dg|13935052",
+   "name": "Den Kayo",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is one release issued in Moldova (Deeper Harmonies): a label or pressing there, not music made there. MusicBrainz: electronic dj producer, Los Angeles, US."
+  },
+  {
+   "caseKey": "GH|dg|1389323",
+   "name": "Perry Ernest",
+   "country": "GH",
+   "verdict": "held",
+   "reason": "No source places their music-making in Ghana. The only link is one release issued in Ghana (Polydor): a label or pressing there, not music made there. MusicBrainz: 1970s Nigerian musician, Lagos, NG."
+  },
+  {
+   "caseKey": "PY|dg|63552",
+   "name": "Scorpions",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is one release issued in Paraguay (Ensa), among 5538 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: German rock band, Germany, DE."
+  },
+  {
+   "caseKey": "KZ|dg|224893",
+   "name": "Yulduz",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "Uzbek singer: competed in Alma-Ata in 1990 and 1991 and holds a Kazakh honorary title, but was based and recorded in Uzbekistan; competitions and honours do not count. MusicBrainz: Uzbekistan, UZ."
+  },
+  {
+   "caseKey": "GH|dg|30182",
+   "name": "Fred Wesley & The JB's",
+   "country": "GH",
+   "verdict": "held",
+   "reason": "No source places their music-making in Ghana. The only link is one release issued in Ghana (Polydor), among 117 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: United States, US."
+  },
+  {
+   "caseKey": "PY|dg|2988748",
+   "name": "Git",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is one release issued in Paraguay (IFSA), among 123 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: rock band from Argentina, Argentina, AR."
+  },
+  {
+   "caseKey": "PS|dg|4012330",
+   "name": "فرقة ميراج",
+   "country": "PS",
+   "verdict": "held",
+   "reason": "No source places their music-making in Palestine. The only link is one release issued in Palestine (Super Cassette): a label or pressing there, not music made there. MusicBrainz: Jordan, JO."
+  },
+  {
+   "caseKey": "ZM|dg|740223",
+   "name": "Lemmy \"Special\" Mabaso",
+   "country": "ZM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Zambia. The only link is one release issued in Zambia (Atlantic), among 48 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: penny whistle player, South Africa, ZA."
+  },
+  {
+   "caseKey": "KZ|dg|2738093",
+   "name": "Agonia Blackvomit",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is one release issued in Kazakhstan (Narcoleptica Productions): a label or pressing there, not music made there. MusicBrainz: Italian black metal, Italy, IT."
+  },
+  {
+   "caseKey": "KZ|dg|6260029",
+   "name": "Barren Of Shape",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is one release issued in Kazakhstan (Red Truth Records): a label or pressing there, not music made there. MusicBrainz: Belgian 2010s sludge / grindcore band, Belgium, BE."
+  },
+  {
+   "caseKey": "QA|dg|5165971",
+   "name": "Jets To Zurich",
+   "country": "QA",
+   "verdict": "held",
+   "reason": "Welsh band with chart hits on Qatari radio and a Qatari label deal; no source has them living, recording or playing regularly in Qatar. MusicBrainz: Wales, GB."
+  },
+  {
+   "caseKey": "UZ|dg|4773795",
+   "name": "Яшлик",
+   "country": "UZ",
+   "verdict": "held",
+   "reason": "Uyghur ensemble of the State Republican Uighur Theater in Alma-Ata (Kazakhstan); the Uzbek release is a 2025 reissue. MusicBrainz: Yashlyk, Uyghur folk pop band, Kazakhstan, KZ."
+  },
+  {
+   "caseKey": "HN|dg|1894",
+   "name": "DJ Ze Mig L",
+   "country": "HN",
+   "verdict": "held",
+   "reason": "No source places their music-making in Honduras. The only link is one release issued in Honduras (Truetype Tracks), among 56 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Portugal, PT."
+  },
+  {
+   "caseKey": "AL|dg|1782982",
+   "name": "Cutout",
+   "country": "AL",
+   "verdict": "held",
+   "reason": "No source places their music-making in Albania. The only link is one release issued in Albania (TMM Records): a label or pressing there, not music made there. MusicBrainz: techno producer, Germany, DE."
+  },
+  {
+   "caseKey": "AL|dg|1068116",
+   "name": "Adelina Ismajli",
+   "country": "AL",
+   "verdict": "released",
+   "evidence": "Part of the Albanian scene for years: her family moved to Albania, and she competed at Festivali i Këngës on RTSH in Tirana in 1992 (best debutante), 1995, 1996 and 1997, and at Kënga Magjike in 1999 and 2009; five of her nine releases are Albanian.",
+   "source": "https://www.kosovarja-ks.com/adelina-ismaili/"
+  },
+  {
+   "caseKey": "GH|dg|1034113",
+   "name": "Sidney, George And Jackie",
+   "country": "GH",
+   "verdict": "held",
+   "reason": "No source places their music-making in Ghana. The only link is one release issued in Ghana (Philips): a label or pressing there, not music made there. MusicBrainz: JM reggae trio, aka \"The Pioneers\", Jamaica, JM."
+  },
+  {
+   "caseKey": "AL|dg|2110192",
+   "name": "Alexander Fog",
+   "country": "AL",
+   "verdict": "held",
+   "reason": "No source places their music-making in Albania. The only link is one release issued in Albania (Gramma Rec), among 34 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Tech/Deep House DJ, Porto Viro, IT."
+  },
+  {
+   "caseKey": "FJ|dg|5946776",
+   "name": "Echo Beach",
+   "country": "FJ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Fiji. The only link is one release issued in Fiji (永遠に B O G U S // COLLECTIVE), among 25 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Toronto vaporwave producer, Toronto, CA."
+  },
+  {
+   "caseKey": "ZM|dg|4022661",
+   "name": "Les Etoiles Du Zaire",
+   "country": "ZM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Zambia. The only link is one release issued in Zambia (EMI): a label or pressing there, not music made there. MusicBrainz: Congo, CG."
+  },
+  {
+   "caseKey": "TT|dg|8143891",
+   "name": "The Pipes And Drums Of The Royal Scots Dragoon Guards (Carabiniers And Greys)",
+   "country": "TT",
+   "verdict": "held",
+   "reason": "No source places their music-making in Trinidad & Tobago. The only link is one release issued in Trinidad & Tobago (RCA Victor), among 179 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: United Kingdom, GB."
+  },
+  {
+   "caseKey": "HN|dg|1370100",
+   "name": "Antidemon",
+   "country": "HN",
+   "verdict": "held",
+   "reason": "“Live In Honduras 2012” records one tour concert; the band is based in São Paulo. MusicBrainz: Brazil, BR."
+  },
+  {
+   "caseKey": "KZ|dg|5175740",
+   "name": "Pilori",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is one release issued in Kazakhstan (Red Truth Records), among 23 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Blackened Crust / Grind / Death / Punk Hardcore, Rouen, FR."
+  },
+  {
+   "caseKey": "TT|dg|241134",
+   "name": "Devon Russell",
+   "country": "TT",
+   "verdict": "held",
+   "reason": "Identity doubt: the two 1977 Kalinda singles were recorded at K.H. Studios in Port of Spain, but nothing ties that singer to the Jamaican Devon Russell whose page they sit on; his biographies place his 1970s work in Jamaica and later the UK, never Trinidad. MusicBrainz: rocksteady / reggae singer and producer, Jamaica, JM."
+  },
+  {
+   "caseKey": "MD|dg|4772504",
+   "name": "Robert G. Rough",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is one release issued in Moldova (Silent Flow), among 27 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: England, GB."
+  },
+  {
+   "caseKey": "KZ|dg|6596006",
+   "name": "Goddess Of Fate",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is one release issued in Kazakhstan (Narcoleptica Productions): a label or pressing there, not music made there. MusicBrainz: Indonesia, ID."
+  },
+  {
+   "caseKey": "FJ|dg|5596628",
+   "name": "(青Tux)",
+   "country": "FJ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Fiji. The only link is one release issued in Fiji (永遠に B O G U S // COLLECTIVE): a label or pressing there, not music made there. MusicBrainz: Manhattan, US."
+  },
+  {
+   "caseKey": "KW|dg|3123293",
+   "name": "عبد المجيد عبد الله",
+   "country": "KW",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kuwait. The only link is one release issued in Kuwait (النظائر), among 266 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Saudi Arabia, SA."
+  },
+  {
+   "caseKey": "KZ|dg|8712319",
+   "name": "Rotten Coffin",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is one release issued in Kazakhstan (Narcoleptica Productions): a label or pressing there, not music made there. MusicBrainz: Portugal, PT."
+  },
+  {
+   "caseKey": "PY|dg|455765",
+   "name": "José Luis Rodríguez",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is 3 releases issued in Paraguay (CBS (2), Epic (2)), among 840 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: aka El Puma, Venezuelan singer and actor, Venezuela, VE."
+  },
+  {
+   "caseKey": "GH|dg|283757",
+   "name": "Vincent Nguini",
+   "country": "GH",
+   "verdict": "held",
+   "reason": "No source places their music-making in Ghana. The only link is one release issued in Ghana (Bibini Music): a label or pressing there, not music made there. MusicBrainz: Cameroon, CM."
+  },
+  {
+   "caseKey": "MD|dg|110074",
+   "name": "Sobria Ebrietas",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is one release issued in Moldova (Silent Flow), among 23 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: dark ambient/noise project of Bertrand Barbier, France, FR."
+  },
+  {
+   "caseKey": "LK|dg|2112689",
+   "name": "Nick Varon",
+   "country": "LK",
+   "verdict": "held",
+   "reason": "No source places their music-making in Sri Lanka. The only link is one release issued in Sri Lanka (Serendeep): a label or pressing there, not music made there. MusicBrainz: DJ/producer, Barcelona, ES."
+  },
+  {
+   "caseKey": "XK|dg|2291673",
+   "name": "Monoline",
+   "country": "XK",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kosovo. The only link is 3 releases issued in Kosovo (TMM Records): a label or pressing there, not music made there. MusicBrainz: Dutch techno, Nijmegen, NL."
+  },
+  {
+   "caseKey": "VN|dg|14820",
+   "name": "Robert Henke",
+   "country": "VN",
+   "verdict": "released",
+   "evidence": "Recorded in Hanoi: Hanoi Soundscape is built from “the honking, the banging and the clattering which Henke, Tri Minh and Vu Nhat Tan have collected from all corners of the city”; the release notes add “original field recordings … from Hanoi”.",
+   "source": "https://hanoigrapevine.com/2010/03/hanoi-soundscape and https://www.discogs.com/release/4817750"
+  },
+  {
+   "caseKey": "TT|dg|1845834",
+   "name": "Arturo Tappin",
+   "country": "TT",
+   "verdict": "held",
+   "reason": "Barbadian saxophonist based in New York; the joint album with the Trinidadian pannist Liam Teague was recorded and mixed by a Barbadian engineer at a studio whose location is not given. His only Trinidad links found are concerts. MusicBrainz: Barbados, BB."
+  },
+  {
+   "caseKey": "MD|dg|6708088",
+   "name": "Haikal Ahmad",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is 2 releases issued in Moldova (Find Your Harmony), among 88 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Johor Bahru, MY."
+  },
+  {
+   "caseKey": "SO|dg|9230278",
+   "name": "Slut Muncher",
+   "country": "SO",
+   "verdict": "held",
+   "reason": "No source places their music-making in Somalia. The only link is one release issued in Somalia (Impaled Ximena Records): a label or pressing there, not music made there. MusicBrainz: anime-influenced grindcore project from Yemen, Şan‘ā’, YE."
+  },
+  {
+   "caseKey": "AM|dg|2312994",
+   "name": "Bovea Y Sus Vallenatos",
+   "country": "AM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Armenia. The only link is one release issued in Armenia (Pick), among 252 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Colombia, CO."
+  },
+  {
+   "caseKey": "KZ|dg|10929932",
+   "name": "Mary Cries Red",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is one release issued in Kazakhstan (Narcoleptica Productions): a label or pressing there, not music made there. MusicBrainz: Florence, US."
+  },
+  {
+   "caseKey": "ZM|dg|1663145",
+   "name": "Emile Kangue",
+   "country": "ZM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Zambia. The only link is one release issued in Zambia (Not On Label (Emile Kangue Self-released)), among 24 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Cameroon, CM."
+  },
+  {
+   "caseKey": "AL|dg|368081",
+   "name": "Greg Kobe",
+   "country": "AL",
+   "verdict": "held",
+   "reason": "No source places their music-making in Albania. The only link is one release issued in Albania (TMM Records), among 46 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Manchester, GB."
+  },
+  {
+   "caseKey": "ZM|dg|2080484",
+   "name": "Yung Verbal",
+   "country": "ZM",
+   "verdict": "released",
+   "evidence": "Member of Zone Fam, “a Zambian hip hop supergroup based in Lusaka … composed of … Reginald Lube (Yung Verbal)”; his one release, Gutta Muzik, carries “Features from all Zone Fam Members”.",
+   "source": "https://en.wikipedia.org/wiki/Zone_Fam and https://www.discogs.com/release/2643245"
+  },
+  {
+   "caseKey": "GH|dg|1973987",
+   "name": "Victor Uwaifo And The Titibitis",
+   "country": "GH",
+   "verdict": "held",
+   "reason": "No source places their music-making in Ghana. The only link is one release issued in Ghana (Joromi Records), among 24 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Nigeria, NG."
+  },
+  {
+   "caseKey": "HN|dg|4487163",
+   "name": "Sandy Reyes Y Su Orquesta",
+   "country": "HN",
+   "verdict": "held",
+   "reason": "No source places their music-making in Honduras. The only link is one release issued in Honduras (Sono Mundi S.A.): a label or pressing there, not music made there. MusicBrainz: Dominican Republic, DO."
+  },
+  {
+   "caseKey": "GH|dg|1722396",
+   "name": "Una Valli",
+   "country": "GH",
+   "verdict": "held",
+   "reason": "No source places their music-making in Ghana. The only link is one release issued in Ghana (Fontana): a label or pressing there, not music made there. MusicBrainz: South Africa, ZA."
+  },
+  {
+   "caseKey": "PY|dg|4807207",
+   "name": "Sal'm Raisov",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is one release issued in Paraguay (Perikles Records): a label or pressing there, not music made there. MusicBrainz: Orenburg, RU."
+  },
+  {
+   "caseKey": "KZ|dg|4418270",
+   "name": "Kail Baxley",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "The Kazakh release is a remix by a Kazakh producer, not his own work there. MusicBrainz: United States, US."
+  },
+  {
+   "caseKey": "JO|dg|1814067",
+   "name": "Munma",
+   "country": "JO",
+   "verdict": "held",
+   "reason": "Producer on a track led by the Amman rapper El Far3i, recorded at El Jehaz Records (location unknown); his other records come from Beirut. No source places him in Jordan. MusicBrainz: project of Jawad Nawfal, Beirut, LB."
+  },
+  {
+   "caseKey": "KZ|dg|6870463",
+   "name": "Shrine Ov Absurd",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is one release issued in Kazakhstan (Narcoleptica Productions): a label or pressing there, not music made there. MusicBrainz: Cuba / Black Metal, La Habana, CU."
+  },
+  {
+   "caseKey": "GH|dg|369149",
+   "name": "The Kingstonians",
+   "country": "GH",
+   "verdict": "held",
+   "reason": "No source places their music-making in Ghana. The only link is one release issued in Ghana (Fontana), among 136 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Jamaica, JM."
+  },
+  {
+   "caseKey": "HN|dg|157217",
+   "name": "Wganda Kenya",
+   "country": "HN",
+   "verdict": "held",
+   "reason": "No source places their music-making in Honduras. The only link is one release issued in Honduras (Discos de Centroamérica), among 146 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Colombia, CO."
+  },
+  {
+   "caseKey": "BZ|dg|4298804",
+   "name": "Alfredo Martínez",
+   "country": "BZ",
+   "verdict": "held",
+   "reason": "Identity problem: the Discogs page is a Cuban singer who died in 2007, while the Belize release is a Kriol and brukdown album with a copy signed in 2009; the Belizean performer is not identified. MusicBrainz: Cuban singer, Matanzas, CU."
+  },
+  {
+   "caseKey": "AL|dg|1523",
+   "name": "Wla Garcia",
+   "country": "AL",
+   "verdict": "held",
+   "reason": "No source places their music-making in Albania. The only link is one release issued in Albania (TMM Records), among 24 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Portugal, PT."
+  },
+  {
+   "caseKey": "MD|dg|3126632",
+   "name": "Onichomp",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is 2 releases issued in Moldova (Silent Flow): a label or pressing there, not music made there. MusicBrainz: Christchurch, NZ."
+  },
+  {
+   "caseKey": "KZ|dg|2623370",
+   "name": "Following Light",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is 2 releases issued in Kazakhstan (TLRecords), among 136 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: house, Odessa, UA."
+  },
+  {
+   "caseKey": "MN|dg|1127844",
+   "name": "Dreamlogicc",
+   "country": "MN",
+   "verdict": "held",
+   "reason": "No source places their music-making in Mongolia. The only link is 6 releases issued in Mongolia (Peak Time Dance Music), among 42 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Justin James, Chicago, US."
+  },
+  {
+   "caseKey": "GH|dg|1601487",
+   "name": "Orchestre Lipua-Lipua",
+   "country": "GH",
+   "verdict": "held",
+   "reason": "No source places their music-making in Ghana. The only link is one release issued in Ghana (Philips), among 176 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Democratic Republic of the Congo, CD."
+  },
+  {
+   "caseKey": "ZM|dg|1601487",
+   "name": "Orchestre Lipua-Lipua",
+   "country": "ZM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Zambia. The only link is 2 releases issued in Zambia (Editions Veve), among 176 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Democratic Republic of the Congo, CD."
+  },
+  {
+   "caseKey": "ZM|dg|73202",
+   "name": "Evelyn King",
+   "country": "ZM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Zambia. The only link is one release issued in Zambia (RCA Victor), among 751 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: United States, US."
+  },
+  {
+   "caseKey": "PY|dg|360329",
+   "name": "Os Paralamas Do Sucesso",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "Popular in Paraguay and toured there, but a Brazilian band based in Rio; the Paraguayan releases are local editions. MusicBrainz: Rio de Janeiro, BR."
+  },
+  {
+   "caseKey": "PY|dg|33196",
+   "name": "Village People",
+   "country": "PY",
+   "verdict": "held",
+   "reason": "No source places their music-making in Paraguay. The only link is 2 releases issued in Paraguay (IFSA, Rhino Records (2)), among 1827 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: United States, US."
+  },
+  {
+   "caseKey": "KZ|dg|8956246",
+   "name": "Occultarum",
+   "country": "KZ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kazakhstan. The only link is one release issued in Kazakhstan (Narcoleptica Productions): a label or pressing there, not music made there. MusicBrainz: Know as Occultarum from 2019 till 2024, Italy, IT."
+  },
+  {
+   "caseKey": "XK|dg|4661048",
+   "name": "Scøpe",
+   "country": "XK",
+   "verdict": "held",
+   "reason": "No source places their music-making in Kosovo. The only link is one release issued in Kosovo (TMM Records): a label or pressing there, not music made there. MusicBrainz: Korean techno artist, Seoul, KR."
+  },
+  {
+   "caseKey": "ZM|dg|2596579",
+   "name": "Al Etto",
+   "country": "ZM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Zambia. The only link is one release issued in Zambia (Reaction (4)): a label or pressing there, not music made there. MusicBrainz: South Africa, ZA."
+  },
+  {
+   "caseKey": "SN|dg|10030429",
+   "name": "Money Beezoe",
+   "country": "SN",
+   "verdict": "held",
+   "reason": "No source places their music-making in Senegal. The only link is one release issued in Senegal (Dabass Records): a label or pressing there, not music made there. MusicBrainz: United States, US."
+  },
+  {
+   "caseKey": "NI|dg|833068",
+   "name": "Igor Oistrach",
+   "country": "NI",
+   "verdict": "held",
+   "reason": "No source places their music-making in Nicaragua. The only link is one release issued in Nicaragua (Sisa Records), among 1221 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: violinist, Ukraine, UA."
+  },
+  {
+   "caseKey": "TT|dg|1151854",
+   "name": "Spice And Company",
+   "country": "TT",
+   "verdict": "held",
+   "reason": "No source places their music-making in Trinidad & Tobago. The only link is one release issued in Trinidad & Tobago (CRS Music), among 59 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Barbados, BB."
+  },
+  {
+   "caseKey": "MD|dg|2692280",
+   "name": "TEKNO",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is 3 releases issued in Moldova (Find Your Harmony, Deeper Harmonies), among 40 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Polish DJ based in Cologne, Germany - House music, Köln, DE."
+  },
+  {
+   "caseKey": "MD|dg|2593986",
+   "name": "Aphotic Starfield",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is 2 releases issued in Moldova (Silent Flow): a label or pressing there, not music made there. MusicBrainz: Connecticut, US."
+  },
+  {
+   "caseKey": "FJ|dg|5163249",
+   "name": "ヒキガエルtoadofsky",
+   "country": "FJ",
+   "verdict": "held",
+   "reason": "No source places their music-making in Fiji. The only link is one release issued in Fiji (永遠に B O G U S // COLLECTIVE): a label or pressing there, not music made there. MusicBrainz: Philadelphia, US."
+  },
+  {
+   "caseKey": "AM|dg|2651666",
+   "name": "SevenEver",
+   "country": "AM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Armenia. The only link is one release issued in Armenia (Kitchen Recordings (2)), among 39 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Novosibirsk, RU."
+  },
+  {
+   "caseKey": "ZM|dg|4444615",
+   "name": "Evoloko Jocker",
+   "country": "ZM",
+   "verdict": "held",
+   "reason": "No source places their music-making in Zambia. The only link is 2 releases issued in Zambia (Not On Label, Editions Veve International), among 37 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: singer, Kinshasa, CD."
+  },
+  {
+   "caseKey": "MD|dg|7258741",
+   "name": "TwoDB",
+   "country": "MD",
+   "verdict": "held",
+   "reason": "No source places their music-making in Moldova. The only link is one release issued in Moldova (Deeper Harmonies): a label or pressing there, not music made there. MusicBrainz: New York, US."
+  },
+  {
+   "caseKey": "VN|dg|2810230",
+   "name": "Crisis Era",
+   "country": "VN",
+   "verdict": "held",
+   "reason": "The Vietnamese release is another producer's bootleg remix of their track. MusicBrainz: Vancouver, CA."
+  },
+  {
+   "caseKey": "AL|dg|830693",
+   "name": "Goncalo M",
+   "country": "AL",
+   "verdict": "held",
+   "reason": "No source places their music-making in Albania. The only link is 2 releases issued in Albania (Kamikaze Records (4)), among 51 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Techno Producer, Portugal, PT."
+  },
+  {
+   "caseKey": "AL|dg|2920519",
+   "name": "Brian Cid",
+   "country": "AL",
+   "verdict": "held",
+   "reason": "No source places their music-making in Albania. The only link is one release issued in Albania (SK Supreme Records), among 43 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: United States, US."
+  },
+  {
+   "caseKey": "HN|dg|2482622",
+   "name": "Tropicalisimo Apache",
+   "country": "HN",
+   "verdict": "held",
+   "reason": "No source places their music-making in Honduras. The only link is one release issued in Honduras (Discos de Centroamérica), among 70 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Coahuila, MX."
+  },
+  {
+   "caseKey": "PY|dg|5888517",
+   "name": "Los Hobbies",
+   "country": "PY",
+   "verdict": "released",
+   "evidence": "An Asunción dance band formed by young people from the city's Club Alemán: “Vivieron su gloria en los años setenta, cuando las orquestas de fiestas reinaban en la noche pop asuncena”. Their 1981 LP is “Industria Paraguaya”.",
+   "source": "https://www.abc.com.py/edicion-impresa/artes-espectaculos/2019/07/22/el-lado-rockero-de-los-hobbies/"
+  },
+  {
+   "caseKey": "BF|dg|5727259",
+   "name": "Diett Colaa",
+   "country": "BF",
+   "verdict": "held",
+   "reason": "No source places their music-making in Burkina Faso. The only link is one release issued in Burkina Faso (Not On Label (Diett Colaa Self-released)), among 24 releases, the rest issued elsewhere: a local edition, not music made there. MusicBrainz: Vaporwave, Buenos Aires, AR."
+  },
+  {
+   "caseKey": "UG|dg|5896619",
+   "name": "Nikita von Tiraspol",
+   "country": "UG",
+   "verdict": "held",
+   "reason": "No source places their music-making in Uganda. The only link is one release issued in Uganda (Owaitu Records): a label or pressing there, not music made there. MusicBrainz: Germany, DE."
+  }
+ ]
+}

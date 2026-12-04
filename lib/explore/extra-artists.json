@@ -4658,6 +4658,21 @@
         "wikidataId": null
       },
       {
+        "name": "Zeitgeist",
+        "source": "discogs",
+        "firstYear": 2010,
+        "lastYear": 2017,
+        "styles": [
+          "Gothic Metal",
+          "Rock",
+          "Industrial Metal"
+        ],
+        "releaseCount": 2,
+        "discogsArtistId": 2327232,
+        "wikidataId": null,
+        "reinstatedBy": "dedup-rule-v3"
+      },
+      {
         "name": "A Prueba de Balas",
         "source": "discogs",
         "firstYear": 2012,
@@ -5877,6 +5892,20 @@
         "aliases": [
           "Los Hnos Paraguayos"
         ]
+      },
+      {
+        "name": "Los Hobbies",
+        "source": "discogs",
+        "firstYear": 1981,
+        "lastYear": 1981,
+        "styles": [
+          "Rock",
+          "Pop"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 5888517,
+        "wikidataId": null,
+        "reinstatedBy": "dedup-rule-v3"
       },
       {
         "name": "Los Niños Cantores De Asunción",
@@ -76456,6 +76485,19 @@
         "wikidataId": null
       },
       {
+        "name": "Lord Spikeheart",
+        "source": "discogs",
+        "firstYear": 2023,
+        "lastYear": 2023,
+        "styles": [
+          "Experimental",
+          "Electronic"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 7832924,
+        "wikidataId": null
+      },
+      {
         "name": "Maddox",
         "source": "discogs",
         "firstYear": 2006,
@@ -91587,6 +91629,19 @@
         "aliases": [
           "Abitchessou Etchiba Avec Son Groupe Folklorique (Gue)"
         ]
+      },
+      {
+        "name": "Achille Johnny",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "African",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 4266717,
+        "wikidataId": null
       },
       {
         "name": "Adjakpon Rock Yves & L'Orchestre African Sunshine",
@@ -112047,6 +112102,23 @@
         "releaseCount": 1,
         "discogsArtistId": 6035400,
         "wikidataId": null
+      },
+      {
+        "name": "Tesfa Mariam Kidane",
+        "source": "discogs",
+        "firstYear": 1969,
+        "lastYear": 1969,
+        "styles": [
+          "African",
+          "Soul-Jazz",
+          "Rhythm & Blues"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 6034629,
+        "wikidataId": null,
+        "aliases": [
+          "Tesfamariam Kidane"
+        ]
       },
       {
         "name": "Tesfaye Belay",
@@ -174931,6 +175003,19 @@
         "wikidataId": null
       },
       {
+        "name": "Carlos Casas",
+        "source": "discogs",
+        "firstYear": 2021,
+        "lastYear": 2021,
+        "styles": [
+          "Field Recording",
+          "Non-Music"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 1022966,
+        "wikidataId": null
+      },
+      {
         "name": "Catpain",
         "source": "discogs",
         "firstYear": 2017,
@@ -179572,6 +179657,20 @@
         "releaseCount": 6,
         "discogsArtistId": 4881293,
         "wikidataId": "Q462676"
+      },
+      {
+        "name": "Adelina Ismajli",
+        "source": "discogs",
+        "firstYear": 2000,
+        "lastYear": 2008,
+        "styles": [
+          "Hip Hop",
+          "Pop",
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 5,
+        "discogsArtistId": 1068116,
+        "wikidataId": null
       },
       {
         "name": "Anila Bakiasi",
@@ -206407,6 +206506,20 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 7931033,
+        "wikidataId": null
+      },
+      {
+        "name": "Robert Henke",
+        "source": "discogs",
+        "firstYear": 2013,
+        "lastYear": 2013,
+        "styles": [
+          "Experimental",
+          "Ambient",
+          "IDM"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 14820,
         "wikidataId": null
       },
       {
@@ -236956,6 +237069,20 @@
         ]
       },
       {
+        "name": "Sunburst",
+        "source": "discogs",
+        "firstYear": 1976,
+        "lastYear": 1976,
+        "styles": [
+          "African",
+          "Afrobeat",
+          "Funk"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 3480905,
+        "wikidataId": null
+      },
+      {
         "name": "Super Deluk Band",
         "source": "discogs",
         "firstYear": 1990,
@@ -237725,6 +237852,18 @@
         ],
         "releaseCount": 1,
         "discogsArtistId": 4140350,
+        "wikidataId": null
+      },
+      {
+        "name": "Yung Verbal",
+        "source": "discogs",
+        "firstYear": 2010,
+        "lastYear": 2010,
+        "styles": [
+          "Hip Hop"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 2080484,
         "wikidataId": null
       },
       {
@@ -261145,6 +261284,21 @@
         "wikidataId": null,
         "pressedAs": [
           "Zaire"
+        ]
+      },
+      {
+        "name": "Pamelo Mounk'a",
+        "source": "discogs",
+        "firstYear": null,
+        "lastYear": null,
+        "styles": [
+          "Folk, World, & Country"
+        ],
+        "releaseCount": 1,
+        "discogsArtistId": 871607,
+        "wikidataId": null,
+        "aliases": [
+          "Pamelo"
         ]
       },
       {

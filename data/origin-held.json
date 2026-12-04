@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03",
+ "generatedAt": "2026-12-04",
  "ruledOn": "2026-09-28",
  "ruling": "Owner, Sep 28 2026: the gap-fill entries MusicBrainz files in another country (crosswalk audit, class foreign-catalog) with no ruling are moved to this held list under the origin rule, until there is evidence they performed or were based in the pool country. Nothing gets deleted: each record is stored whole.",
  "laterRulings": [
@@ -24927,45 +24927,6 @@
    }
   },
   {
-   "caseKey": "ZM|dg|3480905",
-   "country": "ZM",
-   "name": "Sunburst",
-   "discogsArtistId": 3480905,
-   "reason": "foreign-catalog-unruled",
-   "ruledOn": "2026-12-02",
-   "heldOn": "2026-12-03",
-   "evidence": {
-    "source": "data/gapfill-crosswalk-local-report.json",
-    "method": "Local MusicBrainz dump: artist-links (MB url relation to discogs.com/artist/{id}) → linked MB artists → MB country (resolved from city areas too) vs pool country; begin area walked to its country. ID-level evidence only; no name matching anywhere.",
-    "musicbrainz": [
-     {
-      "mbid": "1721c9d0-e3a4-43e3-8446-45b29282a512",
-      "mbName": "Sunburst",
-      "mbArea": "Tanzania",
-      "mbAreaCountry": "TZ",
-      "mbBeginArea": "Tanzania",
-      "mbBeginAreaCountry": "Tanzania",
-      "mbDisambiguation": "group from Tanzania"
-     }
-    ]
-   },
-   "edgeNeeded": "performed or based in the pool country",
-   "movedRecord": {
-    "name": "Sunburst",
-    "source": "discogs",
-    "firstYear": 1976,
-    "lastYear": 1976,
-    "styles": [
-     "African",
-     "Afrobeat",
-     "Funk"
-    ],
-    "releaseCount": 1,
-    "discogsArtistId": 3480905,
-    "wikidataId": null
-   }
-  },
-  {
    "caseKey": "GH|dg|307015",
    "country": "GH",
    "name": "Segun Bucknor & His Revolution",
@@ -26899,44 +26860,6 @@
    }
   },
   {
-   "caseKey": "BJ|dg|4266717",
-   "country": "BJ",
-   "name": "Achille Johnny",
-   "discogsArtistId": 4266717,
-   "reason": "foreign-catalog-unruled",
-   "ruledOn": "2026-12-02",
-   "heldOn": "2026-12-03",
-   "evidence": {
-    "source": "data/gapfill-crosswalk-local-report.json",
-    "method": "Local MusicBrainz dump: artist-links (MB url relation to discogs.com/artist/{id}) → linked MB artists → MB country (resolved from city areas too) vs pool country; begin area walked to its country. ID-level evidence only; no name matching anywhere.",
-    "musicbrainz": [
-     {
-      "mbid": "5014b243-003c-4616-870f-42a0df923aff",
-      "mbName": "Johnny Achille",
-      "mbArea": "Ghana",
-      "mbAreaCountry": "GH",
-      "mbBeginArea": null,
-      "mbBeginAreaCountry": null,
-      "mbDisambiguation": "Ghana, temporary guitart player in Sunny Blacks Band"
-     }
-    ]
-   },
-   "edgeNeeded": "performed or based in the pool country",
-   "movedRecord": {
-    "name": "Achille Johnny",
-    "source": "discogs",
-    "firstYear": null,
-    "lastYear": null,
-    "styles": [
-     "African",
-     "Folk, World, & Country"
-    ],
-    "releaseCount": 1,
-    "discogsArtistId": 4266717,
-    "wikidataId": null
-   }
-  },
-  {
    "caseKey": "MD|dg|4285370",
    "country": "MD",
    "name": "Maurice Giovannini",
@@ -27833,44 +27756,6 @@
    }
   },
   {
-   "caseKey": "UZ|dg|1022966",
-   "country": "UZ",
-   "name": "Carlos Casas",
-   "discogsArtistId": 1022966,
-   "reason": "foreign-catalog-unruled",
-   "ruledOn": "2026-12-02",
-   "heldOn": "2026-12-03",
-   "evidence": {
-    "source": "data/gapfill-crosswalk-local-report.json",
-    "method": "Local MusicBrainz dump: artist-links (MB url relation to discogs.com/artist/{id}) → linked MB artists → MB country (resolved from city areas too) vs pool country; begin area walked to its country. ID-level evidence only; no name matching anywhere.",
-    "musicbrainz": [
-     {
-      "mbid": "6092ca8e-96d3-40d5-bcd1-2c1233b2aa03",
-      "mbName": "Carlos Casas",
-      "mbArea": "Barcelona",
-      "mbAreaCountry": "ES",
-      "mbBeginArea": null,
-      "mbBeginAreaCountry": null,
-      "mbDisambiguation": "Spanish director and visual artist"
-     }
-    ]
-   },
-   "edgeNeeded": "performed or based in the pool country",
-   "movedRecord": {
-    "name": "Carlos Casas",
-    "source": "discogs",
-    "firstYear": 2021,
-    "lastYear": 2021,
-    "styles": [
-     "Field Recording",
-     "Non-Music"
-    ],
-    "releaseCount": 1,
-    "discogsArtistId": 1022966,
-    "wikidataId": null
-   }
-  },
-  {
    "caseKey": "MD|dg|4922256",
    "country": "MD",
    "name": "Omrr",
@@ -28022,44 +27907,6 @@
     "discogsArtistId": 3005848,
     "wikidataId": null,
     "reinstatedBy": "dedup-rule-v3"
-   }
-  },
-  {
-   "caseKey": "UG|dg|7832924",
-   "country": "UG",
-   "name": "Lord Spikeheart",
-   "discogsArtistId": 7832924,
-   "reason": "foreign-catalog-unruled",
-   "ruledOn": "2026-12-02",
-   "heldOn": "2026-12-03",
-   "evidence": {
-    "source": "data/gapfill-crosswalk-local-report.json",
-    "method": "Local MusicBrainz dump: artist-links (MB url relation to discogs.com/artist/{id}) → linked MB artists → MB country (resolved from city areas too) vs pool country; begin area walked to its country. ID-level evidence only; no name matching anywhere.",
-    "musicbrainz": [
-     {
-      "mbid": "62e1043b-07e6-440e-bdf6-227ea2876e81",
-      "mbName": "Lord Spikeheart",
-      "mbArea": "Nairobi",
-      "mbAreaCountry": "KE",
-      "mbBeginArea": null,
-      "mbBeginAreaCountry": null,
-      "mbDisambiguation": "Kenyan rapper/producer Martin Khanja"
-     }
-    ]
-   },
-   "edgeNeeded": "performed or based in the pool country",
-   "movedRecord": {
-    "name": "Lord Spikeheart",
-    "source": "discogs",
-    "firstYear": 2023,
-    "lastYear": 2023,
-    "styles": [
-     "Experimental",
-     "Electronic"
-    ],
-    "releaseCount": 1,
-    "discogsArtistId": 7832924,
-    "wikidataId": null
    }
   },
   {
@@ -28412,48 +28259,6 @@
     "wikidataId": null,
     "aliases": [
      "Bobby Winston Francis"
-    ]
-   }
-  },
-  {
-   "caseKey": "ET|dg|6034629",
-   "country": "ET",
-   "name": "Tesfa Mariam Kidane",
-   "discogsArtistId": 6034629,
-   "reason": "foreign-catalog-unruled",
-   "ruledOn": "2026-12-02",
-   "heldOn": "2026-12-03",
-   "evidence": {
-    "source": "data/gapfill-crosswalk-local-report.json",
-    "method": "Local MusicBrainz dump: artist-links (MB url relation to discogs.com/artist/{id}) → linked MB artists → MB country (resolved from city areas too) vs pool country; begin area walked to its country. ID-level evidence only; no name matching anywhere.",
-    "musicbrainz": [
-     {
-      "mbid": "6d94a315-19f8-4bd0-9846-99f381a4a172",
-      "mbName": "Tèsfa‐Maryam Kidané",
-      "mbArea": "United States",
-      "mbAreaCountry": "US",
-      "mbBeginArea": "Eritrea",
-      "mbBeginAreaCountry": "Eritrea",
-      "mbDisambiguation": ""
-     }
-    ]
-   },
-   "edgeNeeded": "performed or based in the pool country",
-   "movedRecord": {
-    "name": "Tesfa Mariam Kidane",
-    "source": "discogs",
-    "firstYear": 1969,
-    "lastYear": 1969,
-    "styles": [
-     "African",
-     "Soul-Jazz",
-     "Rhythm & Blues"
-    ],
-    "releaseCount": 1,
-    "discogsArtistId": 6034629,
-    "wikidataId": null,
-    "aliases": [
-     "Tesfamariam Kidane"
     ]
    }
   },
@@ -28966,46 +28771,6 @@
    }
   },
   {
-   "caseKey": "PY|dg|2327232",
-   "country": "PY",
-   "name": "Zeitgeist",
-   "discogsArtistId": 2327232,
-   "reason": "foreign-catalog-auto-reinstated",
-   "ruledOn": "2026-12-02",
-   "heldOn": "2026-12-03",
-   "evidence": {
-    "source": "data/gapfill-crosswalk-local-report.json",
-    "method": "Local MusicBrainz dump: artist-links (MB url relation to discogs.com/artist/{id}) → linked MB artists → MB country (resolved from city areas too) vs pool country; begin area walked to its country. ID-level evidence only; no name matching anywhere.",
-    "musicbrainz": [
-     {
-      "mbid": "74b4fb8c-93ab-4392-a4e7-318c9d255b7e",
-      "mbName": "Zeitgeist",
-      "mbArea": "United States",
-      "mbAreaCountry": "US",
-      "mbBeginArea": null,
-      "mbBeginAreaCountry": null,
-      "mbDisambiguation": "United States Grindcore"
-     }
-    ]
-   },
-   "edgeNeeded": "performed or based in the pool country",
-   "movedRecord": {
-    "name": "Zeitgeist",
-    "source": "discogs",
-    "firstYear": 2010,
-    "lastYear": 2017,
-    "styles": [
-     "Gothic Metal",
-     "Rock",
-     "Industrial Metal"
-    ],
-    "releaseCount": 2,
-    "discogsArtistId": 2327232,
-    "wikidataId": null,
-    "reinstatedBy": "dedup-rule-v3"
-   }
-  },
-  {
    "caseKey": "AM|dg|6495966",
    "country": "AM",
    "name": "Gutenn",
@@ -29042,46 +28807,6 @@
     "releaseCount": 1,
     "discogsArtistId": 6495966,
     "wikidataId": null
-   }
-  },
-  {
-   "caseKey": "CD|dg|871607",
-   "country": "CD",
-   "name": "Pamelo Mounk'a",
-   "discogsArtistId": 871607,
-   "reason": "foreign-catalog-unruled",
-   "ruledOn": "2026-12-02",
-   "heldOn": "2026-12-03",
-   "evidence": {
-    "source": "data/gapfill-crosswalk-local-report.json",
-    "method": "Local MusicBrainz dump: artist-links (MB url relation to discogs.com/artist/{id}) → linked MB artists → MB country (resolved from city areas too) vs pool country; begin area walked to its country. ID-level evidence only; no name matching anywhere.",
-    "musicbrainz": [
-     {
-      "mbid": "7614d716-7391-448b-b937-d52f66cadd46",
-      "mbName": "Pamelo Mounk’a",
-      "mbArea": "Congo",
-      "mbAreaCountry": "CG",
-      "mbBeginArea": "Brazzaville",
-      "mbBeginAreaCountry": "Congo",
-      "mbDisambiguation": ""
-     }
-    ]
-   },
-   "edgeNeeded": "performed or based in the pool country",
-   "movedRecord": {
-    "name": "Pamelo Mounk'a",
-    "source": "discogs",
-    "firstYear": null,
-    "lastYear": null,
-    "styles": [
-     "Folk, World, & Country"
-    ],
-    "releaseCount": 1,
-    "discogsArtistId": 871607,
-    "wikidataId": null,
-    "aliases": [
-     "Pamelo"
-    ]
    }
   },
   {
@@ -32426,45 +32151,6 @@
    }
   },
   {
-   "caseKey": "AL|dg|1068116",
-   "country": "AL",
-   "name": "Adelina Ismajli",
-   "discogsArtistId": 1068116,
-   "reason": "foreign-catalog-unruled",
-   "ruledOn": "2026-12-02",
-   "heldOn": "2026-12-03",
-   "evidence": {
-    "source": "data/gapfill-crosswalk-local-report.json",
-    "method": "Local MusicBrainz dump: artist-links (MB url relation to discogs.com/artist/{id}) → linked MB artists → MB country (resolved from city areas too) vs pool country; begin area walked to its country. ID-level evidence only; no name matching anywhere.",
-    "musicbrainz": [
-     {
-      "mbid": "d6f09aaa-21f6-480d-848f-b1e40873ad25",
-      "mbName": "Adelina Ismajli",
-      "mbArea": "Pristina",
-      "mbAreaCountry": "XK",
-      "mbBeginArea": "Pristina",
-      "mbBeginAreaCountry": "Kosovo",
-      "mbDisambiguation": ""
-     }
-    ]
-   },
-   "edgeNeeded": "performed or based in the pool country",
-   "movedRecord": {
-    "name": "Adelina Ismajli",
-    "source": "discogs",
-    "firstYear": 2000,
-    "lastYear": 2008,
-    "styles": [
-     "Hip Hop",
-     "Pop",
-     "Folk, World, & Country"
-    ],
-    "releaseCount": 5,
-    "discogsArtistId": 1068116,
-    "wikidataId": null
-   }
-  },
-  {
    "caseKey": "GH|dg|1034113",
    "country": "GH",
    "name": "Sidney, George And Jackie",
@@ -33166,45 +32852,6 @@
    }
   },
   {
-   "caseKey": "VN|dg|14820",
-   "country": "VN",
-   "name": "Robert Henke",
-   "discogsArtistId": 14820,
-   "reason": "foreign-catalog-unruled",
-   "ruledOn": "2026-12-02",
-   "heldOn": "2026-12-03",
-   "evidence": {
-    "source": "data/gapfill-crosswalk-local-report.json",
-    "method": "Local MusicBrainz dump: artist-links (MB url relation to discogs.com/artist/{id}) → linked MB artists → MB country (resolved from city areas too) vs pool country; begin area walked to its country. ID-level evidence only; no name matching anywhere.",
-    "musicbrainz": [
-     {
-      "mbid": "e34bb7bf-53ec-4fbb-b23b-dd839d9d662d",
-      "mbName": "Robert Henke",
-      "mbArea": "Germany",
-      "mbAreaCountry": "DE",
-      "mbBeginArea": "München",
-      "mbBeginAreaCountry": "Germany",
-      "mbDisambiguation": "German electronic musician and mastering engineer"
-     }
-    ]
-   },
-   "edgeNeeded": "performed or based in the pool country",
-   "movedRecord": {
-    "name": "Robert Henke",
-    "source": "discogs",
-    "firstYear": 2013,
-    "lastYear": 2013,
-    "styles": [
-     "Experimental",
-     "Ambient",
-     "IDM"
-    ],
-    "releaseCount": 1,
-    "discogsArtistId": 14820,
-    "wikidataId": null
-   }
-  },
-  {
    "caseKey": "TT|dg|1845834",
    "country": "TT",
    "name": "Arturo Tappin",
@@ -33472,43 +33119,6 @@
     ],
     "releaseCount": 1,
     "discogsArtistId": 368081,
-    "wikidataId": null
-   }
-  },
-  {
-   "caseKey": "ZM|dg|2080484",
-   "country": "ZM",
-   "name": "Yung Verbal",
-   "discogsArtistId": 2080484,
-   "reason": "foreign-catalog-unruled",
-   "ruledOn": "2026-12-02",
-   "heldOn": "2026-12-03",
-   "evidence": {
-    "source": "data/gapfill-crosswalk-local-report.json",
-    "method": "Local MusicBrainz dump: artist-links (MB url relation to discogs.com/artist/{id}) → linked MB artists → MB country (resolved from city areas too) vs pool country; begin area walked to its country. ID-level evidence only; no name matching anywhere.",
-    "musicbrainz": [
-     {
-      "mbid": "e6c1593a-9f61-4ee1-8ba4-6aec3437d12a",
-      "mbName": "Yung Verbal",
-      "mbArea": "Pretoria",
-      "mbAreaCountry": "ZA",
-      "mbBeginArea": null,
-      "mbBeginAreaCountry": null,
-      "mbDisambiguation": "South African rapper"
-     }
-    ]
-   },
-   "edgeNeeded": "performed or based in the pool country",
-   "movedRecord": {
-    "name": "Yung Verbal",
-    "source": "discogs",
-    "firstYear": 2010,
-    "lastYear": 2010,
-    "styles": [
-     "Hip Hop"
-    ],
-    "releaseCount": 1,
-    "discogsArtistId": 2080484,
     "wikidataId": null
    }
   },
@@ -34870,45 +34480,6 @@
    }
   },
   {
-   "caseKey": "PY|dg|5888517",
-   "country": "PY",
-   "name": "Los Hobbies",
-   "discogsArtistId": 5888517,
-   "reason": "foreign-catalog-auto-reinstated",
-   "ruledOn": "2026-12-02",
-   "heldOn": "2026-12-03",
-   "evidence": {
-    "source": "data/gapfill-crosswalk-local-report.json",
-    "method": "Local MusicBrainz dump: artist-links (MB url relation to discogs.com/artist/{id}) → linked MB artists → MB country (resolved from city areas too) vs pool country; begin area walked to its country. ID-level evidence only; no name matching anywhere.",
-    "musicbrainz": [
-     {
-      "mbid": "fec00d94-dd0b-4f60-8cc5-1824afa8c20d",
-      "mbName": "Los Hobbies",
-      "mbArea": "Chile",
-      "mbAreaCountry": "CL",
-      "mbBeginArea": null,
-      "mbBeginAreaCountry": null,
-      "mbDisambiguation": ""
-     }
-    ]
-   },
-   "edgeNeeded": "performed or based in the pool country",
-   "movedRecord": {
-    "name": "Los Hobbies",
-    "source": "discogs",
-    "firstYear": 1981,
-    "lastYear": 1981,
-    "styles": [
-     "Rock",
-     "Pop"
-    ],
-    "releaseCount": 1,
-    "discogsArtistId": 5888517,
-    "wikidataId": null,
-    "reinstatedBy": "dedup-rule-v3"
-   }
-  },
-  {
    "caseKey": "BF|dg|5727259",
    "country": "BF",
    "name": "Diett Colaa",
@@ -34986,7 +34557,85 @@
    }
   }
  ],
- "released": [],
+ "released": [
+  {
+   "caseKey": "ZM|dg|3480905",
+   "country": "ZM",
+   "name": "Sunburst",
+   "releasedOn": "2026-12-04",
+   "because": "Moved to Zambia and recorded there: “In 1974, Sunburst met Zambian musician Rikki Ililonga … and he invited them to Zambia”; first full album made “in 1976 in Lusaka”; Ave Africa credits “Recorded At: DB Studios, Lusaka”. Two members are already on Ear Clef under Zambia. Source: https://www.discogs.com/artist/3480905 (profile and the Ave Africa credits). Hand-checked Dec 4 2026."
+  },
+  {
+   "caseKey": "CD|dg|871607",
+   "country": "CD",
+   "name": "Pamelo Mounk'a",
+   "releasedOn": "2026-12-04",
+   "because": "Based in Kinshasa as a member of a Kinshasa band: “En avril 1964, Pablito fait défection des Bantous et traverse à nouveau le Pool Malebo pour intégrer à Kinshasa le groupe African Fiesta”; 1959–62 he travelled regularly to Kinshasa to compose for Tabu Ley. Source: https://fr.wikipedia.org/wiki/Pam%C3%A9lo_Mounka. Hand-checked Dec 4 2026."
+  },
+  {
+   "caseKey": "BJ|dg|4266717",
+   "country": "BJ",
+   "name": "Achille Johnny",
+   "releasedOn": "2026-12-04",
+   "because": "Member of T.P. Orchestre Poly-Rythmo (Cotonou) in 1967 per MusicBrainz, and all five of his releases were issued in Dahomey/Benin (Achille Johnny et Son Ensemble). Source: https://musicbrainz.org/artist/5014b243-003c-4616-870f-42a0df923aff. Hand-checked Dec 4 2026."
+  },
+  {
+   "caseKey": "ET|dg|6034629",
+   "country": "ET",
+   "name": "Tesfa Mariam Kidane",
+   "releasedOn": "2026-12-04",
+   "because": "“Got his start with the Police Orchestra in Asmara” (then part of Ethiopia) and played with the Ras Band and The All Star Band before leaving for the US in 1972; his 1969 single came out on Amha Records, Addis Ababa. Source: https://www.discogs.com/artist/6034629 and https://musicbrainz.org/artist/6d94a315-19f8-4bd0-9846-99f381a4a172. Hand-checked Dec 4 2026."
+  },
+  {
+   "caseKey": "ZM|dg|2080484",
+   "country": "ZM",
+   "name": "Yung Verbal",
+   "releasedOn": "2026-12-04",
+   "because": "Member of Zone Fam, “a Zambian hip hop supergroup based in Lusaka … composed of … Reginald Lube (Yung Verbal)”; his one release, Gutta Muzik, carries “Features from all Zone Fam Members”. Source: https://en.wikipedia.org/wiki/Zone_Fam and https://www.discogs.com/release/2643245. Hand-checked Dec 4 2026."
+  },
+  {
+   "caseKey": "UG|dg|7832924",
+   "country": "UG",
+   "name": "Lord Spikeheart",
+   "releasedOn": "2026-12-04",
+   "because": "Recorded in Kampala: his band Duma's debut album was “Recorded at Nyege Nyege Studios in Kampala over three months in mid 2019”, and the Discogs credits list him on it with “Recorded At – Nyege Nyege Studios”. Source: https://nyegenyegetapes.bandcamp.com/album/duma and https://www.discogs.com/release/16029040. Hand-checked Dec 4 2026."
+  },
+  {
+   "caseKey": "VN|dg|14820",
+   "country": "VN",
+   "name": "Robert Henke",
+   "releasedOn": "2026-12-04",
+   "because": "Recorded in Hanoi: Hanoi Soundscape is built from “the honking, the banging and the clattering which Henke, Tri Minh and Vu Nhat Tan have collected from all corners of the city”; the release notes add “original field recordings … from Hanoi”. Source: https://hanoigrapevine.com/2010/03/hanoi-soundscape and https://www.discogs.com/release/4817750. Hand-checked Dec 4 2026."
+  },
+  {
+   "caseKey": "UZ|dg|1022966",
+   "country": "UZ",
+   "name": "Carlos Casas",
+   "releasedOn": "2026-12-04",
+   "because": "Recorded in Uzbekistan: Mahalla Soundscape was “recorded in Tashkent, the capital of Uzbekistan, while visiting mahallas”, for the Uzbekistan Pavilion at the 17th International Architecture Exhibition. Source: https://www.slowdown.media/article/this-soundscape-brings-an-age-old-model-of-communal-living-to-life and https://www.discogs.com/release/18809602. Hand-checked Dec 4 2026."
+  },
+  {
+   "caseKey": "PY|dg|2327232",
+   "country": "PY",
+   "name": "Zeitgeist",
+   "releasedOn": "2026-12-04",
+   "because": "A gothic metal band from Asunción, formed 2007, with the same releases as on Discogs (Zeitgeist demo 2010, “Shallow Play” 2013, “Mind” 2017, all Paraguayan); Última Hora lists it among “las bandas paraguayas de metal más representativas”. The MusicBrainz link (US grindcore) is a different band. Source: https://www.spirit-of-metal.com/es/band/Zeitgeist_(PAR) and https://www.ultimahora.com/lanzaran-compilado-metal-paraguayo-2017-n1040044. Hand-checked Dec 4 2026."
+  },
+  {
+   "caseKey": "PY|dg|5888517",
+   "country": "PY",
+   "name": "Los Hobbies",
+   "releasedOn": "2026-12-04",
+   "because": "An Asunción dance band formed by young people from the city's Club Alemán: “Vivieron su gloria en los años setenta, cuando las orquestas de fiestas reinaban en la noche pop asuncena”. Their 1981 LP is “Industria Paraguaya”. Source: https://www.abc.com.py/edicion-impresa/artes-espectaculos/2019/07/22/el-lado-rockero-de-los-hobbies/. Hand-checked Dec 4 2026."
+  },
+  {
+   "caseKey": "AL|dg|1068116",
+   "country": "AL",
+   "name": "Adelina Ismajli",
+   "releasedOn": "2026-12-04",
+   "because": "Part of the Albanian scene for years: her family moved to Albania, and she competed at Festivali i Këngës on RTSH in Tirana in 1992 (best debutante), 1995, 1996 and 1997, and at Kënga Magjike in 1999 and 2009; five of her nine releases are Albanian. Source: https://www.kosovarja-ks.com/adelina-ismaili/. Hand-checked Dec 4 2026."
+  }
+ ],
  "keptOnEvidence": [
   {
    "caseKey": "CM|dg|1209330",
