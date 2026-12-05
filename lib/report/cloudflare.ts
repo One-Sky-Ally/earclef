@@ -13,7 +13,7 @@
 import { weekInstants, type ReportWeek } from './week'
 
 const ENDPOINT = 'https://api.cloudflare.com/client/v4/graphql'
-const DATASET = 'rumPageloadEventsAdaptiveGroups'
+export const DATASET = 'rumPageloadEventsAdaptiveGroups'
 /** The address visitors use; Cloudflare files its counts under it. */
 export const SITE_HOST = 'earclef.com'
 
@@ -53,7 +53,7 @@ export type CloudflareResult =
 
 export type CloudflareEnv = Record<string, string | undefined>
 
-interface QueryArgs {
+export interface QueryArgs {
   accountTag: string
   host: string
   from: string
@@ -61,16 +61,24 @@ interface QueryArgs {
 }
 
 /**
- * The GraphQL question. Values are written into the text, so each one
- * must match its plain shape first — nothing else can get in.
+ * The filter every question shares: one site, one stretch of time, bots
+ * left out. Values are written into the text of a question, so each one
+ * (the account id included) must match its plain shape first — nothing
+ * else can get in.
  */
-export function cloudflareQuery({ accountTag, host, from, until }: QueryArgs): string {
+export function checkedFilter({ accountTag, host, from, until }: QueryArgs): string {
   if (!ACCOUNT_SHAPE.test(accountTag)) throw new Error('The account id is not in the expected form')
   if (!HOST_SHAPE.test(host)) throw new Error('The site address is not in the expected form')
   if (!INSTANT_SHAPE.test(from) || !INSTANT_SHAPE.test(until)) {
     throw new Error('The week is not in the expected form')
   }
-  const filter = `{ datetime_geq: "${from}", datetime_lt: "${until}", requestHost: "${host}", bot: 0 }`
+  return `{ datetime_geq: "${from}", datetime_lt: "${until}", requestHost: "${host}", bot: 0 }`
+}
+
+/** The GraphQL question for one week. */
+export function cloudflareQuery(args: QueryArgs): string {
+  const { accountTag } = args
+  const filter = checkedFilter(args)
   const list = (limit: number, order: string) =>
     `${DATASET}(filter: ${filter}, limit: ${limit}, orderBy: [${order}])`
   return `{
@@ -101,19 +109,19 @@ export function cloudflareQuery({ accountTag, host, from, until }: QueryArgs): s
 }`
 }
 
-type Json = Record<string, unknown>
+export type Json = Record<string, unknown>
 
 const isRecord = (value: unknown): value is Json =>
   typeof value === 'object' && value !== null && !Array.isArray(value)
 
-function total(value: unknown, what: string): number {
+export function total(value: unknown, what: string): number {
   if (typeof value !== 'number' || !Number.isFinite(value) || value < 0) {
     throw new Error(`Cloudflare's answer has ${what} that is not a count`)
   }
   return Math.round(value)
 }
 
-function field(row: Json, group: string, name: string): unknown {
+export function field(row: Json, group: string, name: string): unknown {
   const inner = row[group]
   return isRecord(inner) ? inner[name] : undefined
 }
@@ -124,7 +132,7 @@ function label(row: Json, name: string): string {
   return value
 }
 
-function rows(account: Json, name: string): Json[] {
+export function rows(account: Json, name: string): Json[] {
   const list = account[name]
   if (!Array.isArray(list) || !list.every(isRecord)) {
     throw new Error(`Cloudflare's answer has no "${name}" list`)
@@ -142,8 +150,8 @@ function firstError(body: Json): string | null {
 
 const visitsOf = (row: Json): number => total(field(row, 'sum', 'visits'), 'visits')
 
-/** Cloudflare's answer as plain totals; throws with the reason when it is anything else. */
-export function parseCloudflare(body: unknown): CloudflareWeek {
+/** The account's part of an answer; throws with the reason when Cloudflare sent anything else. */
+export function accountOf(body: unknown): Json {
   if (!isRecord(body)) throw new Error("Cloudflare's answer was not readable")
   const error = firstError(body)
   if (error) throw new Error(`Cloudflare answered with an error: ${error}`)
@@ -151,7 +159,12 @@ export function parseCloudflare(body: unknown): CloudflareWeek {
   const accounts = isRecord(viewer) ? viewer.accounts : undefined
   const account = Array.isArray(accounts) ? accounts[0] : undefined
   if (!isRecord(account)) throw new Error("Cloudflare's answer has no account in it")
+  return account
+}
 
+/** Cloudflare's answer as plain totals; throws with the reason when it is anything else. */
+export function parseCloudflare(body: unknown): CloudflareWeek {
+  const account = accountOf(body)
   const byDay = rows(account, 'byDay')
   const byPath = rows(account, 'byPath')
   return {
@@ -188,15 +201,16 @@ export function cloudflareKeys(
 
 /**
  * Sends one GraphQL question. Returns the parsed body, or null when
- * Cloudflare stayed silent (asked ATTEMPTS times). The key travels only
- * in the Authorization header.
+ * Cloudflare stayed silent (asked `attempts` times, ATTEMPTS unless
+ * told otherwise). The key travels only in the Authorization header.
  */
 export async function askCloudflare(
   query: string,
   token: string,
   fetcher: typeof fetch,
+  attempts: number = ATTEMPTS,
 ): Promise<unknown | null> {
-  for (let attempt = 0; attempt < ATTEMPTS; attempt++) {
+  for (let attempt = 0; attempt < attempts; attempt++) {
     try {
       const response = await fetcher(ENDPOINT, {
         method: 'POST',
@@ -214,7 +228,8 @@ export async function askCloudflare(
   return null
 }
 
-const withoutKey = (text: string, token: string): string =>
+/** An error's text with the key taken out, cut to a safe length. */
+export const withoutKey = (text: string, token: string): string =>
   text.split(token).join('[key]').slice(0, DETAIL_LENGTH)
 
 export async function fetchCloudflareWeek(

@@ -1,6 +1,7 @@
 import { isOwner, unauthorized } from '@/lib/curation/auth'
 import { emailConfigured, sendOwnerSummary } from '@/lib/membership/email'
 import { isTypeName, probeCloudflareType } from '@/lib/report/cloudflareProbe'
+import { measureSampling } from '@/lib/report/cloudflareSampling'
 import { gatherReport } from '@/lib/report/gather'
 import { renderReport } from '@/lib/report/layout'
 import { RECIPIENT_SETTING, reportRecipient } from '@/lib/report/recipient'
@@ -19,6 +20,8 @@ import {
  *        the last full week, or ?week=<its Monday> for an earlier one.
  *        ?probe=<TypeName> instead asks Cloudflare to describe one of
  *        its API's types (troubleshooting; lib/report/cloudflareProbe).
+ *        ?sampling=1 instead asks Cloudflare how far back its figures
+ *        are still exact (lib/report/cloudflareSampling).
  * POST — sends that summary now to the WEEKLY_REPORT_TO address, with
  *        "[test]" in the subject. It is not remembered as the week's
  *        send, so Monday's schedule is unaffected.
@@ -43,11 +46,13 @@ function askedWeek(request: Request, now: Date): ReportWeek | null {
 export async function GET(request: Request): Promise<Response> {
   if (!isOwner(request)) return unauthorized()
   try {
-    const probe = new URL(request.url).searchParams.get('probe')
+    const params = new URL(request.url).searchParams
+    const probe = params.get('probe')
     if (probe !== null) {
       if (!isTypeName(probe)) return json({ error: 'probe must be a type name' }, 400)
       return json(await probeCloudflareType(probe))
     }
+    if (params.has('sampling')) return json(await measureSampling(new Date()))
     const week = askedWeek(request, new Date())
     if (!week) return json({ error: WEEK_ERROR }, 400)
     const [{ report, cloudflare }, sent] = await Promise.all([
