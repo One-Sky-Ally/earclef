@@ -103,7 +103,46 @@ test('an answer becomes plain per-day, per-page, per-country and per-site totals
     { host: '', visits: 5 },
     { host: 'example.org', visits: 3 },
   ])
-  assert.equal(week.sampled, false)
+  assert.equal(week.estimatedPageViews, 0)
+})
+
+test('page views Cloudflare worked out from a sample are counted, day by day', () => {
+  // An old week: each record stands for ten page views, so 2 of the 20 were recorded.
+  const old = goodBody()
+  const oldDay = old.data.viewer.accounts[0].byDay[0]
+  oldDay.count = 20
+  oldDay.avg.sampleInterval = 10
+  assert.equal(parseCloudflare(old).estimatedPageViews, 18)
+
+  // A recent busy day: 78 records stand for 80 page views, so 2 were worked out.
+  const recent = goodBody()
+  const busyDay = recent.data.viewer.accounts[0].byDay[0]
+  busyDay.count = 80
+  busyDay.avg.sampleInterval = 80 / 78
+  assert.equal(parseCloudflare(recent).estimatedPageViews, 2)
+})
+
+test('estimates on several days add up, and odd figures never go below one record', () => {
+  const body = goodBody()
+  const [first, second] = body.data.viewer.accounts[0].byDay
+  first.count = 20
+  first.avg.sampleInterval = 10
+  second.count = 80
+  second.avg.sampleInterval = 80 / 78
+  assert.equal(parseCloudflare(body).estimatedPageViews, 18 + 2)
+
+  // Three page views said to stand ten to a record: one record, two worked out.
+  first.count = 3
+  // Less than one page view to a record cannot be; taken as counted.
+  second.avg.sampleInterval = 0.5
+  assert.equal(parseCloudflare(body).estimatedPageViews, 2)
+})
+
+test('a day Cloudflare says nothing about sampling for is taken as counted', () => {
+  const body = goodBody()
+  const day = body.data.viewer.accounts[0].byDay[0] as { avg?: unknown }
+  delete day.avg
+  assert.equal(parseCloudflare(body).estimatedPageViews, 0)
 })
 
 test('sampling and a full page list are both reported, never hidden', () => {
@@ -115,7 +154,7 @@ test('sampling and a full page list are both reported, never hidden', () => {
     dimensions: { requestPath: `/a/${index}` },
   }))
   const week = parseCloudflare(body)
-  assert.equal(week.sampled, true)
+  assert.ok(week.estimatedPageViews > 0)
   assert.equal(week.pathsComplete, false)
 })
 

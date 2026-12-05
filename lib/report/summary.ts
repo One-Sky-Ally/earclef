@@ -207,9 +207,11 @@ function ranked(
 function cloudflareNote(cloudflare: CloudflareResult): string {
   if (cloudflare.status === 'not-configured') return 'not available (no Cloudflare key is set)'
   if (cloudflare.status === 'failed') return `not available (${cloudflare.reason})`
-  return cloudflare.data.sampled
-    ? 'ok (Cloudflare sampled this week, so its figures are estimates)'
-    : 'ok'
+  const { days, estimatedPageViews } = cloudflare.data
+  if (estimatedPageViews === 0) return 'ok'
+  const pageViews = sum(days.map((day) => day.pageViews))
+  const recorded = pageViews - estimatedPageViews
+  return `ok (partly an estimate: Cloudflare recorded ${recorded} of the week's ${pageViews} page views and worked out the rest from a sample)`
 }
 
 function sectionViewsNote(data: CloudflareWeek | null): string {

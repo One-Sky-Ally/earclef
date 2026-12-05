@@ -38,7 +38,7 @@ const cloudflareWeek = (): CloudflareWeek => ({
     { host: '', visits: 5 },
     { host: 'example.org', visits: 3 },
   ],
-  sampled: false,
+  estimatedPageViews: 0,
 })
 
 const inputs = (over: Partial<ReportInputs> = {}): ReportInputs => ({
@@ -273,11 +273,20 @@ test('pages Cloudflare left off a full list are counted under other, and said so
   assert.equal(complete.sources.pageViewsBySection, 'ok')
 })
 
-test('sampled Cloudflare figures are marked as estimates', () => {
-  const data = { ...cloudflareWeek(), sampled: true }
-  const report = buildReport(inputs({ cloudflare: { status: 'ok', data } }))
-  assert.match(report.sources.cloudflare, /^ok \(.*estimate/)
-  assert.equal(buildReport(inputs()).sources.cloudflare, 'ok')
+test('estimated Cloudflare figures say how much of the week was estimated', () => {
+  const pageViews = cloudflareWeek().days.reduce((all, day) => all + day.pageViews, 0)
+  const noteWith = (estimatedPageViews: number): string =>
+    buildReport(
+      inputs({ cloudflare: { status: 'ok', data: { ...cloudflareWeek(), estimatedPageViews } } }),
+    ).sources.cloudflare
+  // A recent week with a busy moment: nearly all of it counted.
+  assert.equal(
+    noteWith(2),
+    `ok (partly an estimate: Cloudflare recorded ${pageViews - 2} of the week's ${pageViews} page views and worked out the rest from a sample)`,
+  )
+  // An old week: one page view in ten was kept.
+  assert.ok(noteWith(pageViews - 2).includes(`recorded 2 of the week's ${pageViews} page views`))
+  assert.equal(noteWith(0), 'ok')
 })
 
 test('a quiet week is all zeros with every line still there', () => {
@@ -291,7 +300,7 @@ test('a quiet week is all zeros with every line still there', () => {
           pathsComplete: true,
           countries: [],
           referrers: [],
-          sampled: false,
+          estimatedPageViews: 0,
         },
       },
       tally: empty(WEEK.days),

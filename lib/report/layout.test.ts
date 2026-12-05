@@ -36,7 +36,7 @@ const fullReport = (): WeeklyReport =>
           { host: '', visits: 14 },
           { host: 'example.org', visits: 5 },
         ],
-        sampled: false,
+        estimatedPageViews: 0,
       },
     },
     tally: WEEK.days.map((day) => ({
@@ -194,7 +194,7 @@ test('a week with no visits still shows every line, and "none" for the lists', (
     week: WEEK,
     cloudflare: {
       status: 'ok',
-      data: { days: [], paths: [], pathsComplete: true, countries: [], referrers: [], sampled: false },
+      data: { days: [], paths: [], pathsComplete: true, countries: [], referrers: [], estimatedPageViews: 0 },
     },
     tally: WEEK.days.map((day) => ({ day, totals: {} })),
     previousTally: weekBefore(WEEK).days.map((day) => ({ day, totals: {} })),

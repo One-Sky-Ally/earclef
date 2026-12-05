@@ -42,8 +42,16 @@ export interface CloudflareWeek {
   countries: { name: string; visits: number }[]
   /** Host of the sending site; "" is a direct arrival. */
   referrers: { host: string; visits: number }[]
-  /** True when Cloudflare sampled the week, so its figures are estimates. */
-  sampled: boolean
+  /**
+   * How many of the week's page views Cloudflare worked out from a
+   * sample instead of recording one by one; 0 when every figure is a
+   * plain count. Cloudflare keeps every page view for a little over a
+   * week (measured Dec 5, 2026: at least 8 days 7 hours, with ./cloudflareSampling.ts)
+   * and about one in ten after that; a question that reaches further
+   * back is answered wholly from the one-in-ten record. Inside the
+   * first stretch a busy moment can still be thinned a little.
+   */
+  estimatedPageViews: number
 }
 
 export type CloudflareResult =
@@ -150,6 +158,22 @@ function firstError(body: Json): string | null {
 
 const visitsOf = (row: Json): number => total(field(row, 'sum', 'visits'), 'visits')
 
+/**
+ * How many of a day's page views were worked out, not recorded.
+ * Cloudflare says how many page views each of its records stands for
+ * on average (1 when every one was kept), which gives the number of
+ * records; the rest of the day's page views are the estimate.
+ */
+function estimatedIn(row: Json): number {
+  const each = field(row, 'avg', 'sampleInterval')
+  if (typeof each !== 'number' || !Number.isFinite(each) || each <= 1) return 0
+  const pageViews = total(row.count, 'page views')
+  if (pageViews === 0) return 0
+  // A day with any page views has at least one record behind it.
+  const records = Math.max(1, Math.round(pageViews / each))
+  return Math.max(0, pageViews - records)
+}
+
 /** The account's part of an answer; throws with the reason when Cloudflare sent anything else. */
 export function accountOf(body: unknown): Json {
   if (!isRecord(body)) throw new Error("Cloudflare's answer was not readable")
@@ -184,10 +208,7 @@ export function parseCloudflare(body: unknown): CloudflareWeek {
     referrers: rows(account, 'byReferrer')
       .map((row) => ({ host: label(row, 'refererHost'), visits: visitsOf(row) }))
       .filter((row) => row.visits > 0),
-    sampled: byDay.some((row) => {
-      const interval = field(row, 'avg', 'sampleInterval')
-      return typeof interval === 'number' && interval > 1
-    }),
+    estimatedPageViews: byDay.reduce((all, row) => all + estimatedIn(row), 0),
   }
 }
 

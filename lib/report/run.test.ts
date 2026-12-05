@@ -13,7 +13,7 @@ const okCloudflare: CloudflareResult = {
     pathsComplete: true,
     countries: [],
     referrers: [],
-    sampled: false,
+    estimatedPageViews: 0,
   },
 }
 const silentCloudflare: CloudflareResult = {
