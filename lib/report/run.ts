@@ -13,7 +13,7 @@
  *
  * Everything it touches is handed in, so the rules can be tested.
  */
-import { renderReport } from './layout'
+import { renderMessage } from './message'
 import type { WeeklyReport } from './summary'
 import { lastCompleteWeek, weekInstants, type ReportWeek } from './week'
 
@@ -42,7 +42,8 @@ export interface RunDeps {
   markSent: (weekStart: string, record: SentRecord) => Promise<void>
   forgetSent: (weekStart: string) => Promise<void>
   gather: (week: ReportWeek) => Promise<WeeklyReport>
-  send: (message: { to: string; subject: string; text: string }) => Promise<boolean>
+  /** `html` is the visual version; the plain `text` is always there. */
+  send: (message: { to: string; subject: string; text: string; html?: string }) => Promise<boolean>
 }
 
 function worthWaiting(report: WeeklyReport, now: Date): boolean {
@@ -71,7 +72,7 @@ export async function runWeeklyReport(
     visits: report.numbers.visits,
     pageViews: report.numbers.pageViews,
   })
-  if (await deps.send({ to, ...renderReport(report) })) return { outcome: 'sent', week }
+  if (await deps.send({ to, ...renderMessage(report) })) return { outcome: 'sent', week }
 
   try {
     await deps.forgetSent(week.start)

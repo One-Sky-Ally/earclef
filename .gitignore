@@ -104,3 +104,5 @@ data/wikidata-residence-work*.json
 data/discover-stock/
 data/search-budget-frame.json
 data/songs-about-play-cache.json
+# Sample weekly emails written by scripts/preview-weekly-email.mjs
+/.email-preview/

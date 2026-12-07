@@ -21,7 +21,8 @@ import { weekBefore, type ReportWeek } from './week'
 export const LIST_LENGTH = 10
 /** A visit that arrived with no sending site: typed, bookmarked, or hidden by the browser. */
 export const DIRECT = 'direct_or_unknown'
-const UNKNOWN_COUNTRY = 'unknown'
+/** A visit Cloudflare could not place in any country. */
+export const UNKNOWN_COUNTRY = 'unknown'
 /**
  * Stands in for a country or sending site whose name is not a plain
  * one. A sending site's name is whatever the visiting browser claimed,

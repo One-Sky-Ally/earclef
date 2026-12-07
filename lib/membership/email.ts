@@ -24,13 +24,27 @@ function sender(): string {
   return process.env.EMAIL_FROM ?? 'Ear Clef <onboarding@resend.dev>'
 }
 
-async function sendEmail(args: {
+interface Email {
   to: string
   subject: string
   text: string
-}): Promise<boolean> {
+  /** A visual version beside the plain text; the text is always sent. */
+  html?: string
+}
+
+/**
+ * What became of one post to Resend. "refused" is Resend saying no to
+ * this message (a 4xx), so nothing went out; "unanswered" is silence,
+ * a timeout or a failing Resend, when the email may have gone anyway.
+ */
+type Posted = 'sent' | 'refused' | 'unanswered'
+
+const REFUSALS_FROM = 400
+const REFUSALS_BELOW = 500
+
+async function postEmail(args: Email): Promise<Posted> {
   const key = process.env.RESEND_API_KEY
-  if (!key) return false
+  if (!key) return 'unanswered'
   try {
     const res = await fetch(RESEND_ENDPOINT, {
       method: 'POST',
@@ -43,18 +57,21 @@ async function sendEmail(args: {
         to: [args.to],
         subject: args.subject,
         text: args.text,
+        ...(args.html ? { html: args.html } : {}),
       }),
       signal: AbortSignal.timeout(SEND_TIMEOUT_MS),
     })
-    if (!res.ok) {
-      console.error('Resend send failed:', res.status, await res.text())
-      return false
-    }
-    return true
+    if (res.ok) return 'sent'
+    console.error('Resend send failed:', res.status, await res.text())
+    return res.status >= REFUSALS_FROM && res.status < REFUSALS_BELOW ? 'refused' : 'unanswered'
   } catch (error) {
     console.error('Resend send failed:', error)
-    return false
+    return 'unanswered'
   }
+}
+
+async function sendEmail(args: Email): Promise<boolean> {
+  return (await postEmail(args)) === 'sent'
 }
 
 export function sendMagicLink(args: {
@@ -124,13 +141,22 @@ export function sendExpiryFollowup(args: {
 }
 
 /**
- * The weekly summary of totals (lib/report/layout.ts), to the owner's
- * address from the WEEKLY_REPORT_TO setting (lib/report/recipient.ts).
+ * The weekly summary of totals, to the owner's address from the
+ * WEEKLY_REPORT_TO setting (lib/report/recipient.ts): the plain text
+ * (lib/report/layout.ts) and, beside it, the same figures drawn
+ * (lib/report/visual.ts).
+ *
+ * If Resend refuses it with its visual version, it is posted once
+ * more as the plain text alone: the plain
+ * summary is the email, and the drawing must never cost the owner it.
+ * A post that got no answer is not repeated here — the email may have
+ * gone out, and the Monday schedule has its own later tries.
  */
-export function sendOwnerSummary(args: {
-  to: string
-  subject: string
-  text: string
-}): Promise<boolean> {
-  return sendEmail(args)
+export async function sendOwnerSummary(args: Email): Promise<boolean> {
+  const first = await postEmail(args)
+  if (first === 'sent') return true
+  if (first !== 'refused' || !args.html) return false
+  console.error('Resend refused the weekly summary with its visual version; sending the plain text alone')
+  const { to, subject, text } = args
+  return (await postEmail({ to, subject, text })) === 'sent'
 }

@@ -3,7 +3,7 @@ import { emailConfigured, sendOwnerSummary } from '@/lib/membership/email'
 import { isTypeName, probeCloudflareType } from '@/lib/report/cloudflareProbe'
 import { measureSampling } from '@/lib/report/cloudflareSampling'
 import { gatherReport } from '@/lib/report/gather'
-import { renderReport } from '@/lib/report/layout'
+import { renderMessage } from '@/lib/report/message'
 import { RECIPIENT_SETTING, reportRecipient } from '@/lib/report/recipient'
 import { readSent } from '@/lib/report/store'
 import {
@@ -16,7 +16,8 @@ import {
 /**
  * The weekly summary (lib/report), for the owner (x-owner-key).
  *
- * GET  — the summary exactly as it would be emailed, without sending:
+ * GET  — the summary exactly as it would be emailed, without sending
+ *        (`text` is the plain layout, `html` the visual version):
  *        the last full week, or ?week=<its Monday> for an earlier one.
  *        ?probe=<TypeName> instead asks Cloudflare to describe one of
  *        its API's types (troubleshooting; lib/report/cloudflareProbe).
@@ -61,7 +62,7 @@ export async function GET(request: Request): Promise<Response> {
     ])
     return json({
       week: { start: week.start, end: week.end },
-      ...renderReport(report),
+      ...renderMessage(report),
       sources: report.sources,
       cloudflareDetail: cloudflare.status === 'failed' ? (cloudflare.detail ?? null) : null,
       recipientSet: reportRecipient() !== null,
@@ -87,8 +88,8 @@ export async function POST(request: Request): Promise<Response> {
   if (!week) return json({ sent: false, error: WEEK_ERROR }, 400)
   try {
     const { report } = await gatherReport(week)
-    const { subject, text } = renderReport(report)
-    const sent = await sendOwnerSummary({ to, subject: `${TEST_PREFIX}${subject}`, text })
+    const message = renderMessage(report)
+    const sent = await sendOwnerSummary({ ...message, to, subject: `${TEST_PREFIX}${message.subject}` })
     return json({ sent, week: { start: week.start, end: week.end } }, sent ? 200 : 502)
   } catch (error) {
     console.error('weekly-report test send failed:', error)

@@ -53,7 +53,7 @@ const harness = (over: Partial<World> = {}) => {
     storeForgets: true,
     ...over,
   }
-  const sent: { to: string; subject: string; text: string }[] = []
+  const sent: { to: string; subject: string; text: string; html?: string }[] = []
   const marks = new Map<string, SentRecord>()
   const gathered: string[] = []
   const deps: RunDeps = {
@@ -96,6 +96,8 @@ test('the summary for the week just ended is sent and remembered', async () => {
   assert.equal(run.sent[0].to, 'owner@example.org')
   assert.equal(run.sent[0].subject, 'Ear Clef weekly summary: 2026-11-30 to 2026-12-06')
   assert.match(run.sent[0].text, /^EAR CLEF WEEKLY SUMMARY\n/)
+  // The visual version rides along, with the plain layout inside it too.
+  assert.ok(run.sent[0].html?.includes('EAR CLEF WEEKLY SUMMARY\nformat: 1\n'))
   // What it reported is kept, so next week's "previous week" matches this email.
   assert.deepEqual(run.marks.get('2026-11-30'), {
     sentAt: FIRST_TRY.toISOString(),
