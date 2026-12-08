@@ -78,3 +78,15 @@ test('a bare "music video" is official only from a trusted uploader (Zager & Eva
 test('a full film is a whole record, not a song (The Antlers, Nov 28 2026)', () => {
   assert.equal(isWholeRecordUpload('The Antlers - Green To Gold (Full Film)', 'Green To Gold', 'The Antlers'), true)
 })
+
+test("an artist's own group's Topic channel is trusted only with the group's key (Dec 8, 2026)", () => {
+  // Joe Henderson's Blue Note records sit on "Joe Henderson Quintet - Topic".
+  const aliases = aliasKeysOf(['Joe Henderson'])
+  const ensembles = new Set(['joehendersonquintet'])
+  assert.ok(!isTrustedUploader('Joe Henderson Quintet - Topic', aliases, []))
+  assert.ok(isTrustedUploader('Joe Henderson Quintet - Topic', aliases, [], ensembles))
+  // Only the Topic channel: a plain channel under the group's name is not the auto-made record audio.
+  assert.ok(!isTrustedUploader('Joe Henderson Quintet', aliases, [], ensembles))
+  // Another group's Topic channel stays untrusted.
+  assert.ok(!isTrustedUploader('McCoy Tyner Quartet - Topic', aliases, [], ensembles))
+})

@@ -262,3 +262,25 @@ export async function discogsReleaseLabels(
   }
   return { labels: [...new Set(labels)], failed: client.failures > 0 }
 }
+
+/**
+ * The groups each given Discogs artist page lists them in, by name
+ * ("Joe Henderson Quintet"), Discogs' namesake numbers off. Read only
+ * on a miss, for the own-group Topic rule (../discover/ownEnsembles).
+ */
+export async function discogsArtistGroups(
+  artistIds: readonly number[],
+  options: { deadline: number },
+): Promise<{ groups: string[]; failed: boolean }> {
+  const client = new DiscogsClient(options.deadline)
+  const groups: string[] = []
+  for (const id of artistIds.slice(0, MAX_ARTIST_PAGES)) {
+    const body = (await client.get(`/artists/${id}`)) as { groups?: { name?: string }[] } | null
+    groups.push(
+      ...(body?.groups ?? []).flatMap((group) =>
+        group.name ? [group.name.replace(/\s*\(\d+\)$/, '').trim()] : [],
+      ),
+    )
+  }
+  return { groups: [...new Set(groups)].filter((name) => name !== ''), failed: client.failures > 0 }
+}

@@ -177,6 +177,21 @@ Phase A's miss list — so they run while you write blurbs.
    passed, the channel path, each candidate's playability and trust,
    and the verdict. Fix the cause in the matcher if it is a matching
    gap; never hand-add a song.
+5b. OWN-GROUP CHANNELS (owner, Dec 8 2026: "It must still be the right
+   artist's music"): a song may play from the artist's own group's
+   "- Topic" channel ("Joe Henderson Quintet - Topic") when MusicBrainz
+   or Discogs says they belong to that group AND it is named after them
+   alone (lib/discover/ownEnsembles: no duos, no sideman bands, no
+   short one-word names). The verify log marks such a pick "via own
+   group channel: …", and the mark is kept ON the waiting pick:
+   `upload` holds it, across refreshes, until it is hand-checked. Check
+   EVERY marked pick's song and its "more" songs from that channel
+   (videos.list: the "Provided to YouTube" description credits the
+   artist and the release is theirs), then
+   `npm run discover-stock -- hand-checked "<artist>"`, or
+   `hand-checked "<artist>" --drop` for one that fails. Log "N
+   group-channel picks, M kept". `enrich` never adds such songs (it
+   uploads as it goes).
 6. `npm run discover-stock -- upload` — sends FULL sets only; leftovers
    wait in `verified.json` for the next refresh. The upload refuses any
    pick without a song, and the site never shows one.

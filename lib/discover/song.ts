@@ -39,11 +39,12 @@ import {
   isNonSongUpload,
   nonMusicVerdict,
 } from '../play/contentGates'
-import { discogsArtistRecords, discogsReleaseLabels } from '../play/discogsApi'
+import { discogsArtistGroups, discogsArtistRecords, discogsReleaseLabels } from '../play/discogsApi'
 import { isTrustedUploader, isWholeRecordUpload, uploadKindOf, type UploadKind } from '../play/officialVideo'
 import { recordSongCandidates } from '../play/songIdentity'
 import { normalizeName, titleVariants, variantsIntersect, wholeTitleKeys } from '../play/titleVariants'
 import { labelledSongTitle, namesVersion } from '../play/versionNote'
+import { mbBandNames, ownEnsembleKeys, type MbArtistRelation } from './ownEnsembles'
 
 export interface DiscoverSong {
   videoId: string
@@ -66,10 +67,15 @@ interface MbUrlRelation {
 export interface SongContext {
   name: string
   knownFor: string
-  /** The artist's MusicBrainz url relations (already fetched for play). */
-  relations: readonly MbUrlRelation[]
+  /** The artist's MusicBrainz url and artist relations (already fetched for play). */
+  relations: readonly (MbUrlRelation & MbArtistRelation)[]
   /** Canonical name plus typed MB aliases. */
   aliases: readonly string[]
+  /**
+   * The names an OWN group may be named after (./ownEnsembles): the
+   * canonical name and "Artist name"/"Legal name" aliases only.
+   */
+  ownNames?: readonly string[]
   /** Release-group titles for the channel path. */
   titles: readonly string[]
   /**
@@ -87,6 +93,12 @@ export interface SongContext {
   trace?: (line: string) => void
   /** Called when a Discogs or YouTube call did not answer, so a miss is not a verdict. */
   onUnavailable?: (where: string) => void
+  /**
+   * Called with each uploader a returned song plays from ONLY because it
+   * is the artist's own group's Topic channel — the run log lists them
+   * for the hand-check (owner, Dec 8 2026).
+   */
+  onGroupChannel?: (channel: string) => void
 }
 
 /** Before playability: what was found and where. */
@@ -116,6 +128,8 @@ interface RankContext {
   aliases: ReadonlySet<string>
   knownFor: string
   labels: readonly string[]
+  /** Keys of the artist's own groups: their Topic channels count as the artist's (./ownEnsembles). */
+  ensembles?: ReadonlySet<string>
 }
 
 /** Title-verified Discogs songs that are plenty to rank: the first read stops here (a miss reads on). */
@@ -388,7 +402,7 @@ export function rankSongs(candidates: readonly RankedInput[], context: RankConte
     .filter((entry) => !(entry.record && (entry.seconds ?? 0) > WHOLE_RECORD_SECONDS))
     .filter((entry) => !isWholeRecordUpload(entry.uploadTitle, entry.songTitle, context.name))
     .map((entry) => {
-      const trusted = entry.source === 'channel' || isTrustedUploader(entry.uploader, context.aliases, context.labels)
+      const trusted = entry.source === 'channel' || isTrustedUploader(entry.uploader, context.aliases, context.labels, context.ensembles)
       return { entry, trusted, kind: uploadKindOf(entry.uploadTitle, entry.songTitle, context.name, entry.uploader, trusted) }
     })
     // An untrusted uploader's song plays only as an official video that names the artist.
@@ -489,7 +503,7 @@ async function checkCandidates(
   })
   if (context.trace) {
     for (const input of inputs) {
-      const trusted = input.source === 'channel' || isTrustedUploader(input.uploader, rank.aliases, rank.labels)
+      const trusted = input.source === 'channel' || isTrustedUploader(input.uploader, rank.aliases, rank.labels, rank.ensembles)
       const kind = uploadKindOf(input.uploadTitle, input.songTitle, context.name, input.uploader, trusted)
       context.trace(
         `candidate ${input.videoId} "${input.uploadTitle}" by ${input.uploader || '?'} → ${kind}` +
@@ -518,7 +532,7 @@ async function trustedThroughPressings(
     ...new Set(
       inputs
         .filter((input) => input.source === 'discogs' && input.playable && !input.nonMusic && !input.broadcast)
-        .filter((input) => !isTrustedUploader(input.uploader, rank.aliases, rank.labels))
+        .filter((input) => !isTrustedUploader(input.uploader, rank.aliases, rank.labels, rank.ensembles))
         .flatMap((input) => {
           const id = pressings.get(input.release)
           return id ? [id] : []
@@ -530,6 +544,76 @@ async function trustedThroughPressings(
   if (failed) context.onUnavailable?.('discogs')
   context.trace?.(`discogs: ${ids.length} album pressings read for labels: ${labels.join(', ') || 'none'}`)
   return rankSongs(inputs, { ...rank, labels: [...new Set([...rank.labels, ...labels])] })
+}
+
+const TOPIC_UPLOADER = /\s-\s*topic$/i
+
+/**
+ * Groups named after the artist (./ownEnsembles). MusicBrainz's "member
+ * of band" links come with the artist record; on a miss with untrusted
+ * Topic audio, the Discogs artist pages' group lists are read too and
+ * the ranking runs again (Dec 8, 2026: Joe Henderson's Blue Note records
+ * play from "Joe Henderson Quintet - Topic").
+ */
+async function trustedThroughGroups(
+  inputs: readonly RankedInput[],
+  context: SongContext,
+  rank: RankContext,
+  names: readonly string[],
+): Promise<{ songs: DiscoverSong[]; rank: RankContext }> {
+  const ids = discogsIdsOf(context.relations)
+  const untrustedTopic = inputs.some(
+    (input) =>
+      input.source === 'discogs' &&
+      input.playable &&
+      !input.nonMusic &&
+      !input.broadcast &&
+      TOPIC_UPLOADER.test(input.uploader) &&
+      !isTrustedUploader(input.uploader, rank.aliases, rank.labels, rank.ensembles),
+  )
+  if (ids.length === 0 || !untrustedTopic) return { songs: [], rank }
+  const { groups, failed } = await discogsArtistGroups(ids, { deadline: context.deadline })
+  if (failed) context.onUnavailable?.('discogs')
+  const own = groups.filter((group) => ownEnsembleKeys([group], names).size > 0)
+  context.trace?.(`discogs: ${groups.length} groups listed; named after the artist: ${own.join(', ') || 'none'}`)
+  if (own.length === 0) return { songs: [], rank }
+  const next = { ...rank, ensembles: new Set([...(rank.ensembles ?? []), ...ownEnsembleKeys(own, names)]) }
+  return { songs: rankSongs(inputs, next), rank: next }
+}
+
+/** On a miss: the labels of the albums' main pressings, then the artist's own groups. */
+async function trustedOnMiss(
+  all: readonly RankedInput[],
+  pressings: ReadonlyMap<string, number>,
+  context: SongContext,
+  rank: RankContext,
+  names: readonly string[],
+): Promise<{ songs: DiscoverSong[]; rank: RankContext }> {
+  if (Date.now() > context.deadline) return { songs: [], rank }
+  const viaLabels = await trustedThroughPressings(all, pressings, context, rank)
+  if (viaLabels.length > 0 || Date.now() > context.deadline) return { songs: viaLabels, rank }
+  return trustedThroughGroups(all, context, rank, names)
+}
+
+/**
+ * The uploaders among the songs that are trusted ONLY through the
+ * own-group rule — the ones the run log marks for the hand-check.
+ */
+export function groupChannelsOf(songs: readonly DiscoverSong[], rank: RankContext): string[] {
+  if (!rank.ensembles?.size) return []
+  const channels = new Set(songs.filter((song) => song.source === 'discogs').map((song) => song.uploader))
+  return [...channels].filter(
+    (channel) =>
+      !isTrustedUploader(channel, rank.aliases, rank.labels) &&
+      isTrustedUploader(channel, rank.aliases, rank.labels, rank.ensembles),
+  )
+}
+
+/** The artist's own groups MusicBrainz lists, as the ranking's starting point. */
+function startingRank(context: SongContext, aliases: ReadonlySet<string>, names: readonly string[]): RankContext {
+  const bands = mbBandNames(context.relations).filter((band) => ownEnsembleKeys([band], names).size > 0)
+  if (bands.length > 0) context.trace?.(`musicbrainz: the artist's own groups: ${bands.join(', ')}`)
+  return { name: context.name, aliases, knownFor: context.knownFor, labels: [], ensembles: ownEnsembleKeys(bands, names) }
 }
 
 /**
@@ -548,7 +632,8 @@ export async function resolveDiscoverSongs(context: SongContext): Promise<Discov
   }
   if (cutShort()) return []
   const aliases = new Set(context.aliases.map(normalizeName).filter((key) => key !== ''))
-  const rank: RankContext = { name: context.name, aliases, knownFor: context.knownFor, labels: [] }
+  const names = [context.name, ...(context.ownNames ?? [])]
+  const rank = startingRank(context, aliases, names)
   try {
     const [discogs, channel] = await Promise.all([
       fromDiscogs(context, aliases),
@@ -564,7 +649,7 @@ export async function resolveDiscoverSongs(context: SongContext): Promise<Discov
     }
     const inputs = await checkCandidates(checked, apiKey, context, context2)
     let all = inputs
-    let ranked = context2
+    let ranked: RankContext = context2
     let pressings = discogs.pressings
     let songs = rankSongs(inputs, context2)
     if (songs.length === 0 && discogs.stoppedEarly && Date.now() <= context.deadline) {
@@ -584,9 +669,12 @@ export async function resolveDiscoverSongs(context: SongContext): Promise<Discov
       if (fresh.length > 0) all = [...inputs, ...(await checkCandidates(fresh, apiKey, context, ranked))]
       songs = rankSongs(all, ranked)
     }
-    if (songs.length === 0 && Date.now() <= context.deadline) {
-      songs = await trustedThroughPressings(all, pressings, context, ranked)
+    if (songs.length === 0) {
+      const missed = await trustedOnMiss(all, pressings, context, ranked, names)
+      songs = missed.songs
+      ranked = missed.rank
     }
+    for (const channel of groupChannelsOf(songs, ranked)) context.onGroupChannel?.(channel)
     if (songs.length === 0) cutShort()
     context.trace?.(
       songs[0]

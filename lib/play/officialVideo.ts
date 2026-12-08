@@ -116,10 +116,20 @@ export function isTrustedUploader(
   channelTitle: string | undefined,
   aliases: ReadonlySet<string>,
   labels: readonly string[],
+  /**
+   * Keys of the artist's OWN groups (../discover/ownEnsembles): their
+   * "- Topic" channels are the artist's record audio too. Topic only.
+   */
+  ensembles: ReadonlySet<string> = new Set(),
 ): boolean {
   if (!channelTitle) return false
   const topic = channelTitle.match(/^(.*?)\s-\s*topic$/i)
-  if (topic) return connectorForms(topic[1]).some((form) => aliases.has(normalizeName(form)))
+  if (topic) {
+    return connectorForms(topic[1]).some((form) => {
+      const key = normalizeName(form)
+      return aliases.has(key) || ensembles.has(key)
+    })
+  }
   const channel = new Set(connectorForms(channelTitle).flatMap((form) => [...orgKeys(form)]))
   for (const alias of aliases) {
     if (channel.has(alias)) return true

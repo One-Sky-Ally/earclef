@@ -380,6 +380,11 @@ export interface VerifyResult {
     | 'song lookup unavailable'
     | 'no catalogue'
     | 'no playable song'
+  /**
+   * Uploaders the pick's songs play from ONLY as the artist's own
+   * group's Topic channel (./ownEnsembles): hand-check before stocking.
+   */
+  groupChannels?: string[]
 }
 
 /**
@@ -424,8 +429,10 @@ export async function verifyCandidate(
   // url relations are the ONLY way to the artist's Discogs and YouTube
   // pages, so a call that never answers must not read as "no song"
   // (Oct 27, 2026: Glass Animals, Kings of Convenience skipped in a burst).
+  // Its artist relations name the groups the artist belongs to: their
+  // own groups' Topic channels may play (Dec 8, 2026, ./ownEnsembles).
   const artistRes = await fetchMusicBrainzJson(
-    `https://musicbrainz.org/ws/2/artist/${match.mbid}?inc=url-rels+aliases&fmt=json`,
+    `https://musicbrainz.org/ws/2/artist/${match.mbid}?inc=url-rels+artist-rels+aliases&fmt=json`,
   )
   await sleep(1100)
   if (!artistRes.ok) {
@@ -438,12 +445,14 @@ export async function verifyCandidate(
   const artist = artistRes.ok ? (artistRes.body as MbArtistBody) : null
   const { play, read } = await resolveMbArtistPlay(match.mbid, null, artist)
   let lookupFailed = false
+  const groupChannels: string[] = []
   const aliases = songNames(artist, match.namedBy === 'alias' ? candidate.name : null)
   const songs = await resolveDiscoverSongs({
     name: match.canonicalName,
     knownFor: catalog.knownFor,
     relations: artist?.relations ?? [],
     aliases,
+    ownNames: mbAliasNames(artist),
     titles: catalog.titles,
     albums: catalog.albums,
     records: catalog.records,
@@ -453,6 +462,7 @@ export async function verifyCandidate(
     onUnavailable: () => {
       lookupFailed = true
     },
+    onGroupChannel: (channel) => groupChannels.push(channel),
   })
   const song = songs[0] ?? null
   // A miss while Discogs or YouTube was not answering is not a verdict.
@@ -475,7 +485,7 @@ export async function verifyCandidate(
     bandcamp: bandcampRel(artist?.relations),
     connectsTo: rosterLinks(candidate.connectsTo, context.rosterSlugs),
   }
-  return { pick }
+  return groupChannels.length > 0 ? { pick, groupChannels } : { pick }
 }
 
 /**
@@ -503,6 +513,8 @@ export interface Enriched {
   ownStillVerified: boolean
   /** Today's best verified song — the replacement to hand-check when the stored one fell out. */
   best: DiscoverSong | null
+  /** Uploaders that play ONLY as the artist's own group's Topic channel: hand-check them. */
+  groupChannels: string[]
 }
 
 /**
@@ -519,18 +531,20 @@ export async function enrichPick(
   const catalog = await verifiedKnownFor(pick.mbid, pick.knownFor)
   if (catalog === 'unavailable') return 'unavailable'
   const artistRes = await fetchMusicBrainzJson(
-    `https://musicbrainz.org/ws/2/artist/${pick.mbid}?inc=url-rels+aliases&fmt=json`,
+    `https://musicbrainz.org/ws/2/artist/${pick.mbid}?inc=url-rels+artist-rels+aliases&fmt=json`,
   )
   await sleep(1100)
   if (!artistRes.ok && artistRes.unavailable) return 'unavailable'
   const artist = artistRes.ok ? (artistRes.body as MbArtistBody) : null
   const aliases = songNames(artist, null)
   let lookupFailed = false
+  const groupChannels: string[] = []
   const songs = await resolveDiscoverSongs({
     name: pick.name,
     knownFor: catalog?.knownFor ?? pick.knownFor,
     relations: artist?.relations ?? [],
     aliases,
+    ownNames: mbAliasNames(artist),
     titles: catalog?.titles ?? [pick.knownFor],
     albums: catalog?.albums ?? [],
     records: catalog?.records ?? [],
@@ -540,6 +554,7 @@ export async function enrichPick(
     onUnavailable: () => {
       lookupFailed = true
     },
+    onGroupChannel: (channel) => groupChannels.push(channel),
   })
   if (songs.length === 0 && lookupFailed) return 'unavailable'
   return {
@@ -547,5 +562,6 @@ export async function enrichPick(
     services: artistLinksFromRelations(artist?.relations),
     ownStillVerified: Boolean(pick.song && songs.some((song) => song.videoId === pick.song?.videoId)),
     best: songs[0] ?? null,
+    groupChannels,
   }
 }

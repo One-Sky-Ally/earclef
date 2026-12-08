@@ -356,3 +356,25 @@ test('a song titled like a length is still a song (Global Communication "4:02", 
   const gc = { name: 'Global Communication', aliases: aliasKeysOf(['Global Communication']), knownFor: '4:02', labels: [] }
   assert.deepEqual(rankSongs([four, seven], gc).map((song) => song.videoId), ['fffffffffff', 'sssssssssss'])
 })
+
+test("an artist's own group's Topic audio plays only with the group's key (Joe Henderson, Dec 8 2026)", () => {
+  const urge = base({ videoId: 'hhhhhhhhhhh', uploadTitle: 'Inner Urge', songTitle: 'Inner Urge', release: 'Inner Urge', uploader: 'Joe Henderson Quintet - Topic' })
+  const joe = { name: 'Joe Henderson', aliases: aliasKeysOf(['Joe Henderson']), knownFor: 'Inner Urge', labels: [] }
+  assert.deepEqual(rankSongs([urge], joe), [])
+  assert.deepEqual(
+    rankSongs([urge], { ...joe, ensembles: new Set(['joehendersonquintet']) }).map((song) => song.videoId),
+    ['hhhhhhhhhhh'],
+  )
+})
+
+test('the songs that play ONLY through the own-group rule are named for the hand-check', async () => {
+  const { groupChannelsOf } = await import('./song.ts')
+  const joe = { name: 'Joe Henderson', aliases: aliasKeysOf(['Joe Henderson']), knownFor: 'Inner Urge', labels: ['Blue Note'], ensembles: new Set(['joehendersonquintet']) }
+  const songs = [
+    { videoId: 'a', title: 'Inner Urge', uploadTitle: 'Inner Urge', kind: 'audio' as const, source: 'discogs' as const, uploader: 'Joe Henderson Quintet - Topic' },
+    { videoId: 'b', title: 'Isotope', uploadTitle: 'Isotope', kind: 'audio' as const, source: 'discogs' as const, uploader: 'Joe Henderson - Topic' },
+    { videoId: 'c', title: 'Black', uploadTitle: 'Black', kind: 'audio' as const, source: 'discogs' as const, uploader: 'Blue Note' },
+  ]
+  assert.deepEqual(groupChannelsOf(songs, joe), ['Joe Henderson Quintet - Topic'])
+  assert.deepEqual(groupChannelsOf(songs, { ...joe, ensembles: new Set<string>() }), [])
+})

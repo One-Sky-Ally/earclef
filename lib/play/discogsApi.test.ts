@@ -143,3 +143,23 @@ test("an artist's main Discogs page is read even when MusicBrainz lists it third
   )
   assert.deepEqual(out.records.map((record) => record.id), [11])
 })
+
+test("an artist's Discogs groups are read by name, disambiguation numbers off (Dec 8, 2026)", async () => {
+  const { discogsArtistGroups } = await import('./discogsApi.ts')
+  const out = await withFetch(
+    (path) =>
+      path === '/artists/10079'
+        ? json(200, { name: 'Joe Henderson', groups: [{ name: 'Joe Henderson Quintet' }, { name: 'Joe Henderson Trio (2)' }, {}] })
+        : json(404),
+    () => discogsArtistGroups([10079, 5], { deadline: Date.now() + 60_000 }),
+  )
+  assert.deepEqual(out.groups, ['Joe Henderson Quintet', 'Joe Henderson Trio'])
+  assert.equal(out.failed, false)
+})
+
+test('a Discogs groups read that never answers is reported as failed', async () => {
+  const { discogsArtistGroups } = await import('./discogsApi.ts')
+  const out = await withFetch(() => json(503), () => discogsArtistGroups([1], { deadline: Date.now() + 60_000 }))
+  assert.deepEqual(out.groups, [])
+  assert.equal(out.failed, true)
+})

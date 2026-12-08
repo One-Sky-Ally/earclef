@@ -169,6 +169,22 @@ function loadCandidates() {
   return out
 }
 
+/**
+ * Songs that play ONLY from the artist's own group's Topic channel
+ * (lib/discover/ownEnsembles, owner Dec 8 2026: "It must still be the
+ * right artist's music"): the mark is kept ON the waiting pick, and
+ * `upload` holds it until `hand-checked` records the check
+ * (lib/discover/handCheck).
+ */
+function groupNote(channels) {
+  return channels?.length
+    ? ` · via own group channel: ${channels.join(', ')} — hand-check, then \`hand-checked "<artist>"\``
+    : ''
+}
+
+const leftOutNote = (leftOut) =>
+  leftOut ? ` (${leftOut} from its own group's channel left out — verify adds those, hand-checked)` : ''
+
 async function verify(minutes) {
   const { normalize, verifyCandidate } = await import('../lib/discover/verify.ts')
   const token = env('DISCOGS_TOKEN')
@@ -210,7 +226,7 @@ async function verify(minutes) {
       triedKeys.add(key)
       progress[kind].tried.push(key)
       checked++
-      const { pick, reason } = await verifyCandidate(candidate, {
+      const { pick, reason, groupChannels } = await verifyCandidate(candidate, {
         rosterKeys,
         rosterSlugs,
         rosterMbids,
@@ -225,12 +241,12 @@ async function verify(minutes) {
       const kept = pick && !seenMbids.has(pick.mbid)
       if (kept) {
         seenMbids.add(pick.mbid)
-        progress[kind].picks.push(pick)
+        progress[kind].picks.push(groupChannels?.length ? { ...pick, groupChannels } : pick)
       }
       writeJson(PROGRESS, progress)
       log(
         `[${kind} ${progress[kind].picks.length}/${target(kind)}] ${kept ? '✓' : '✗'} ${candidate.name}${
-          kept ? ` · ${pick.song.kind}` : pick ? ' (already stocked)' : ` (${reason})`
+          kept ? ` · ${pick.song.kind}${groupNote(groupChannels)}` : pick ? ' (already stocked)' : ` (${reason})`
         }`,
       )
     }
@@ -255,8 +271,14 @@ async function upload() {
     shared: planned.shared?.setSize ?? 12,
     owner: planned.owner?.setSize ?? 8,
   }
+  const { forUpload, needsHandCheck } = await import('../lib/discover/handCheck.ts')
   for (const kind of KINDS) {
-    const pending = progress[kind].picks
+    // Own-group channel picks wait for their hand-check (owner, Dec 8 2026).
+    const unchecked = progress[kind].picks.filter(needsHandCheck)
+    if (unchecked.length > 0) {
+      log(`${kind}: ${unchecked.length} picks wait for a hand-check of their own-group channel songs: ${unchecked.map((pick) => pick.name).join(', ')} — \`hand-checked "<artist>"\` after checking`)
+    }
+    const pending = progress[kind].picks.filter((pick) => !needsHandCheck(pick))
     const full = Math.floor(pending.length / sizes[kind])
     if (full === 0) {
       log(`${kind}: ${pending.length} verified — not a full set of ${sizes[kind]} yet, kept for next time`)
@@ -265,12 +287,12 @@ async function upload() {
     const sets = Array.from({ length: full }, (_, i) =>
       pending.slice(i * sizes[kind], (i + 1) * sizes[kind]),
     )
-    const keep = pending.slice(full * sizes[kind])
+    const keep = [...pending.slice(full * sizes[kind]), ...unchecked]
     let added = 0
     let ready = null
     for (let i = 0; i < sets.length; i += 10) {
       const batch = sets.slice(i, i + 10)
-      const result = await site('POST', { action: 'append', kind, sets: batch })
+      const result = await site('POST', { action: 'append', kind, sets: batch.map((set) => set.map(forUpload)) })
       added += result.added
       ready = result.ready
       // A rejected set (a pick stocked meanwhile) goes back for next time.
@@ -367,7 +389,7 @@ async function promote(apply) {
       }
       log(`${proposal.name}: "${proposal.dead.title}" died → "${proposal.next.title}" (${proposal.next.videoId}) · YouTube says ${said}`)
     }
-    log('hand-check each line: the uploader is the artist, their Topic/VEVO channel or a label, and the title is the song. Remove any that fail from promote.json, then `promote --apply`')
+    log('hand-check each line: the uploader is the artist, their Topic/VEVO channel, the Topic channel of their own group (the description credits the artist) or a label, and the title is the song. Remove any that fail from promote.json, then `promote --apply`')
     return
   }
   const result = await site('POST', {
@@ -447,6 +469,7 @@ async function enrich(minutes, uploadOnly) {
   const state = readEnriched()
   if (!uploadOnly) {
     const { enrichPick } = await import('../lib/discover/verify.ts')
+    const { withoutGroupSongs } = await import('../lib/discover/handCheck.ts')
     const token = env('DISCOGS_TOKEN')
     const youtube = env('YOUTUBE_API_KEY')
     if (!youtube) throw new Error('YOUTUBE_API_KEY missing from .env.local')
@@ -462,10 +485,11 @@ async function enrich(minutes, uploadOnly) {
         if (Array.isArray(pick.more) || Date.now() >= deadline) continue
         const result = await enrichPick(pick, context)
         if (result === 'unavailable') continue
-        pick.more = result.more
+        const { more, leftOut } = withoutGroupSongs(result.more, result.groupChannels)
+        pick.more = more
         pick.services = result.services
         writeJson(PROGRESS, progress)
-        log(`[waiting ${kind}] ${pick.name}: +${result.more.length} songs`)
+        log(`[waiting ${kind}] ${pick.name}: +${more.length} songs${leftOutNote(leftOut)}`)
       }
     }
 
@@ -490,19 +514,22 @@ async function enrich(minutes, uploadOnly) {
         log(`[${n}/${todo.length}] ${entry.name}: no answer from MusicBrainz, Discogs or YouTube — next run`)
         continue
       }
+      const { more, leftOut } = withoutGroupSongs(result.more, result.groupChannels)
       state.done[entry.mbid] = {
         name: entry.name,
         own: entry.song,
-        more: result.more,
+        more,
         services: result.services,
         ownStillVerified: result.ownStillVerified,
         best: result.best,
+        // Local only (uploadEnriched sends mbid, more and services): the stale list marks it.
+        bestViaGroup: Boolean(result.best && result.groupChannels.includes(result.best.uploader)),
         at: new Date().toISOString(),
       }
       writeJson(ENRICHED, state)
       if (n % ENRICH_BATCH === 0) await uploadEnriched(state)
       log(
-        `[${n}/${todo.length}] ${entry.name}: +${result.more.length} songs, ${Object.keys(result.services).length} services` +
+        `[${n}/${todo.length}] ${entry.name}: +${more.length} songs${leftOutNote(leftOut)}, ${Object.keys(result.services).length} services` +
           (result.ownStillVerified ? '' : ' — its stocked song no longer passes; listed for a hand-check'),
       )
     }
@@ -515,7 +542,7 @@ async function enrich(minutes, uploadOnly) {
   if (stale.length > 0) {
     log(`${stale.length} stocked songs no longer pass today's rules — hand-check, then replace-songs:`)
     for (const [mbid, entry] of stale) {
-      log(`  ${entry.name} (${mbid}): "${entry.own?.uploadTitle}" by ${entry.own?.uploader} → ${entry.best ? `"${entry.best.uploadTitle}" by ${entry.best.uploader} (${entry.best.videoId})` : 'no verified song now'}`)
+      log(`  ${entry.name} (${mbid}): "${entry.own?.uploadTitle}" by ${entry.own?.uploader} → ${entry.best ? `"${entry.best.uploadTitle}" by ${entry.best.uploader} (${entry.best.videoId})${entry.bestViaGroup ? ' — via its own group channel' : ''}` : 'no verified song now'}`)
     }
   }
 }
@@ -530,7 +557,7 @@ async function why(name, knownFor) {
   if (token) process.env.DISCOGS_TOKEN = token
   process.env.YOUTUBE_API_KEY = youtube
   const list = roster()
-  const { pick, reason } = await verifyCandidate(
+  const { pick, reason, groupChannels } = await verifyCandidate(
     { name, why: '', knownFor: knownFor ?? '', connectsTo: [] },
     {
       rosterKeys: new Set(list.flatMap((artist) => [normalize(artist.name), normalize(artist.slug)])),
@@ -541,7 +568,7 @@ async function why(name, knownFor) {
       trace: (line) => log(line),
     },
   )
-  log(pick ? `→ would be stocked with "${pick.song.title}" (${pick.song.kind}, ${pick.song.videoId})` : `→ skipped: ${reason}`)
+  log(pick ? `→ would be stocked with "${pick.song.title}" (${pick.song.kind}, ${pick.song.videoId})${groupNote(groupChannels)}` : `→ skipped: ${reason}`)
 }
 
 async function status() {
@@ -554,6 +581,32 @@ async function status() {
 const [command, ...rest] = process.argv.slice(2)
 const minutesFlag = rest.indexOf('--minutes')
 const minutes = minutesFlag >= 0 ? Number(rest[minutesFlag + 1]) || DEFAULT_MINUTES : DEFAULT_MINUTES
+/**
+ * After a person hand-checks a waiting pick's own-group channel songs
+ * (the description credits the artist; the release is theirs):
+ * `hand-checked "<artist>"` lets `upload` stock it; `--drop` removes a
+ * pick that failed (its name stays tried, so it is not checked again).
+ */
+async function handChecked(name, drop) {
+  const { markHandChecked, needsHandCheck } = await import('../lib/discover/handCheck.ts')
+  const { normalize } = await import('../lib/discover/verify.ts')
+  if (!name) throw new Error('usage: npm run discover-stock -- hand-checked "<artist>" [--drop]')
+  const progress = readJson(PROGRESS, emptyProgress())
+  const key = normalize(name)
+  let found = 0
+  for (const kind of KINDS) {
+    const matches = progress[kind].picks.filter((pick) => normalize(pick.name) === key && needsHandCheck(pick))
+    if (matches.length === 0) continue
+    found += matches.length
+    progress[kind].picks = drop
+      ? progress[kind].picks.filter((pick) => !matches.includes(pick))
+      : progress[kind].picks.map((pick) => (matches.includes(pick) ? markHandChecked(pick, new Date().toISOString().slice(0, 10)) : pick))
+  }
+  if (found === 0) throw new Error(`no waiting pick named "${name}" needs a hand-check`)
+  writeJson(PROGRESS, progress)
+  log(`${name}: ${drop ? 'dropped — it failed the hand-check' : 'hand-checked — upload will stock it'}`)
+}
+
 const commands = {
   plan,
   verify: () => verify(minutes),
@@ -563,9 +616,10 @@ const commands = {
   promote: () => promote(rest.includes('--apply')),
   status,
   why: () => why(rest[0], rest[1]),
+  'hand-checked': () => handChecked(rest.find((arg) => !arg.startsWith('--')), rest.includes('--drop')),
 }
 if (!commands[command]) {
-  console.error('usage: npm run discover-stock -- plan | verify [--minutes 90] | upload | recheck | promote [--apply] | enrich [--minutes 90] [--upload-only] | status | why "<artist>"')
+  console.error('usage: npm run discover-stock -- plan | verify [--minutes 90] | upload | recheck | promote [--apply] | enrich [--minutes 90] [--upload-only] | status | why "<artist>" | hand-checked "<artist>" [--drop]')
   process.exit(1)
 }
 commands[command]().catch((error) => {
