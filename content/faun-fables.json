@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "slug": "faun-fables",
+  "tier": "on-the-radar",
+  "meta": {
+    "title": "Faun Fables — Ear Clef",
+    "description": "Dawn McCarthy and Nils Frykdahl's theatrical avant-folk, from the Bay Area to Drag City — Family Album, The Transit Rider and 2025's Counterclockwise.",
+    "ogImage": "",
+    "canonicalUrl": "https://earclef.com/faun-fables"
+  },
+  "integrations": {
+    "spotify": {
+      "artistId": "1SPR8iXsoRnL7MeRz1CfMK"
+    },
+    "youtube": {
+      "channelId": ""
+    },
+    "setlistfm": {
+      "mbid": "9deca388-219c-4252-a93f-311dea7d416a"
+    },
+    "itunes": {
+      "artistId": "41780581"
+    },
+    "deezer": {
+      "artistIds": [
+        "401537"
+      ]
+    }
+  },
+  "hero": {
+    "name": "Faun Fables",
+    "identity": "Dawn McCarthy and Nils Frykdahl's theatrical avant-folk — old ballads, European art songs and mythic originals, now sung with their daughters.",
+    "tagline": "Hear here!",
+    "location": "Nevada County, California, USA",
+    "image": {
+      "src": "/images/hero-placeholder.svg",
+      "alt": "Placeholder artwork"
+    },
+    "socials": [
+      {
+        "platform": "website",
+        "url": "https://www.dragcity.com/artists/faun-fables"
+      },
+      {
+        "platform": "bandcamp",
+        "url": "https://faunfables.bandcamp.com/"
+      }
+    ]
+  },
+  "listen": {
+    "enabled": true,
+    "platforms": [
+      {
+        "platform": "appleMusic",
+        "url": "https://music.apple.com/us/artist/faun-fables/41780581"
+      },
+      {
+        "platform": "bandcamp",
+        "url": "https://faunfables.bandcamp.com/"
+      },
+      {
+        "platform": "dragcity",
+        "url": "https://www.dragcity.com/artists/faun-fables"
+      }
+    ],
+    "featuredAlbums": [
+      {
+        "title": "Family Album",
+        "year": "2004",
+        "mbReleaseGroupId": "2e300ff4-f349-32ce-91d0-4ed775b89a71"
+      },
+      {
+        "title": "The Transit Rider",
+        "year": "2006",
+        "mbReleaseGroupId": "ffe7ac3a-6be4-3b27-b202-d0b2790c655b"
+      },
+      {
+        "title": "Counterclockwise",
+        "year": "2025",
+        "mbReleaseGroupId": "42da4f33-4f5d-4653-8328-0bc82f4cf0a4"
+      }
+    ]
+  },
+  "watch": {
+    "enabled": true,
+    "videos": [
+      {
+        "youtubeId": "GOmuohBsDHY",
+        "title": "Ember Bell (Official Music Video)"
+      },
+      {
+        "youtubeId": "1IAuhUDfBSk",
+        "title": "House Carpenter (Official Music Video)"
+      },
+      {
+        "youtubeId": "k_vYbAClZCI",
+        "title": "YDUN (Official Music Video)"
+      },
+      {
+        "youtubeId": "jSXXCOo539Y",
+        "title": "O My Stars (Official Video)"
+      }
+    ]
+  },
+  "story": {
+    "enabled": true,
+    "heading": "The Story",
+    "paragraphs": [
+      "Dawn McCarthy grew up in a large musical family in Spokane, Washington, and went on to sing with bands and cabarets, most memorably as the yodeler with the Bindlestiff Family Cirkus. In 1997 she set out alone through the UK and Ireland, singing in clubs and homes; those songs became Early Song. Back in the States she met Nils Frykdahl, born and raised in Oakland and a guitarist with Idiot Flesh and, later, Sleepytime Gorilla Museum. Faun Fables began in the Bay Area in 1998, with Frykdahl as her main collaborator.",
+      "After two years of touring in a red pickup truck they caught Drag City's ear in 2003, and Family Album (2004), their first record for the label after two self-released ones, carried their 'songtelling' well beyond California. Among its songs was 'Carousel with Madonnas', an English version of Ewa Demarczyk's Polish song 'Karuzela z Madonnami'. The Transit Rider (2006) came from the stage: a train-ride musical first mounted as a full theatre show in 2002 and toured across the US in 2006.",
+      "Family life moved to the centre. Their first two daughters were born during years on a remote ranch in Sonoma County, and the records followed: the EP A Table Forgotten (2008), Light of a Vaster Dark (2010), with its songs of pioneer life, and Born of the Sun (2016). McCarthy also sang with Bonnie 'Prince' Billy, on The Letting Go (2006), recorded in Iceland, and on What the Brothers Sang (2013), their album of Everly Brothers songs, recorded in Nashville.",
+      "Counterclockwise (2025), nine years later, is the first Faun Fables album McCarthy and Frykdahl engineered and produced themselves. Its sixteen tracks gather songs from across fifteen years, some written for commissions about werewolves and Mother Goose, along with covers of Yes, the Bee Gees and the theme from the 1970s TV series Grizzly Adams, and the voices of their daughters Edda, Ura and Gudrin. Now based in Nevada County, California, the family band still tours the US and Europe."
+    ]
+  },
+  "shows": {
+    "enabled": true,
+    "upcomingNote": "No upcoming shows are listed right now. Faun Fables announce dates on their own site, faunfables.com.",
+    "upcoming": [],
+    "past": [
+      {
+        "date": "2026-06-24",
+        "venue": "Schubas Tavern",
+        "city": "Chicago, IL, USA",
+        "setlistUrl": "https://www.setlist.fm/setlist/faun-fables/2026/schubas-tavern-chicago-il-5b759b14.html"
+      },
+      {
+        "date": "2026-06-29",
+        "venue": "Le Poisson Rouge",
+        "city": "New York, NY, USA",
+        "setlistUrl": "https://www.setlist.fm/setlist/faun-fables/2026/le-poisson-rouge-new-york-ny-b732d3a.html"
+      },
+      {
+        "date": "2026-07-10",
+        "venue": "Walden Peak Farm",
+        "city": "Signal Mountain, TN, USA",
+        "setlistUrl": "https://www.setlist.fm/setlist/faun-fables/2026/walden-peak-farm-signal-mountain-tn-4b73ef1a.html"
+      }
+    ]
+  },
+  "merch": {
+    "enabled": true,
+    "items": [
+      {
+        "name": "Spring Forward, Faun's Back Bundle",
+        "description": "Counterclockwise, Family Album and Mother Twilight on vinyl, from Drag City.",
+        "image": {
+          "src": "https://www.dragcity.com/uploads/products/3233/images/1650/large_DC945Bundle_BC.jpg",
+          "alt": "Spring Forward, Faun's Back Bundle"
+        },
+        "url": "https://www.dragcity.com/products/spring-forward-faun-s-back-bundle"
+      },
+      {
+        "name": "Family Album Poster",
+        "description": "A 19 × 11 inch poster for the 2004 album, from Drag City.",
+        "image": {
+          "src": "https://www.dragcity.com/uploads/products/1401/images/483/large_dc262p.jpg",
+          "alt": "Family Album Poster"
+        },
+        "url": "https://www.dragcity.com/products/family-album-poster"
+      }
+    ]
+  },
+  "press": {
+    "enabled": true,
+    "items": [
+      {
+        "title": "Radical Traditionalists: Oliver Hall meets Faun Fables",
+        "outlet": "Arthur Magazine",
+        "url": "https://arthurmag.com/2011/02/09/radical-traditionalists-oliver-hall-meets-faun-fables-2004/"
+      },
+      {
+        "title": "Faun Fables — Light Of A Vaster Dark",
+        "outlet": "The Quietus",
+        "url": "https://thequietus.com/quietus-reviews/faun-fables-light-of-a-vaster-dark-review/"
+      },
+      {
+        "title": "Faun Fables - Born of the Sun album review: tremulously lovely Californian freak-folk",
+        "outlet": "The Irish Times",
+        "url": "https://www.irishtimes.com/culture/music/faun-fables-born-of-the-sun-album-review-tremulously-lovely-californian-freak-folk-1.2730937"
+      },
+      {
+        "title": "Faun Fables Announce New Album Counterclockwise: Hear \"Ember Bell\"",
+        "outlet": "Stereogum",
+        "url": "https://stereogum.com/2300840/faun-fables-announce-new-album-counterclockwise-hear-ember-bell/music/"
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Songtelling since 1998",
+    "attribution": "A One Sky Ally project"
+  }
+}

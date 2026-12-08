@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "slug": "linda-perhacs",
+  "tier": "on-the-radar",
+  "meta": {
+    "title": "Linda Perhacs — Ear Clef",
+    "description": "Parallelograms, the 1970 psych-folk album Linda Perhacs made while working as a dental hygienist, found its audience decades later — then came new records in 2014 and 2017.",
+    "ogImage": "",
+    "canonicalUrl": "https://earclef.com/linda-perhacs"
+  },
+  "integrations": {
+    "spotify": {
+      "artistId": "1giPBWN0VDXGhXEIROGhvM"
+    },
+    "youtube": {
+      "channelId": "UCdE7FY3GAEs8j-UWc8ZTuUw"
+    },
+    "setlistfm": {
+      "mbid": "89967ce2-3f9a-4dad-b8c8-491bb87b73fe"
+    },
+    "itunes": {
+      "artistId": "201029024"
+    },
+    "deezer": {
+      "artistIds": [
+        "561296"
+      ]
+    }
+  },
+  "hero": {
+    "name": "Linda Perhacs",
+    "identity": "The Los Angeles dental hygienist whose 1970 album Parallelograms became a cult record — and who returned with new songs 44 years later.",
+    "tagline": "Hear here!",
+    "location": "Los Angeles, California, USA",
+    "image": {
+      "src": "/images/hero-placeholder.svg",
+      "alt": "Placeholder artwork"
+    },
+    "socials": [
+      {
+        "platform": "website",
+        "url": "https://asthmatickitty.com/artists/linda-perhacs/"
+      },
+      {
+        "platform": "bandcamp",
+        "url": "https://lindaperhacs.bandcamp.com/"
+      }
+    ]
+  },
+  "listen": {
+    "enabled": true,
+    "platforms": [
+      {
+        "platform": "appleMusic",
+        "url": "https://music.apple.com/us/artist/linda-perhacs/201029024"
+      },
+      {
+        "platform": "bandcamp",
+        "url": "https://lindaperhacs.bandcamp.com/"
+      }
+    ],
+    "featuredAlbums": [
+      {
+        "title": "Parallelograms",
+        "year": "1970",
+        "mbReleaseGroupId": "0676bfd8-7c4c-39dc-b300-a0035853d9af"
+      },
+      {
+        "title": "The Soul of All Natural Things",
+        "year": "2014",
+        "mbReleaseGroupId": "831d4a77-5baa-4fa1-a13a-8ead92cded56"
+      },
+      {
+        "title": "I'm a Harmony",
+        "year": "2017",
+        "mbReleaseGroupId": "072949bf-0922-43b6-8f1c-860f3314621c"
+      }
+    ]
+  },
+  "watch": {
+    "enabled": true,
+    "videos": [
+      {
+        "youtubeId": "LU3KSYSyCA8",
+        "title": "Prisms of Glass"
+      },
+      {
+        "youtubeId": "jpkFXDXgQ9Y",
+        "title": "Parallelograms"
+      },
+      {
+        "youtubeId": "3n-nWy6fB00",
+        "title": "Freely"
+      },
+      {
+        "youtubeId": "ZuYLQuA9W8g",
+        "title": "Chimacum Rain"
+      }
+    ]
+  },
+  "story": {
+    "enabled": true,
+    "heading": "The Story",
+    "paragraphs": [
+      "Linda Perhacs was born in Santa Monica, spent part of her childhood in Mill Valley, and came back south on a full scholarship to USC before becoming a dental hygienist, the work she kept up for decades. In the late 1960s one of her patients was the composer Leonard Rosenman, and he went on to produce Parallelograms, her psych-folk album made in the hills of LA's Topanga Canyon and released on Kapp Records in 1970.",
+      "The record sank. The first pressing was so poor that she could only bear to hear it once, and she carried on cleaning teeth. Decades later a devoted fan, Michael Piper, began putting the album out on CD without asking, and it found the audience it had missed: Opeth's Mikael Åkerfeldt covered its title track, Joanna Newsom, Devendra Banhart and Sufjan Stevens counted themselves fans, and Daft Punk used her song If You Were My Man in their 2006 film Electroma. In 2007 Banhart brought her into the studio to sing on Smokey Rolls Down Thunder Canyon.",
+      "In March 2014, 44 years after her debut, she released her second album, The Soul of All Natural Things, on Sufjan Stevens' label Asthmatic Kitty, made with Fernando Perdomo and Chris Price, with Julia Holter and Ramona Gonzalez of Nite Jewel among the voices. She had begun playing live, from Le Guess Who? in Utrecht and Cecil Sharp House in London to Los Angeles, and in 2016 she sang on Mark Pritchard's Under the Sun, an album that also features Thom Yorke.",
+      "I'm a Harmony followed on Omnivore Recordings in 2017, produced by Pat Sansone with Perdomo and Perhacs herself, with Wilco's Nels Cline, Glenn Kotche and John Stirratt, Devendra Banhart and Julia Holter among the guests."
+    ]
+  },
+  "shows": {
+    "enabled": true,
+    "upcomingNote": "No upcoming shows are listed right now.",
+    "upcoming": [],
+    "past": [
+      {
+        "date": "2013-11-29",
+        "venue": "Janskerk (Le Guess Who? 2013)",
+        "city": "Utrecht, Netherlands",
+        "setlistUrl": "https://www.setlist.fm/setlist/linda-perhacs/2013/janskerk-utrecht-netherlands-33c42c51.html"
+      },
+      {
+        "date": "2013-12-05",
+        "venue": "Cecil Sharp House",
+        "city": "London, England",
+        "setlistUrl": "https://www.setlist.fm/setlist/linda-perhacs/2013/cecil-sharp-house-london-england-5bc41720.html"
+      },
+      {
+        "date": "2014-03-09",
+        "venue": "Amoeba Music",
+        "city": "Los Angeles, CA, USA",
+        "setlistUrl": "https://www.setlist.fm/setlist/linda-perhacs/2014/amoeba-music-los-angeles-ca-43ce57eb.html"
+      },
+      {
+        "date": "2018-06-09",
+        "venue": "Gundlach-Bundschu Winery (Huichica Music Festival)",
+        "city": "Sonoma, CA, USA",
+        "setlistUrl": "https://www.setlist.fm/setlist/linda-perhacs/2018/gundlach-bundschu-winery-sonoma-ca-7b942240.html"
+      }
+    ]
+  },
+  "merch": {
+    "enabled": false,
+    "items": []
+  },
+  "press": {
+    "enabled": true,
+    "items": [
+      {
+        "title": "Linda Perhacs: Parallelograms",
+        "outlet": "Pitchfork",
+        "url": "https://pitchfork.com/reviews/albums/6521-parallelograms/"
+      },
+      {
+        "title": "Talent | At Age 70, a Star Is Born",
+        "outlet": "The New York Times Style Magazine",
+        "url": "https://archive.nytimes.com/tmagazine.blogs.nytimes.com/2014/02/26/talent-at-age-70-a-star-is-born/"
+      },
+      {
+        "title": "Venerated Topanga Folkie Linda Perhacs Releases Her First New Work in 44 Years",
+        "outlet": "LA Weekly",
+        "url": "https://www.laweekly.com/venerated-topanga-folkie-linda-perhacs-releases-her-first-new-work-in-44-years/"
+      },
+      {
+        "title": "Linda Perhacs: The Soul of All Natural Things",
+        "outlet": "Pitchfork",
+        "url": "https://pitchfork.com/reviews/albums/19066-linda-perhacs-the-soul-of-all-natural-things/"
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Forty-four years between albums",
+    "attribution": "A One Sky Ally project"
+  }
+}

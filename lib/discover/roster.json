@@ -558,6 +558,19 @@
     "membership": false
   },
   {
+    "slug": "faun-fables",
+    "name": "Faun Fables",
+    "identity": "Dawn McCarthy and Nils Frykdahl's theatrical avant-folk — old ballads, European art songs and mythic originals, now sung with their daughters.",
+    "tier": "on-the-radar",
+    "mbid": "9deca388-219c-4252-a93f-311dea7d416a",
+    "channelId": null,
+    "itunesId": "41780581",
+    "deezerIds": [
+      "401537"
+    ],
+    "membership": false
+  },
+  {
     "slug": "fela-kuti",
     "name": "Fela Kuti",
     "identity": "Ten-minute grooves as political weapons — the bandleader who made Lagos the loudest capital of courage.",
@@ -944,6 +957,19 @@
     "itunesId": "994656",
     "deezerIds": [
       "848"
+    ],
+    "membership": false
+  },
+  {
+    "slug": "linda-perhacs",
+    "name": "Linda Perhacs",
+    "identity": "The Los Angeles dental hygienist whose 1970 album Parallelograms became a cult record — and who returned with new songs 44 years later.",
+    "tier": "on-the-radar",
+    "mbid": "89967ce2-3f9a-4dad-b8c8-491bb87b73fe",
+    "channelId": "UCdE7FY3GAEs8j-UWc8ZTuUw",
+    "itunesId": "201029024",
+    "deezerIds": [
+      "561296"
     ],
     "membership": false
   },

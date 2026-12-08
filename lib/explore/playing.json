@@ -2607,6 +2607,109 @@
       ],
       "model": "claude-opus-5-5 (in-session, research agent + session re-count)",
       "at": "2026-12-02"
+    },
+    {
+      "country": "PL",
+      "from": 1982,
+      "to": 1990,
+      "era": "From martial law to 1990 — Trójka's listener chart",
+      "kind": "charted",
+      "basis": "No. 1 dates and counts come from the Archiwum LP3 (lp3.pl), a chart-by-chart archive of Polskie Radio Programme III's Lista Przebojów whose pages credit their data to Jacek Kmiecik and collaborators rather than to the station, cross-read chart by chart against the station's own archive at lp3.polskieradio.pl and Polish Wikipedia's 1982–86 No. 1 tables; the order was set by listeners' votes (by post and phone in these years), not by sales, and a few editions were double-numbered, covering two or three weeks.",
+      "story": "The Lista Przebojów Programu Trzeciego, Trójka's chart, first went out on Polskie Radio's Programme III on 24 April 1982, presented by Marek Niedźwiecki, who hosted it until 2007. At first it ran on Saturdays from 20:00 to 22:00. Listeners set the order: at the start each could vote for one Polish and one foreign song, and until 1996 votes came only by post and telephone. The chart was born under martial law, when records and news about performers were very hard to come by. Its first No. 1 was Jon & Vangelis's “I'll Find My Way Home”; a week later [[Maanam]] took the top spot with “O! Nie rób tyle hałasu”, the first Polish song to get there. Two Polish bands led the way: between 1982 and 1990 [[Republika]] took 14 different songs to No. 1 and [[Lady Pank]] 13, more than any other act. On 1 April 1984 a concert at Warsaw's Palace of Culture and Science marked the 100th edition, with Lady Pank, Republika, Maanam, [[Urszula]] and Martyna Jakubowicz. Foreign hits won votes too: [[Dire Straits]]' “Brothers in Arms” topped ten charts in 1986, more than any other song of these years. In September 1989 the show grew to four hours.",
+      "items": [
+        {
+          "artist": "Maanam",
+          "work": "O! Nie rób tyle hałasu",
+          "note": "The first Polish song at LP3 No. 1: 2 weeks from 1 May 1982, the second shared with TSA's “51”"
+        },
+        {
+          "artist": "Perfect",
+          "work": "Autobiografia",
+          "note": "LP3 #1 for 7 weeks in two spells from 25 September 1982"
+        },
+        {
+          "artist": "Lady Pank",
+          "work": "Mniej niż zero",
+          "note": "LP3 #1 for 4 weeks from 18 June 1983"
+        },
+        {
+          "artist": "Urszula",
+          "work": "Dmuchawce, latawce, wiatr",
+          "note": "LP3 #1 on the double-numbered chart 65/66 of 23 July 1983 (one edition covering two weeks)"
+        },
+        {
+          "artist": "Republika",
+          "work": "Obcy astronom",
+          "note": "LP3 #1 for 5 weeks in two spells from 26 May 1984 — one of 14 Republika No. 1s in 1982–1990, the most of any act"
+        },
+        {
+          "artist": "Bajm",
+          "work": "Dwa serca, dwa smutki",
+          "note": "LP3 #1 for 2 weeks from 13 July 1985"
+        },
+        {
+          "artist": "Dire Straits",
+          "work": "Brothers in Arms",
+          "note": "LP3 #1 on 10 regular charts in two spells from 18 January 1986 — the most of any song in 1982–1990"
+        },
+        {
+          "artist": "Kult",
+          "work": "Do Ani",
+          "note": "LP3 #1 for 4 weeks from 13 September 1986"
+        },
+        {
+          "artist": "Pet Shop Boys",
+          "work": "It's a Sin",
+          "note": "LP3 #1 for 9 weeks in two spells from 18 July 1987"
+        },
+        {
+          "artist": "Obywatel G.C.",
+          "work": "Nie pytaj o Polskę",
+          "note": "LP3 #1 for 4 weeks in two spells from 16 July 1988"
+        },
+        {
+          "artist": "Tilt",
+          "work": "Jeszcze będzie przepięknie",
+          "note": "LP3 #1 for 5 weeks from 8 July 1989"
+        },
+        {
+          "artist": "Kobranocka",
+          "work": "Kocham Cię jak Irlandię",
+          "note": "LP3 #1 for 4 weeks from 3 February 1990"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Archiwum LP3 — every No. 1 in order",
+          "url": "https://www.lp3.pl/statystyki/top1-chronologicznie"
+        },
+        {
+          "label": "Archiwum LP3 — chart 1, 24 April 1982",
+          "url": "https://www.lp3.pl/notowanie/1"
+        },
+        {
+          "label": "Archiwum LP3 — Brothers in Arms song page",
+          "url": "https://www.lp3.pl/utwor/986"
+        },
+        {
+          "label": "Polskie Radio — Lista Przebojów Programu 3 archive (chart 3, 8 May 1982)",
+          "url": "https://lp3.polskieradio.pl/lp3/3"
+        },
+        {
+          "label": "Polish Wikipedia — Lista przebojów Programu Trzeciego",
+          "url": "https://pl.wikipedia.org/wiki/Lista_przeboj%C3%B3w_Programu_Trzeciego"
+        },
+        {
+          "label": "Polish Wikipedia — LP3 No. 1s of 1982",
+          "url": "https://pl.wikipedia.org/wiki/Hity_numer_jeden_Listy_Przeboj%C3%B3w_Programu_Trzeciego_w_roku_1982"
+        },
+        {
+          "label": "Polish Wikipedia — LP3 No. 1s of 1986",
+          "url": "https://pl.wikipedia.org/wiki/Hity_numer_jeden_Listy_Przeboj%C3%B3w_Programu_Trzeciego_w_roku_1986"
+        }
+      ],
+      "model": "claude-opus-5-5 (in-session, research agent + session re-count)",
+      "at": "2026-12-08"
     }
   ]
 }

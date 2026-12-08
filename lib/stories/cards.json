@@ -3339,6 +3339,157 @@
       "at": "2026-07-20T07:14:38.000Z"
     },
     {
+      "id": "faun-fables-cede2c41",
+      "slug": "faun-fables",
+      "artistName": "Faun Fables",
+      "type": "collab",
+      "hook": "A Polish song on Family Album led Dawn McCarthy to its composer, and to one of his songs on their 2025 album",
+      "story": "Faun Fables' Family Album (2004) includes Carousel with Madonnas, Dawn McCarthy's English version of Karuzela z Madonnami, a 1962 song by the Polish composer Zygmunt Konieczny that Ewa Demarczyk sang. In 2005, while training in Poland with the theatre company Gardzienice, McCarthy met Konieczny in Kraków, and he later sent her his scores from that era. Faun Fables first played his Black Angels on tour in 2012, and Black Angels (Czarne Anioły) appears on their 2025 album Counterclockwise.",
+      "media": [],
+      "sources": [
+        {
+          "title": "About Faun Fables (archived February 2013)",
+          "publisher": "Faun Fables (official site)",
+          "url": "https://web.archive.org/web/20130218141955/http://www.faunfables.com/about/"
+        },
+        {
+          "title": "Faun Fables - Family Album",
+          "publisher": "Drag City",
+          "url": "https://www.dragcity.com/products/family-album"
+        },
+        {
+          "title": "Radical Traditionalists: Oliver Hall meets Faun Fables",
+          "publisher": "Arthur Magazine",
+          "url": "https://arthurmag.com/2011/02/09/radical-traditionalists-oliver-hall-meets-faun-fables-2004/"
+        },
+        {
+          "title": "Faun Fables - Counterclockwise",
+          "publisher": "Drag City",
+          "url": "https://www.dragcity.com/products/counterclockwise"
+        },
+        {
+          "title": "Faun Fables",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Faun_Fables"
+        }
+      ],
+      "status": "published",
+      "model": "claude-opus-5-5 (in-session)",
+      "at": "2026-12-08T03:36:27.271Z"
+    },
+    {
+      "id": "faun-fables-6a935e45",
+      "slug": "faun-fables",
+      "artistName": "Faun Fables",
+      "type": "era",
+      "hook": "Before The Transit Rider was a Faun Fables album, it was a stage musical set on a train",
+      "story": "The Transit Rider began in the theatre: Faun Fables staged it as a full show in 2002, and in 2004 Arthur magazine was already looking forward to the return of Faun Fables' musical. The record followed on Drag City in 2006, the year the show toured the US. Drag City sums it up as an album/musical about falling asleep on a train and missing a stop that might not even exist.",
+      "media": [
+        {
+          "label": "Faun Fables — House Carpenter (Official Music Video)",
+          "url": "https://www.youtube.com/watch?v=1IAuhUDfBSk"
+        }
+      ],
+      "sources": [
+        {
+          "title": "About Faun Fables (archived February 2013)",
+          "publisher": "Faun Fables (official site)",
+          "url": "https://web.archive.org/web/20130218141955/http://www.faunfables.com/about/"
+        },
+        {
+          "title": "Radical Traditionalists: Oliver Hall meets Faun Fables",
+          "publisher": "Arthur Magazine",
+          "url": "https://arthurmag.com/2011/02/09/radical-traditionalists-oliver-hall-meets-faun-fables-2004/"
+        },
+        {
+          "title": "Faun Fables - The Transit Rider",
+          "publisher": "Drag City",
+          "url": "https://www.dragcity.com/products/the-transit-rider"
+        },
+        {
+          "title": "Faun Fables",
+          "publisher": "MusicBrainz",
+          "url": "https://musicbrainz.org/artist/9deca388-219c-4252-a93f-311dea7d416a"
+        }
+      ],
+      "status": "published",
+      "model": "claude-opus-5-5 (in-session)",
+      "at": "2026-12-08T03:36:27.271Z"
+    },
+    {
+      "id": "faun-fables-d335ecbe",
+      "slug": "faun-fables",
+      "artistName": "Faun Fables",
+      "type": "song",
+      "hook": "Ember Bell, the lead single from Faun Fables' first album in nine years, is a song about motherhood",
+      "story": "Ember Bell led Counterclockwise (2025), Faun Fables' first album since Born of the Sun in 2016. Drag City describes it as a meditation on motherhood and pregnancy; Norwegian guitarist Arild Hammerø plays on it, and the video is by Lara Miranda. The album is a family record: Dawn McCarthy and Nils Frykdahl's daughters Edda, Ura and Gudrin sing on it too.",
+      "media": [
+        {
+          "label": "Faun Fables — Ember Bell (Official Music Video)",
+          "url": "https://www.youtube.com/watch?v=GOmuohBsDHY"
+        }
+      ],
+      "sources": [
+        {
+          "title": "The Call of Faun Fables Returns to Us",
+          "publisher": "Drag City",
+          "url": "https://www.dragcity.com/news/2025-03-18-the-call-of-faun-fables-returns-to-us"
+        },
+        {
+          "title": "Faun Fables Announce New Album Counterclockwise: Hear \"Ember Bell\"",
+          "publisher": "Stereogum",
+          "url": "https://stereogum.com/2300840/faun-fables-announce-new-album-counterclockwise-hear-ember-bell/music/"
+        },
+        {
+          "title": "Faun Fables",
+          "publisher": "MusicBrainz",
+          "url": "https://musicbrainz.org/artist/9deca388-219c-4252-a93f-311dea7d416a"
+        }
+      ],
+      "status": "published",
+      "model": "claude-opus-5-5 (in-session)",
+      "at": "2026-12-08T03:36:27.271Z"
+    },
+    {
+      "id": "faun-fables-32d8b4c",
+      "slug": "faun-fables",
+      "artistName": "Faun Fables",
+      "type": "collab",
+      "hook": "Faun Fables singer Dawn McCarthy made a whole album of Everly Brothers songs with Bonnie Prince Billy",
+      "story": "Released by Drag City in February 2013, What the Brothers Sang pairs Dawn McCarthy with Bonnie 'Prince' Billy on songs the Everly Brothers had recorded, and it was cut in Nashville. A Christmas single, Christmas Eve Can Kill You, came first in late 2012. The two had already sung together on his 2006 album The Letting Go, recorded in Iceland with producer Valgeir Sigurðsson.",
+      "media": [],
+      "sources": [
+        {
+          "title": "Dawn McCarthy & Bonny Billy - What the Brothers Sang",
+          "publisher": "Drag City",
+          "url": "https://www.dragcity.com/products/what-the-brothers-sang"
+        },
+        {
+          "title": "About Faun Fables (archived February 2013)",
+          "publisher": "Faun Fables (official site)",
+          "url": "https://web.archive.org/web/20130218141955/http://www.faunfables.com/about/"
+        },
+        {
+          "title": "What the Brothers Sang",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/What_the_Brothers_Sang"
+        },
+        {
+          "title": "Bonnie \"Prince\" Billy - The Letting Go",
+          "publisher": "Drag City",
+          "url": "https://www.dragcity.com/products/the-letting-go"
+        },
+        {
+          "title": "Faun Fables — Light Of A Vaster Dark",
+          "publisher": "The Quietus",
+          "url": "https://thequietus.com/quietus-reviews/faun-fables-light-of-a-vaster-dark-review/"
+        }
+      ],
+      "status": "published",
+      "model": "claude-opus-5-5 (in-session)",
+      "at": "2026-12-08T03:36:27.271Z"
+    },
+    {
       "id": "fela-kuti-c6c4a006",
       "slug": "fela-kuti",
       "artistName": "Fela Kuti",
@@ -5958,6 +6109,167 @@
       "status": "published",
       "model": "claude-fable-5 (in-session)",
       "at": "2026-07-20T07:14:38.000Z"
+    },
+    {
+      "id": "linda-perhacs-6d38ac88",
+      "slug": "linda-perhacs",
+      "artistName": "Linda Perhacs",
+      "type": "era",
+      "hook": "Linda Perhacs made her 1970 album while working as a dental hygienist, and one of her patients produced it",
+      "story": "In the late 1960s Linda Perhacs was working as a dental hygienist when she got to know a patient, the composer Leonard Rosenman. He went on to produce her album Parallelograms, released on Kapp Records in 1970. The record sold next to nothing, and Perhacs kept on cleaning teeth; she was still doing so when her second album came out in 2014.",
+      "media": [
+        {
+          "label": "Linda Perhacs — Parallelograms",
+          "url": "https://www.youtube.com/watch?v=jpkFXDXgQ9Y"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Linda Perhacs",
+          "publisher": "Pitchfork",
+          "url": "https://pitchfork.com/features/update/9335-linda-perhacs/"
+        },
+        {
+          "title": "Talent | At Age 70, a Star Is Born",
+          "publisher": "The New York Times Style Magazine",
+          "url": "https://archive.nytimes.com/tmagazine.blogs.nytimes.com/2014/02/26/talent-at-age-70-a-star-is-born/"
+        },
+        {
+          "title": "Biography (archived October 2018)",
+          "publisher": "Linda Perhacs (official site)",
+          "url": "https://web.archive.org/web/20181015034234/http://www.lindaperhacs.com/biography/"
+        },
+        {
+          "title": "Parallelograms (album)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Parallelograms_(album)"
+        },
+        {
+          "title": "Linda Perhacs",
+          "publisher": "Anthology Recordings",
+          "url": "https://anthology.net/artist/linda-perhacs/"
+        },
+        {
+          "title": "Linda Perhacs",
+          "publisher": "MusicBrainz",
+          "url": "https://musicbrainz.org/artist/89967ce2-3f9a-4dad-b8c8-491bb87b73fe"
+        }
+      ],
+      "status": "published",
+      "model": "claude-opus-5-5 (in-session)",
+      "at": "2026-12-08T03:59:01.777Z"
+    },
+    {
+      "id": "linda-perhacs-fbd35ee2",
+      "slug": "linda-perhacs",
+      "artistName": "Linda Perhacs",
+      "type": "screen",
+      "hook": "Daft Punk put Linda Perhacs' song If You Were My Man, an outtake from Parallelograms, into their 2006 film Electroma",
+      "story": "Daft Punk's Electroma, their film without dialogue, was first shown at the Cannes Film Festival in May 2006. Its soundtrack mixes Haydn and Chopin with songs by Sébastien Tellier, Jackson C. Frank and Linda Perhacs, whose If You Were My Man was an outtake from the Parallelograms sessions. The New York Times reported that she did not know who Daft Punk were, but was thrilled.",
+      "media": [],
+      "sources": [
+        {
+          "title": "Daft Punk's Electroma",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Daft_Punk%27s_Electroma"
+        },
+        {
+          "title": "Talent | At Age 70, a Star Is Born",
+          "publisher": "The New York Times Style Magazine",
+          "url": "https://archive.nytimes.com/tmagazine.blogs.nytimes.com/2014/02/26/talent-at-age-70-a-star-is-born/"
+        },
+        {
+          "title": "Way Cool (archived November 2018)",
+          "publisher": "Linda Perhacs (official site)",
+          "url": "https://web.archive.org/web/20181108234404/http://www.lindaperhacs.com/way-cool-page"
+        },
+        {
+          "title": "Venerated Topanga Folkie Linda Perhacs Releases Her First New Work in 44 Years",
+          "publisher": "LA Weekly",
+          "url": "https://www.laweekly.com/venerated-topanga-folkie-linda-perhacs-releases-her-first-new-work-in-44-years/"
+        }
+      ],
+      "status": "published",
+      "model": "claude-opus-5-5 (in-session)",
+      "at": "2026-12-08T03:59:01.777Z"
+    },
+    {
+      "id": "linda-perhacs-57c09d6d",
+      "slug": "linda-perhacs",
+      "artistName": "Linda Perhacs",
+      "type": "era",
+      "hook": "Forty-four years after her first album, Linda Perhacs released her second on Sufjan Stevens' label",
+      "story": "The Soul of All Natural Things came out on Sufjan Stevens' label Asthmatic Kitty in March 2014, 44 years after Parallelograms. Perhacs made it with Fernando Perdomo, a musician and producer who had just moved into her neighbourhood, and Chris Price, with Julia Holter and Ramona Gonzalez of Nite Jewel among the voices.",
+      "media": [
+        {
+          "label": "Linda Perhacs — Prisms of Glass",
+          "url": "https://www.youtube.com/watch?v=LU3KSYSyCA8"
+        }
+      ],
+      "sources": [
+        {
+          "title": "News (archived October 2018)",
+          "publisher": "Linda Perhacs (official site)",
+          "url": "https://web.archive.org/web/20181029114844/http://www.lindaperhacs.com/news"
+        },
+        {
+          "title": "Talent | At Age 70, a Star Is Born",
+          "publisher": "The New York Times Style Magazine",
+          "url": "https://archive.nytimes.com/tmagazine.blogs.nytimes.com/2014/02/26/talent-at-age-70-a-star-is-born/"
+        },
+        {
+          "title": "Venerated Topanga Folkie Linda Perhacs Releases Her First New Work in 44 Years",
+          "publisher": "LA Weekly",
+          "url": "https://www.laweekly.com/venerated-topanga-folkie-linda-perhacs-releases-her-first-new-work-in-44-years/"
+        },
+        {
+          "title": "Linda Perhacs",
+          "publisher": "Pitchfork",
+          "url": "https://pitchfork.com/features/update/9335-linda-perhacs/"
+        },
+        {
+          "title": "Biography (archived October 2018)",
+          "publisher": "Linda Perhacs (official site)",
+          "url": "https://web.archive.org/web/20181015034234/http://www.lindaperhacs.com/biography/"
+        },
+        {
+          "title": "Linda Perhacs",
+          "publisher": "MusicBrainz",
+          "url": "https://musicbrainz.org/artist/89967ce2-3f9a-4dad-b8c8-491bb87b73fe"
+        }
+      ],
+      "status": "published",
+      "model": "claude-opus-5-5 (in-session)",
+      "at": "2026-12-08T03:59:01.777Z"
+    },
+    {
+      "id": "linda-perhacs-203730a9",
+      "slug": "linda-perhacs",
+      "artistName": "Linda Perhacs",
+      "type": "collab",
+      "hook": "Three members of Wilco played on Linda Perhacs' third album, produced by their bandmate Pat Sansone",
+      "story": "I'm a Harmony came out on Omnivore Recordings on 22 September 2017. Wilco's Pat Sansone produced it with Fernando Perdomo and Perhacs herself, and his bandmates Nels Cline, Glenn Kotche and John Stirratt joined in, alongside Devendra Banhart, Julia Holter and Chris Price.",
+      "media": [],
+      "sources": [
+        {
+          "title": "Press Release: Linda Perhacs I'm A Harmony",
+          "publisher": "Omnivore Recordings",
+          "url": "https://web.archive.org/web/20170815185920/http://omnivorerecordings.com/press-release-linda-perhacs-im-a-harmony/"
+        },
+        {
+          "title": "News (archived October 2018)",
+          "publisher": "Linda Perhacs (official site)",
+          "url": "https://web.archive.org/web/20181029114844/http://www.lindaperhacs.com/news"
+        },
+        {
+          "title": "Linda Perhacs",
+          "publisher": "MusicBrainz",
+          "url": "https://musicbrainz.org/artist/89967ce2-3f9a-4dad-b8c8-491bb87b73fe"
+        }
+      ],
+      "status": "published",
+      "model": "claude-opus-5-5 (in-session)",
+      "at": "2026-12-08T03:59:01.777Z"
     },
     {
       "id": "little-dragon-a9502dd5",
