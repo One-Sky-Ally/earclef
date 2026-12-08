@@ -24,8 +24,12 @@ export const metadata: Metadata = {
  * (lib/report/cloudflare.ts: visits, page views, countries, sending
  * sites), the new-account count (lib/fans/store.ts listFanCreatedDates,
  * dates only), what it keeps (lib/report/store.ts) and its send
- * (lib/membership/email.ts sendOwnerSummary) (Dec 4 2026). Change the
- * code, check this page.
+ * (lib/membership/email.ts sendOwnerSummary) (Dec 4 2026); the owner's
+ * own browser — one where the Studio is unlocked — sends no counts and
+ * does not load Cloudflare's script (lib/curation/ownerClient.ts
+ * isOwnerBrowser, Dec 7 2026): nothing new is kept or sent for anyone,
+ * so nothing on this page changed for it. Change the code, check this
+ * page.
  */
 export default function PrivacyPage() {
   return (

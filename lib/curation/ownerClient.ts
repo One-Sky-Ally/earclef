@@ -15,6 +15,19 @@ export function getOwnerKey(): string | null {
   }
 }
 
+/**
+ * Whether this browser is the owner's: one where the Studio has been
+ * unlocked, so it holds the passcode. Such a browser leaves itself out
+ * of the site's counts (owner, Dec 7 2026: "exclude my own visits and
+ * interactions from the analytics") — it sends no play, save or share
+ * (lib/tally/beacon.ts) and does not load Cloudflare's page counter
+ * (components/PageViewCounter.tsx). The answer stays in the browser:
+ * nothing is sent anywhere to say whose it is.
+ */
+export function isOwnerBrowser(): boolean {
+  return Boolean(getOwnerKey())
+}
+
 export function setOwnerKey(key: string): void {
   try {
     window.localStorage.setItem(STORAGE_KEY, key)

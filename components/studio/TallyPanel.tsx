@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useMemo, useState } from 'react'
+import { isOwnerBrowser } from '@/lib/curation/ownerClient'
 import {
   SECTION_LABELS,
   sumDays,
@@ -26,6 +27,9 @@ const PERIODS = [
 
 const number = new Intl.NumberFormat('en')
 
+/** The last day (UTC) whose counts include the owner's own browsers (lib/curation/ownerClient.ts isOwnerBrowser). */
+const LAST_DAY_WITH_OWNER = 'December 8, 2026'
+
 /**
  * What visitors do: plays, saves and shares by section of the site,
  * counted anonymously (lib/tally/counts.ts). Totals only — there is
@@ -34,6 +38,8 @@ const number = new Intl.NumberFormat('en')
 export function TallyPanel({ ownerKey }: TallyPanelProps) {
   const [state, setState] = useState<PanelState>({ status: 'loading' })
   const [period, setPeriod] = useState<number>(7)
+  // Read once, in the browser: the panel only ever renders after an unlock.
+  const [leftOut] = useState(isOwnerBrowser)
 
   useEffect(() => {
     let live = true
@@ -124,6 +130,22 @@ export function TallyPanel({ ownerKey }: TallyPanelProps) {
         Visitors whose browsers ask not to be tracked are not counted, and
         days run on UTC.
       </p>
+      {leftOut ? (
+        <p className={styles.quiet}>
+          This browser is left out. Because the Studio is unlocked here,
+          your own visits, plays, saves and shares in it are not counted.
+          Any other browser or device you use is counted until you unlock
+          the Studio in it too. Days up to {LAST_DAY_WITH_OWNER} still
+          include your own.
+        </p>
+      ) : (
+        <p className={styles.error}>
+          This browser is still counted. It could not keep the Studio
+          passcode (a private window, or storage turned off), so your own
+          visits, plays, saves and shares in it are counted like anyone
+          else&rsquo;s.
+        </p>
+      )}
     </div>
   )
 }

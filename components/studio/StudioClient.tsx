@@ -12,6 +12,7 @@ import {
   getOwnerKey,
   setOwnerKey,
 } from '@/lib/curation/ownerClient'
+import { stillCountedAfterUnlock } from '@/lib/tally/pageCounter'
 import { UniversePanel } from '@/components/studio/UniversePanel'
 import { StoriesPanel } from '@/components/studio/StoriesPanel'
 import { TallyPanel } from '@/components/studio/TallyPanel'
@@ -75,7 +76,7 @@ export function StudioClient() {
   const [claim, setClaim] = useState<ClaimState>({ kind: 'idle' })
   const [linkError, setLinkError] = useState<string | null>(null)
 
-  const unlock = useCallback(async (key: string) => {
+  const unlock = useCallback(async (key: string, typedJustNow = false) => {
     setState({ status: 'checking' })
     try {
       const res = await fetch('/api/studio', {
@@ -88,6 +89,15 @@ export function StudioClient() {
       }
       if (!res.ok) throw new Error(`HTTP ${res.status}`)
       setOwnerKey(key)
+      // Until this moment the browser was a visitor's, so Cloudflare's
+      // page counter is running in this tab, and only a fresh load stops
+      // it (lib/tally/pageCounter.ts). Once at most: it happens only
+      // when the passcode was typed, and after the fresh load the
+      // Studio opens with the stored one.
+      if (stillCountedAfterUnlock(typedJustNow)) {
+        window.location.reload()
+        return
+      }
       setState({ status: 'ready', key, data: (await res.json()) as StudioData })
     } catch {
       setState({
@@ -206,7 +216,7 @@ export function StudioClient() {
         className={styles.gate}
         onSubmit={(event) => {
           event.preventDefault()
-          if (passcode.trim()) unlock(passcode.trim())
+          if (passcode.trim()) unlock(passcode.trim(), true)
         }}
       >
         <label className={styles.gateLabel}>

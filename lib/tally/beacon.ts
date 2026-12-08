@@ -2,8 +2,11 @@
  * Browser side of the anonymous counts (lib/tally/counts.ts). Sends
  * "what" and "which section" — nothing else — and never throws, never
  * waits, never retries. Browsers that send Global Privacy Control or Do
- * Not Track are not counted at all.
+ * Not Track are not counted at all, and neither is the owner's own
+ * browser (one where the Studio has been unlocked): the counts are of
+ * other people.
  */
+import { isOwnerBrowser } from '../curation/ownerClient'
 import { sectionOf, type TallyKind } from './counts'
 
 /** Songs already counted as played on this page view (pause/resume is one play). */
@@ -20,7 +23,7 @@ function optedOut(): boolean {
 
 export function countEvent(kind: TallyKind): void {
   try {
-    if (typeof window === 'undefined' || optedOut()) return
+    if (typeof window === 'undefined' || optedOut() || isOwnerBrowser()) return
     const body = JSON.stringify({ k: kind, s: sectionOf(window.location.pathname) })
     // /api/tally: a plain name, not one content blockers eat by pattern.
     void fetch('/api/tally', {
