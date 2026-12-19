@@ -5,6 +5,10 @@
  * shares — lib/tally) and a count of accounts created in the week.
  * A source that could not be read gives null — shown as "not
  * available", never as zero. Pure; lib/report/layout.ts writes it out.
+ *
+ * No site's address leaves this file: a sending site becomes the plain
+ * label of a known site, or one more in the count of unlisted ones
+ * (lib/report/knownSites.ts says why).
  */
 import {
   sectionOf,
@@ -15,24 +19,22 @@ import {
 } from '../tally/counts'
 import { countCreatedIn } from './accounts'
 import { PATH_LIMIT, type CloudflareResult, type CloudflareWeek } from './cloudflare'
+import { knownSiteKey } from './knownSites'
 import { weekBefore, type ReportWeek } from './week'
 
-/** How many countries and sending sites are named; the rest are summed. */
+/** How many countries and known sending sites are named; the rest are summed. */
 export const LIST_LENGTH = 10
 /** A visit that arrived with no sending site: typed, bookmarked, or hidden by the browser. */
 export const DIRECT = 'direct_or_unknown'
 /** A visit Cloudflare could not place in any country. */
 export const UNKNOWN_COUNTRY = 'unknown'
 /**
- * Stands in for a country or sending site whose name is not a plain
- * one. A sending site's name is whatever the visiting browser claimed,
- * so it is only ever printed when it has the shape of a host name —
- * nothing with spaces, colons or line breaks can reach the email and
- * pass for one of its lines.
+ * Stands in for a country Cloudflare did not name by its two capital
+ * letters (US, DE), so nothing else — a line break, a colon, anything
+ * that reads like an address — can reach the email in a country's place.
  */
 export const UNREADABLE = 'unreadable_name'
-const HOST_NAME = /^[a-z0-9](?:[a-z0-9.-]{0,251}[a-z0-9])?$/
-const COUNTRY_NAME = /^\p{L}[\p{L} .,'()-]{0,59}$/u
+const COUNTRY_CODE = /^[A-Z]{2}$/
 
 /**
  * The summary's lines for "where on the site", in the order they are
@@ -85,6 +87,26 @@ export interface RankedList {
   rest: number
 }
 
+/**
+ * The week's visits by sending site. A row's name is DIRECT or the
+ * label of a known site, and `rest` is the visits from known sites
+ * beyond the named rows — a sum of what Cloudflare listed, not a
+ * remainder.
+ */
+export interface SiteList extends RankedList {
+  /**
+   * Sites that are not on the known list, never named: junk sites that
+   * fake visits among them, and small sites nobody has listed yet.
+   */
+  unlisted: { visits: number; sites: number }
+  /**
+   * Visits Cloudflare counted in the week and listed under no site at
+   * all: it lists only its busiest sending sites. Above zero, the
+   * unlisted figures are the least they can be.
+   */
+  unsorted: number
+}
+
 export interface WeeklyReport {
   week: ReportWeek
   numbers: WeekNumbers
@@ -93,7 +115,7 @@ export interface WeeklyReport {
   days: DayRow[]
   /** Null when Cloudflare could not be read. */
   countries: RankedList | null
-  referrers: RankedList | null
+  sites: SiteList | null
   /** One plain line per source: "ok", or why it is missing. */
   sources: { cloudflare: string; counter: string; accounts: string; pageViewsBySection: string }
   cloudflareStatus: CloudflareResult['status']
@@ -178,13 +200,7 @@ function dayRows(week: ReportWeek, tally: TallyDays | null, data: CloudflareWeek
 
 function countryName(name: string): string {
   if (name === '') return UNKNOWN_COUNTRY
-  return COUNTRY_NAME.test(name) ? name : UNREADABLE
-}
-
-function siteName(host: string): string {
-  if (host === '') return DIRECT
-  const lower = host.toLowerCase()
-  return HOST_NAME.test(lower) ? lower : UNREADABLE
+  return COUNTRY_CODE.test(name) ? name : UNREADABLE
 }
 
 /**
@@ -203,6 +219,32 @@ function ranked(
     .sort((a, b) => b.visits - a.visits || a.name.localeCompare(b.name))
   const rows = sorted.slice(0, LIST_LENGTH)
   return { rows, rest: Math.max(0, weekVisits - sum(rows.map((row) => row.visits))) }
+}
+
+/**
+ * Sending sites as the summary shows them: direct arrivals and known
+ * sites by label, everything else as a count of visits and of sites.
+ * Every figure but the last is a sum of what Cloudflare listed; what
+ * it listed under no site is set apart, never guessed into a group.
+ */
+function siteList(
+  referrers: readonly { host: string; visits: number }[],
+  weekVisits: number,
+): SiteList {
+  const placed = referrers.map(({ host, visits }) => ({
+    host: host.toLowerCase(),
+    name: host === '' ? DIRECT : knownSiteKey(host),
+    visits,
+  }))
+  const unlisted = placed.filter((row) => row.name === null)
+  const unlistedVisits = sum(unlisted.map((row) => row.visits))
+  const listed = placed.flatMap(({ name, visits }) => (name === null ? [] : [{ name, visits }]))
+  const listedVisits = sum(listed.map((row) => row.visits))
+  return {
+    ...ranked(listed, listedVisits),
+    unlisted: { visits: unlistedVisits, sites: new Set(unlisted.map((row) => row.host)).size },
+    unsorted: Math.max(0, weekVisits - listedVisits - unlistedVisits),
+  }
 }
 
 function cloudflareNote(cloudflare: CloudflareResult): string {
@@ -248,12 +290,7 @@ export function buildReport(inputs: ReportInputs): WeeklyReport {
           weekVisits,
         )
       : null,
-    referrers: data
-      ? ranked(
-          data.referrers.map((row) => ({ name: siteName(row.host), visits: row.visits })),
-          weekVisits,
-        )
-      : null,
+    sites: data ? siteList(data.referrers, weekVisits) : null,
     sources: {
       cloudflare: cloudflareNote(cloudflare),
       counter: tally ? 'ok' : 'not available (the counter could not be read)',

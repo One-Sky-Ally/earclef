@@ -4,7 +4,8 @@
  * (scripts/preview-weekly-email.mjs). No real figures.
  */
 import type { DayTotals } from '../tally/counts'
-import { buildReport, type TallyDays, type WeeklyReport } from './summary'
+import type { CloudflareWeek } from './cloudflare'
+import { buildReport, type ReportInputs, type TallyDays, type WeeklyReport } from './summary'
 import { weekBefore, weekStarting } from './week'
 
 export const SAMPLE_WEEK = weekStarting('2026-11-23')
@@ -15,9 +16,8 @@ const countedOn = (days: readonly string[], counted: Record<string, DayTotals>):
 
 const quietDays = (days: readonly string[]): TallyDays => countedOn(days, {})
 
-/** An ordinary week: every source read, a few countries and sending sites. */
-export const sampleReport = (): WeeklyReport =>
-  buildReport({
+/** An ordinary week's 19 visits, as sent by these sites. */
+const ordinaryWeek = (referrers: CloudflareWeek['referrers']): ReportInputs => ({
     week: SAMPLE_WEEK,
     cloudflare: {
       status: 'ok',
@@ -41,10 +41,7 @@ export const sampleReport = (): WeeklyReport =>
           { name: 'US', visits: 15 },
           { name: 'GB', visits: 4 },
         ],
-        referrers: [
-          { host: '', visits: 14 },
-          { host: 'example.org', visits: 5 },
-        ],
+        referrers,
         estimatedPageViews: 0,
       },
     },
@@ -58,7 +55,28 @@ export const sampleReport = (): WeeklyReport =>
     }),
     accountDates: ['2026-11-24T18:00:00.000Z'],
     previousCloudflare: null,
-  })
+})
+
+/** An ordinary week: every source read, a few countries, visits sent by a known site. */
+export const sampleReport = (): WeeklyReport =>
+  buildReport(
+    ordinaryWeek([
+      { host: '', visits: 14 },
+      { host: 'www.google.com', visits: 5 },
+    ]),
+  )
+
+/** The same week with most of its visits claimed by sites nobody knows: the junk the email must never name. */
+export const junkReport = (): WeeklyReport =>
+  buildReport(
+    ordinaryWeek([
+      { host: '', visits: 5 },
+      { host: 'www.google.com', visits: 2 },
+      { host: 'junk-site.example', visits: 9 },
+      { host: 'another-junk.example', visits: 2 },
+      { host: 'third.junk.example', visits: 1 },
+    ]),
+  )
 
 /** A week when nothing could be read. */
 export const downReport = (): WeeklyReport =>
@@ -108,6 +126,21 @@ export const quietReport = (): WeeklyReport =>
 
 const BUSY_DAY: DayTotals = { 'play:home': 15300, 'play:discover': 4200, 'save:feed': 1210, 'share:me': 340 }
 const BUSY_COUNTRIES = ['US', 'GB', 'DE', 'FR', 'JP', 'BR', 'IN', 'CA', 'AU', 'MX', 'PL', 'TR']
+/** Twelve known sites, two more than the summary names. */
+const BUSY_SITES = [
+  'www.google.com',
+  'www.bing.com',
+  'duckduckgo.com',
+  'l.facebook.com',
+  'l.instagram.com',
+  't.co',
+  'www.reddit.com',
+  'www.youtube.com',
+  'some-artist.bandcamp.com',
+  'musicbrainz.org',
+  'en.wikipedia.org',
+  'github.com',
+]
 
 /** A far busier week than the site has seen: long lists and long figures. */
 export const busyReport = (): WeeklyReport =>
@@ -129,10 +162,11 @@ export const busyReport = (): WeeklyReport =>
         ],
         pathsComplete: true,
         countries: BUSY_COUNTRIES.map((name, index) => ({ name, visits: 30000 - index * 2000 })),
-        referrers: BUSY_COUNTRIES.map((name, index) => ({
-          host: `a-rather-long-sending-site-name-${name.toLowerCase()}.example.org`,
-          visits: 30000 - index * 2000,
-        })),
+        referrers: [
+          ...BUSY_SITES.map((host, index) => ({ host, visits: 30000 - index * 2000 })),
+          { host: 'a-rather-long-junk-site-name.example.org', visits: 40000 },
+          { host: 'another-junk.example', visits: 2100 },
+        ],
         // 18 of 180 recorded, as an older week reads.
         estimatedPageViews: 900000,
       },

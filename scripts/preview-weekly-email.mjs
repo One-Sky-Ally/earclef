@@ -13,11 +13,18 @@
 import { mkdir, writeFile } from 'node:fs/promises'
 import { join, resolve } from 'node:path'
 import { renderMessage } from '../lib/report/message'
-import { busyReport, downReport, quietReport, sampleReport } from '../lib/report/visualFixture'
+import {
+  busyReport,
+  downReport,
+  junkReport,
+  quietReport,
+  sampleReport,
+} from '../lib/report/visualFixture'
 
 const WEEKS = {
   ordinary: sampleReport,
   busy: busyReport,
+  'junk-sites': junkReport,
   quiet: quietReport,
   'nothing-read': downReport,
 }

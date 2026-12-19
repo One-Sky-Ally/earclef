@@ -7,6 +7,7 @@ import {
   busyReport,
   counterOnlyReport,
   downReport,
+  junkReport,
   quietReport,
   sampleReport,
 } from './visualFixture'
@@ -36,7 +37,12 @@ const plainBlock = (html: string): string => {
   return unescaped(match[1])
 }
 
-const EVERY_WEEK = [sampleReport, downReport, quietReport, busyReport, counterOnlyReport]
+const EVERY_WEEK = [sampleReport, downReport, quietReport, busyReport, counterOnlyReport, junkReport]
+
+/** Anything a mail program or a security tool could take for a web address. */
+const LOOKS_LIKE_AN_ADDRESS = /[a-z0-9-]+\.[a-z]{2,}|:\/\/|www\./i
+/** No site left unnamed, and no visit Cloudflare listed under no site. */
+const ALL_NAMED = { unlisted: { visits: 0, sites: 0 }, unsorted: 0 }
 
 test('the plain layout is in the email whole and unchanged', () => {
   for (const report of EVERY_WEEK.map((build) => build())) {
@@ -115,9 +121,9 @@ test('countries carry their flag and full name, most visits first', () => {
   assert.ok(html.includes(`width:${barPercent(4, 15)}%`))
 })
 
-test('sending sites are listed, with direct arrivals named plainly', () => {
+test('known sending sites are listed by plain name, with direct arrivals named plainly', () => {
   const seen = visible(drawn(sampleReport()))
-  assert.ok(seen.includes('Visits by sending site Direct or unknown 14 example.org 5'))
+  assert.ok(seen.includes('Visits by sending site Direct or unknown 14 Google 5'), seen)
 })
 
 test('no name in a drawn list can turn into a link, whichever list it is in', () => {
@@ -131,28 +137,88 @@ test('no name in a drawn list can turn into a link, whichever list it is in', ()
   assert.ok(!html.includes('Evil.example'))
 })
 
-test('the sending sites come with a word of care about names anyone can make up', () => {
-  assert.ok(visible(drawn(sampleReport())).includes('which anyone can make up'))
-  assert.ok(!visible(drawn(quietReport())).includes('which anyone can make up'))
-  assert.ok(!visible(drawn(downReport())).includes('which anyone can make up'))
+test('the sending sites say that only known sites are named', () => {
+  const rule = 'Only sites on Ear Clef\'s list of well-known sites are named'
+  assert.ok(visible(drawn(sampleReport())).includes(rule))
+  assert.ok(visible(drawn(junkReport())).includes(rule))
+  assert.ok(!visible(drawn(quietReport())).includes(rule))
+  assert.ok(!visible(drawn(downReport())).includes(rule))
 })
 
-test('a sending site is kept from turning into a link in the drawn list', () => {
-  const html = drawn(sampleReport())
-  // Mail programs link anything shaped like an address; the name is only what a browser claimed.
-  assert.ok(html.includes('example&zwnj;.org'))
-  assert.ok(!html.slice(0, html.indexOf('<pre')).includes('example.org'))
-  // The plain block keeps the name exactly as the plain summary prints it.
-  assert.ok(plainBlock(html).includes('\nexample.org: 5\n'))
+test('a site that is not on the known list is counted in both halves and named in neither', () => {
+  const html = drawn(junkReport())
+  for (const name of ['junk-site', 'another-junk', 'third', 'example']) {
+    assert.ok(!html.toLowerCase().includes(name), name)
+  }
+  const seen = visible(html)
+  assert.ok(seen.includes('Visits by sending site Direct or unknown 5 Google 2'), seen)
+  assert.ok(seen.includes('⚠ Unlisted sites, possibly junk: 12 visits from 3 sites'), seen)
+  assert.ok(plainBlock(html).includes('\nunlisted_sites_visits: 12\nunlisted_sites: 3\n'))
+})
+
+test('the count of unlisted sites is there every week, and flagged only when there are any', () => {
+  const none = visible(drawn(sampleReport()))
+  assert.ok(none.includes('Unlisted sites, possibly junk: 0 visits'), none)
+  assert.ok(!none.includes('⚠'))
+  const one: WeeklyReport = {
+    ...sampleReport(),
+    sites: { rows: [], rest: 0, unlisted: { visits: 1, sites: 1 }, unsorted: 0 },
+  }
+  assert.ok(visible(drawn(one)).includes('⚠ Unlisted sites, possibly junk: 1 visit from 1 site'))
+  assert.ok(!visible(drawn(one)).includes('No visits this week'))
+  // The busy week has more visits than its listed sites account for, so the count is a floor.
+  assert.ok(
+    visible(drawn(busyReport())).includes(
+      'Unlisted sites, possibly junk: at least 42.1K visits from at least 2 sites',
+    ),
+  )
+})
+
+test('visits Cloudflare listed under no site are shown apart, only when there are any', () => {
+  for (const build of [sampleReport, junkReport, quietReport, downReport]) {
+    assert.ok(!visible(drawn(build())).includes('Not sorted by site'), build.name)
+  }
+  const flooded: WeeklyReport = {
+    ...sampleReport(),
+    sites: {
+      rows: [{ name: 'google', visits: 300 }],
+      rest: 0,
+      unlisted: { visits: 499, sites: 499 },
+      unsorted: 1201,
+    },
+  }
+  const seen = visible(drawn(flooded))
+  assert.ok(seen.includes('⚠ Unlisted sites, possibly junk: at least 499 visits from at least 499 sites'), seen)
+  assert.ok(seen.includes('Not sorted by site: 1,201 visits'), seen)
+  const onlyUnsorted: WeeklyReport = {
+    ...sampleReport(),
+    sites: { rows: [], rest: 0, unlisted: { visits: 0, sites: 0 }, unsorted: 7 },
+  }
+  assert.ok(visible(drawn(onlyUnsorted)).includes('Not sorted by site: 7 visits'))
+  assert.ok(!visible(drawn(onlyUnsorted)).includes('No visits this week'))
+})
+
+test('nothing in the email reads like a web address, whichever week it is', () => {
+  for (const build of EVERY_WEEK) {
+    const report = build()
+    const { subject, text } = renderReport(report)
+    const html = renderVisual(report, text)
+    // The markup itself as well as what is seen: a security tool reads all of it.
+    for (const written of [subject, text, html, visible(html)]) {
+      assert.equal(LOOKS_LIKE_AN_ADDRESS.exec(written)?.[0], undefined, build.name)
+    }
+  }
 })
 
 test('what a long list leaves out is summed on its own line, only when there is something', () => {
   const short = visible(drawn(sampleReport()))
   assert.ok(!short.includes('Other countries'))
-  assert.ok(!short.includes('Other sites'))
+  assert.ok(!short.includes('Other known sites'))
   const long = visible(drawn(busyReport()))
   assert.ok(long.includes('Other countries 142K'), long)
-  assert.ok(long.includes('Other sites 142K'))
+  // The two least busy of twelve known sites: 10,000 and 8,000 visits.
+  assert.ok(long.includes('Other known sites 18K'), long)
+  assert.ok(long.includes('Not sorted by site: 82K visits'), long)
 })
 
 test('a week with no visits still shows every part', () => {
@@ -177,18 +243,20 @@ test('a name can never become markup', () => {
   const hostile: WeeklyReport = {
     ...report,
     countries: { rows: [{ name: '"><script>alert(1)</script>', visits: 2 }], rest: 0 },
-    referrers: { rows: [{ name: '<img src=x onerror=alert(1)>', visits: 3 }], rest: 0 },
+    sites: { rows: [{ name: '<img src=x onerror=alert(1)>', visits: 3 }], rest: 0, ...ALL_NAMED },
   }
   const html = renderVisual(hostile, 'a <b>plain</b> & simple text\n')
   assert.ok(!html.includes('<script'))
   assert.ok(!html.includes('<img'))
   assert.ok(!html.includes('<b>'))
-  assert.ok(visible(html).includes('<img src=x onerror=alert(1)> 3'))
+  // A sending site that is not a known label is not printed at all, escaped or otherwise.
+  assert.ok(!visible(html).includes('onerror'))
+  assert.ok(visible(html).includes('A site not on the list 3'))
   assert.equal(plainBlock(html), 'a <b>plain</b> & simple text\n')
 })
 
 test('the email loads nothing and links nowhere', () => {
-  for (const report of [sampleReport(), busyReport()]) {
+  for (const report of [sampleReport(), busyReport(), junkReport()]) {
     const html = drawn(report)
     for (const banned of ['<img', '<script', '<link', '<style', '<iframe', '<a ', 'src=', 'href=', 'url(', '://']) {
       assert.ok(!html.includes(banned), banned)
@@ -244,11 +312,12 @@ test('a name that is also a word built into the language is drawn as the name it
   const builtIn: WeeklyReport = {
     ...report,
     countries: { rows: [{ name: 'constructor', visits: 2 }], rest: 0 },
-    referrers: { rows: [{ name: 'constructor', visits: 3 }], rest: 0 },
+    sites: { rows: [{ name: 'constructor', visits: 3 }], rest: 0, ...ALL_NAMED },
   }
   const seen = visible(drawn(builtIn))
   assert.ok(seen.includes('Visits by country constructor 2'), seen)
-  assert.ok(seen.includes('Visits by sending site constructor 3'))
+  // As a sending site it is no known label, so it is not printed.
+  assert.ok(seen.includes('Visits by sending site A site not on the list 3'), seen)
 })
 
 test('visits that no named row accounts for are still shown, never "no visits"', () => {
@@ -257,11 +326,11 @@ test('visits that no named row accounts for are still shown, never "no visits"',
   const restOnly: WeeklyReport = {
     ...report,
     countries: { rows: [], rest: 19 },
-    referrers: { rows: [], rest: 19 },
+    sites: { rows: [], rest: 19, ...ALL_NAMED },
   }
   const seen = visible(drawn(restOnly))
   assert.ok(seen.includes('Visits by country Other countries 19'), seen)
-  assert.ok(seen.includes('Visits by sending site Other sites 19'))
+  assert.ok(seen.includes('Visits by sending site Other known sites 19'), seen)
   assert.ok(!seen.includes('No visits this week'))
 })
 

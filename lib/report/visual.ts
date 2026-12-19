@@ -10,14 +10,17 @@
  * here that is not in there, and nothing is fetched to show it (flags
  * are emoji, charts are table cells). Pure.
  */
+import { REFERRER_LIMIT } from './cloudflare'
 import { countryLabel } from './countryFlag'
+import { knownSiteName } from './knownSites'
 import { REPORT_FORMAT } from './layout'
-import { DIRECT, UNREADABLE, type RankedList, type WeeklyReport } from './summary'
+import { DIRECT, type RankedList, type SiteList, type WeeklyReport } from './summary'
 import {
   barList,
   cautions,
   COLOR,
   columnChart,
+  countLine,
   escapeHtml,
   FONT,
   legend,
@@ -29,7 +32,7 @@ import {
   type BarRow,
   type Series,
 } from './visualParts'
-import { weekLabel } from './visualScale'
+import { figure, weekLabel } from './visualScale'
 
 /** The plain summary's section keys, as a person would say them. */
 export const SECTION_NAMES: Record<string, string> = {
@@ -53,15 +56,16 @@ const SOURCE_NAMES: Record<keyof WeeklyReport['sources'], string> = {
   pageViewsBySection: 'Page views by section',
 }
 const SOURCE_OK = 'ok'
-/** A Map, not an object: "constructor" is a possible host name, and every object answers to it. */
-const SITE_NAMES: ReadonlyMap<string, string> = new Map([
-  [DIRECT, 'Direct or unknown'],
-  [UNREADABLE, 'Unreadable name'],
-])
+const DIRECT_NAME = 'Direct or unknown'
+/** Shown in place of any sending site that is not a known label: its own name is never printed. */
+const UNNAMED_SITE_NAME = 'A site not on the list'
 const NO_VISITS = 'No visits this week'
-/** Fake sending sites are an old trick for getting a site's owner to visit them. */
-const SITE_CAVEAT =
-  'A site is named as the visiting browser gave it, which anyone can make up. Take care before opening one you do not know.'
+const UNLISTED_SITES = 'Unlisted sites, possibly junk'
+const UNSORTED_VISITS = 'Not sorted by site'
+const UNSORTED_WHY = `Cloudflare lists only its ${REFERRER_LIMIT} busiest sending sites`
+/** Fake sending sites are an old trick for getting a site's owner to look them up. */
+const SITES_RULE =
+  "Only sites on Ear Clef's list of well-known sites are named. All others are counted together and never named."
 const MONO = 'ui-monospace,SFMono-Regular,Menlo,Consolas,monospace'
 
 function header(report: WeeklyReport): string {
@@ -131,24 +135,17 @@ function sections(report: WeeklyReport): string {
 }
 
 interface Ranking {
-  title: string
-  list: RankedList | null
+  list: RankedList
   restName: string
   toRow: (name: string) => Omit<BarRow, 'value'>
-  /** A quiet line under the list, when there is something to say about its names. */
-  caveat?: string
 }
 
-function ranked({ title, list, restName, toRow, caveat }: Ranking): string {
-  if (!list) return panel(title, quiet(NOT_AVAILABLE))
-  // Visits no named row accounts for are still visits: they show on the "other" line.
-  if (list.rows.length === 0 && list.rest === 0) return panel(title, quiet(NO_VISITS))
+/** The bars of a ranked list; "" when it has neither a named row nor a rest. */
+function bars({ list, restName, toRow }: Ranking): string {
+  if (list.rows.length === 0 && list.rest === 0) return ''
   const rows = list.rows.map((row) => ({ ...toRow(row.name), value: row.visits }))
   const rest = list.rest > 0 ? { name: restName, value: list.rest } : null
-  const note = caveat
-    ? `<div style="font-size:11px;line-height:15px;color:${COLOR.muted};margin-top:8px">${escapeHtml(caveat)}</div>`
-    : ''
-  return panel(title, barList({ rows, color: COLOR.visits, rest }) + note)
+  return barList({ rows, color: COLOR.visits, rest })
 }
 
 const countryRow = (name: string): Omit<BarRow, 'value'> => {
@@ -156,7 +153,53 @@ const countryRow = (name: string): Omit<BarRow, 'value'> => {
   return { lead: flag, name: full }
 }
 
-const siteRow = (name: string): Omit<BarRow, 'value'> => ({ name: SITE_NAMES.get(name) ?? name })
+function countries(list: RankedList | null): string {
+  const title = 'Visits by country'
+  if (!list) return panel(title, quiet(NOT_AVAILABLE))
+  // Visits no named row accounts for are still visits: they show on the "other" line.
+  return panel(
+    title,
+    bars({ list, restName: 'Other countries', toRow: countryRow }) || quiet(NO_VISITS),
+  )
+}
+
+/** A known site by its plain name. Anything else is never printed as it came. */
+const siteRow = (name: string): Omit<BarRow, 'value'> => ({
+  name: name === DIRECT ? DIRECT_NAME : (knownSiteName(name) ?? UNNAMED_SITE_NAME),
+})
+
+const counted = (value: number, one: string, many: string): string =>
+  `${figure(value)} ${value === 1 ? one : many}`
+
+/**
+ * The sites that are never named, as a count: flagged when there are
+ * any. When Cloudflare listed some visits under no site, the count is
+ * the least it can be, and says so.
+ */
+function unlistedLine({ unlisted, unsorted }: SiteList): string {
+  const visits = counted(unlisted.visits, 'visit', 'visits')
+  if (unlisted.visits === 0) return countLine(UNLISTED_SITES, visits, false)
+  const least = unsorted > 0 ? 'at least ' : ''
+  const sites = counted(unlisted.sites, 'site', 'sites')
+  return countLine(UNLISTED_SITES, `${least}${visits} from ${least}${sites}`, true)
+}
+
+/** Visits Cloudflare listed under no site: a line only when there are any. */
+const unsortedLine = (unsorted: number): string =>
+  unsorted > 0
+    ? countLine(UNSORTED_VISITS, `${counted(unsorted, 'visit', 'visits')} (${UNSORTED_WHY})`, false)
+    : ''
+
+function sites(list: SiteList | null): string {
+  const title = 'Visits by sending site'
+  if (!list) return panel(title, quiet(NOT_AVAILABLE))
+  const drawn = bars({ list, restName: 'Other known sites', toRow: siteRow })
+  if (!drawn && list.unlisted.visits === 0 && list.unsorted === 0) {
+    return panel(title, quiet(NO_VISITS))
+  }
+  const rule = `<div style="font-size:11px;line-height:15px;color:${COLOR.muted};margin-top:8px">${escapeHtml(SITES_RULE)}</div>`
+  return panel(title, drawn + unlistedLine(list) + unsortedLine(list.unsorted) + rule)
+}
 
 function plainBlock(text: string): string {
   return panel(
@@ -195,19 +238,8 @@ export function renderVisual(report: WeeklyReport, text: string): string {
         { name: 'Plays', color: COLOR.plays, values: days.map((day) => day.plays) },
       ]),
       sections(report),
-      ranked({
-        title: 'Visits by country',
-        list: report.countries,
-        restName: 'Other countries',
-        toRow: countryRow,
-      }),
-      ranked({
-        title: 'Visits by sending site',
-        list: report.referrers,
-        restName: 'Other sites',
-        toRow: siteRow,
-        caveat: SITE_CAVEAT,
-      }),
+      countries(report.countries),
+      sites(report.sites),
       plainBlock(text),
     ].join(''),
   )

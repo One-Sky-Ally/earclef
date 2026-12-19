@@ -21,7 +21,8 @@ export const SITE_HOST = 'earclef.com'
 export const PATH_LIMIT = 1000
 const DAY_LIMIT = 31
 const COUNTRY_LIMIT = 300
-const REFERRER_LIMIT = 500
+/** Sending sites asked for, busiest first: the summary says so when visits fall outside them. */
+export const REFERRER_LIMIT = 500
 
 // Two tries of six seconds, plus the email send's ten, stay well inside
 // the thirty seconds a scheduled function is given.

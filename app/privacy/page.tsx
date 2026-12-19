@@ -28,8 +28,11 @@ export const metadata: Metadata = {
  * own browser — one where the Studio is unlocked — sends no counts and
  * does not load Cloudflare's script (lib/curation/ownerClient.ts
  * isOwnerBrowser, Dec 7 2026): nothing new is kept or sent for anyone,
- * so nothing on this page changed for it. Change the code, check this
- * page.
+ * so nothing on this page changed for it; the summary names a sending
+ * site only when it is a well-known one and counts the rest unnamed
+ * (lib/report/knownSites.ts, Dec 19 2026): less goes into the email
+ * than before, so nothing on this page changed for that either. Change
+ * the code, check this page.
  */
 export default function PrivacyPage() {
   return (

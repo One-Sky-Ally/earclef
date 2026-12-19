@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { renderReport, reportSubject } from './layout'
+import { REPORT_FORMAT, renderReport, reportSubject } from './layout'
 import { REPORT_SECTIONS, buildReport, type WeeklyReport } from './summary'
 import { weekBefore, weekStarting } from './week'
 
@@ -34,7 +34,8 @@ const fullReport = (): WeeklyReport =>
         ],
         referrers: [
           { host: '', visits: 14 },
-          { host: 'example.org', visits: 5 },
+          { host: 'www.google.com', visits: 3 },
+          { host: 'example.org', visits: 2 },
         ],
         estimatedPageViews: 0,
       },
@@ -62,7 +63,7 @@ const fullReport = (): WeeklyReport =>
   })
 
 const EXPECTED = `EAR CLEF WEEKLY SUMMARY
-format: 1
+format: 2
 week: 2026-11-23 to 2026-11-29 (Monday to Sunday, UTC)
 
 SOURCES
@@ -116,14 +117,19 @@ US: 15
 GB: 4
 other_countries: 0
 
-SITES THAT SENT VISITORS (visits, most first, up to 10)
+SITES THAT SENT VISITORS (visits, most first, up to 10, known sites only)
 direct_or_unknown: 14
-example.org: 5
-other_sites: 0
+google: 3
+other_known_sites: 0
+unlisted_sites_visits: 2
+unlisted_sites: 1
+visits_not_sorted_by_site: 0
 
 NOTES
 - A visit is an arrival from another site or by a direct link. It is not a count of unique people.
 - Visits, page views, countries and sending sites come from Cloudflare Web Analytics, with the bots it recognises left out.
+- A sending site is named only when it is on Ear Clef's own list of well-known sites, and then by a plain label, never by its address. All other sites are never named: unlisted_sites is how many of them there were and unlisted_sites_visits how many visits they sent. Some are junk sites that fake visits; some are only small. Their names can be seen in Cloudflare's dashboard.
+- visits_not_sorted_by_site is visits Cloudflare counted in the week and listed under no site: it lists only its 500 busiest sending sites. When it is above 0, the two unlisted figures are the least they can be.
 - Plays, saves and shares come from Ear Clef's own anonymous counter. Browsers that send Global Privacy Control or Do Not Track are not counted, so these are minimums.
 - new_accounts is a count of accounts created in the week and nothing else.
 - The previous week's visits and page views are the figures that week's summary reported; "not available" means no summary was stored for it.
@@ -145,15 +151,16 @@ test('the summary reads exactly like this', () => {
 const fixedShape = (text: string): string[] => {
   const lines = text.split('\n')
   const upTo = lines.indexOf('COUNTRIES (visits, most first, up to 10)')
-  const sitesAt = lines.indexOf('SITES THAT SENT VISITORS (visits, most first, up to 10)')
+  const sitesAt = lines.indexOf('SITES THAT SENT VISITORS (visits, most first, up to 10, known sites only)')
   const notesAt = lines.indexOf('NOTES')
   const label = (line: string) => (line.includes(': ') ? line.slice(0, line.indexOf(': ')) : line)
-  // The two lists hold up to ten names; each always ends with its "other" line.
+  // The two lists hold up to ten names. Countries always end with their "other" line,
+  // sites with theirs, the two counts of unlisted sites and the visits sorted under no site.
   return [
     ...lines.slice(0, upTo + 1).map(label),
     label(lines[sitesAt - 2]),
     ...lines.slice(sitesAt - 1, sitesAt + 1),
-    label(lines[notesAt - 2]),
+    ...lines.slice(notesAt - 5, notesAt - 1).map(label),
     ...lines.slice(notesAt - 1),
   ]
 }
@@ -184,7 +191,7 @@ test('the layout is the same when every source is down', () => {
   )
   assert.ok(
     text.includes(
-      'SITES THAT SENT VISITORS (visits, most first, up to 10)\nnot available\nother_sites: not available\n',
+      'SITES THAT SENT VISITORS (visits, most first, up to 10, known sites only)\nnot available\nother_known_sites: not available\nunlisted_sites_visits: not available\nunlisted_sites: not available\nvisits_not_sorted_by_site: not available\n',
     ),
   )
 })
@@ -205,7 +212,11 @@ test('a week with no visits still shows every line, and "none" for the lists', (
   assert.ok(text.includes('visits: 0\n'))
   assert.ok(text.includes('visits_previous_week: 19\n'))
   assert.ok(text.includes('COUNTRIES (visits, most first, up to 10)\nnone\nother_countries: 0\n'))
-  assert.ok(text.includes('SITES THAT SENT VISITORS (visits, most first, up to 10)\nnone\nother_sites: 0\n'))
+  assert.ok(
+    text.includes(
+      'SITES THAT SENT VISITORS (visits, most first, up to 10, known sites only)\nnone\nother_known_sites: 0\nunlisted_sites_visits: 0\nunlisted_sites: 0\nvisits_not_sorted_by_site: 0\n',
+    ),
+  )
   for (const line of REPORT_SECTIONS) assert.ok(text.includes(`\n${line.key}: 0 / 0 / 0 / 0\n`))
 })
 
@@ -214,4 +225,96 @@ test('nothing that could name a person or a page is in the summary', () => {
   assert.ok(!text.includes('@'))
   assert.ok(!text.includes('/radiohead'))
   assert.ok(!text.includes('/privacy'))
+})
+
+/** Anything a mail program or a security tool could take for a web address. */
+const LOOKS_LIKE_AN_ADDRESS = /[a-z0-9-]+\.[a-z]{2,}|:\/\/|www\./i
+
+test('no address of any site is in the summary, whatever the sending sites were called', () => {
+  const report = buildReport({
+    week: WEEK,
+    tally: WEEK.days.map((day) => ({ day, totals: {} })),
+    previousTally: weekBefore(WEEK).days.map((day) => ({ day, totals: {} })),
+    accountDates: [],
+    previousCloudflare: null,
+    cloudflare: {
+      status: 'ok',
+      data: {
+        days: [{ day: WEEK.days[0], visits: 30, pageViews: 60 }],
+        paths: [{ path: '/', pageViews: 60 }],
+        pathsComplete: true,
+        countries: [
+          { name: 'US', visits: 29 },
+          { name: 'evil.example', visits: 1 },
+        ],
+        referrers: [
+          { host: '', visits: 9 },
+          { host: 'www.google.com', visits: 4 },
+          { host: 'l.instagram.com', visits: 3 },
+          { host: 'com.google.android.gm', visits: 2 },
+          { host: 'last.fm', visits: 2 },
+          { host: 'junk-site.example', visits: 4 },
+          { host: 'www.junk-site.example', visits: 3 },
+          { host: 'http://evil.example/path', visits: 1 },
+          { host: '203.0.113.9', visits: 1 },
+          { host: 'xn--80ak6aa92e.com', visits: 1 },
+        ],
+        estimatedPageViews: 0,
+      },
+    },
+  })
+  const { subject, text } = renderReport(report)
+  for (const written of [subject, text]) {
+    assert.equal(LOOKS_LIKE_AN_ADDRESS.exec(written)?.[0], undefined)
+  }
+  assert.ok(text.includes('\ngoogle: 4\ninstagram: 3\ngmail: 2\nlast_fm: 2\n'), text)
+  assert.ok(
+    text.includes('\nunlisted_sites_visits: 10\nunlisted_sites: 5\nvisits_not_sorted_by_site: 0\n'),
+    text,
+  )
+})
+
+test('the layout that is promised week after week has a number, and this one is 2', () => {
+  // Format 2 (Dec 19, 2026): sending sites by plain label, unlisted sites as two counts.
+  assert.equal(REPORT_FORMAT, 2)
+})
+
+test('a sending site that is not a known label is never printed as it came', () => {
+  // The summary only ever hands over labels; this is the layout's own last check.
+  const report: WeeklyReport = {
+    ...fullReport(),
+    sites: {
+      rows: [
+        { name: 'direct_or_unknown', visits: 4 },
+        { name: 'evil.example', visits: 3 },
+        { name: 'constructor', visits: 2 },
+      ],
+      rest: 0,
+      unlisted: { visits: 0, sites: 0 },
+      unsorted: 0,
+    },
+  }
+  const { text } = renderReport(report)
+  assert.ok(text.includes('\ndirect_or_unknown: 4\nunnamed_site: 3\nunnamed_site: 2\nother_known_sites: 0\n'), text)
+  assert.ok(!text.includes('evil'))
+  assert.ok(!text.includes('constructor'))
+})
+
+test('visits Cloudflare listed under no site have a line of their own', () => {
+  const report: WeeklyReport = {
+    ...fullReport(),
+    sites: {
+      rows: [{ name: 'google', visits: 300 }],
+      rest: 0,
+      unlisted: { visits: 499, sites: 499 },
+      unsorted: 1201,
+    },
+  }
+  const { text } = renderReport(report)
+  assert.ok(
+    text.includes(
+      '\ngoogle: 300\nother_known_sites: 0\nunlisted_sites_visits: 499\nunlisted_sites: 499\nvisits_not_sorted_by_site: 1201\n',
+    ),
+    text,
+  )
 })

@@ -201,11 +201,12 @@ export interface BarRow {
 const ROW = 'padding:5px 0;font-size:13px;line-height:18px'
 
 /**
- * Mail programs turn anything shaped like a web address into a link. A
- * sending site's name is whatever a visiting browser claimed, so a name
- * in a drawn list is kept from becoming something to click: an
+ * Mail programs turn anything shaped like a web address into a link, so
+ * a name in a drawn list is kept from becoming something to click: an
  * invisible break before each dot leaves it reading the same and no
  * longer an address. (Escaped text has no dots of its own to trip on.)
+ * A second line of defence only: no site's address reaches a list at
+ * all (lib/report/knownSites.ts), and a country's name has no dot.
  */
 export const unlinked = (escaped: string): string => escaped.replace(/\./g, '&zwnj;.')
 
@@ -308,6 +309,18 @@ export function measureTable(
     )
   })
   return table(head + rows.join(''))
+}
+
+/**
+ * One count under a list. With `flagged` it wears the warning sign and
+ * the caution box's edge, so it is seen; without, it is a quiet line.
+ */
+export function countLine(about: string, count: string, flagged: boolean): string {
+  const words = `<span style="color:${flagged ? COLOR.text : COLOR.muted}">${escapeHtml(about)}:</span> ${escapeHtml(count)}`
+  if (!flagged) {
+    return `<div style="margin-top:10px;font-size:12px;line-height:17px;color:${COLOR.muted}">${words}</div>`
+  }
+  return `<div style="margin-top:10px;padding:8px 12px;border-left:3px solid ${COLOR.warn};background:${COLOR.tile};border-radius:0 8px 8px 0;font-size:12px;line-height:17px;color:${COLOR.soft}">${sign('⚠', COLOR.warn)} ${words}</div>`
 }
 
 /** A caution above the figures: a warning sign, what it is about, and why. */

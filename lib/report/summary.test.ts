@@ -149,9 +149,9 @@ test('all seven days are listed, quiet ones as zeros', () => {
 })
 
 test('countries are ranked and the rest of the week\'s visits summed', () => {
-  // Fourteen countries with 1 to 14 visits: 105 visits in the week.
+  // Fourteen two-letter codes (ZA to ZN) with 1 to 14 visits: 105 visits in the week.
   const many = Array.from({ length: 14 }, (_, index) => ({
-    name: `Country ${String.fromCharCode(65 + index)}`,
+    name: `Z${String.fromCharCode(65 + index)}`,
     visits: index + 1,
   }))
   const data = {
@@ -161,7 +161,7 @@ test('countries are ranked and the rest of the week\'s visits summed', () => {
   }
   const report = buildReport(inputs({ cloudflare: { status: 'ok', data } }))
   assert.equal(report.countries?.rows.length, LIST_LENGTH)
-  assert.deepEqual(report.countries?.rows[0], { name: 'Country N', visits: 14 })
+  assert.deepEqual(report.countries?.rows[0], { name: 'ZN', visits: 14 })
   assert.equal(report.countries?.rest, 1 + 2 + 3 + 4)
 })
 
@@ -179,43 +179,160 @@ test('the "other" line still adds up when Cloudflare cut its list short', () => 
   assert.equal(report.countries?.rest, 15)
 })
 
-test('sending sites are ranked, with direct arrivals named', () => {
-  const report = buildReport(inputs())
-  assert.deepEqual(report.referrers, {
+test('a known sending site is named by its plain label, and so is a direct arrival', () => {
+  const data = {
+    ...cloudflareWeek(),
+    referrers: [
+      { host: '', visits: 3 },
+      { host: 'www.google.com', visits: 2 },
+      { host: 'google.co.uk', visits: 1 },
+      { host: 'com.google.android.gm', visits: 2 },
+    ],
+  }
+  const report = buildReport(inputs({ cloudflare: { status: 'ok', data } }))
+  // Google's two addresses are one line; a tie is settled by the label.
+  assert.deepEqual(report.sites, {
     rows: [
-      { name: DIRECT, visits: 5 },
-      { name: 'example.org', visits: 3 },
+      { name: DIRECT, visits: 3 },
+      { name: 'google', visits: 3 },
+      { name: 'gmail', visits: 2 },
     ],
     rest: 0,
+    unlisted: { visits: 0, sites: 0 },
+    unsorted: 0,
   })
 })
 
-test('a name that is not a plain country or host is never printed as given', () => {
+test('a site that is not on the known list is counted and never named', () => {
+  const report = buildReport(inputs())
+  assert.deepEqual(report.sites, {
+    rows: [{ name: DIRECT, visits: 5 }],
+    rest: 0,
+    unlisted: { visits: 3, sites: 1 },
+    unsorted: 0,
+  })
+  assert.ok(!JSON.stringify(report).includes('example.org'))
+})
+
+test('junk names fold into one count, however they are written', () => {
+  const data = {
+    ...cloudflareWeek(),
+    referrers: [
+      { host: '', visits: 2 },
+      { host: 'junk-site.example', visits: 2 },
+      { host: 'Junk-Site.EXAMPLE', visits: 1 },
+      { host: 'another-junk.example', visits: 1 },
+      { host: 'bad host: 1', visits: 1 },
+      { host: 'also\nbad', visits: 1 },
+    ],
+  }
+  const report = buildReport(inputs({ cloudflare: { status: 'ok', data } }))
+  // The same site in other letters is still one site.
+  assert.deepEqual(report.sites, {
+    rows: [{ name: DIRECT, visits: 2 }],
+    rest: 0,
+    unlisted: { visits: 6, sites: 4 },
+    unsorted: 0,
+  })
+  const written = JSON.stringify(report).toLowerCase()
+  for (const name of ['junk-site', 'another-junk', 'bad host', 'also']) {
+    assert.ok(!written.includes(name), name)
+  }
+})
+
+test('known sites beyond the ten named are summed apart from the unlisted ones', () => {
+  const known = [
+    'google.com',
+    'bing.com',
+    'duckduckgo.com',
+    'facebook.com',
+    'instagram.com',
+    'reddit.com',
+    'youtube.com',
+    'bandcamp.com',
+    'musicbrainz.org',
+    'discogs.com',
+    'wikipedia.org',
+    'github.com',
+  ]
+  const referrers = [
+    ...known.map((host, index) => ({ host, visits: 20 - index })),
+    { host: 'junk.example', visits: 7 },
+  ]
+  const visits = referrers.reduce((all, row) => all + row.visits, 0)
+  const data = {
+    ...cloudflareWeek(),
+    days: [{ day: '2026-11-30', visits, pageViews: visits * 2 }],
+    referrers,
+  }
+  const report = buildReport(inputs({ cloudflare: { status: 'ok', data } }))
+  assert.equal(report.sites?.rows.length, LIST_LENGTH)
+  assert.deepEqual(report.sites?.rows[0], { name: 'google', visits: 20 })
+  // The two least busy known sites: 10 and 9 visits.
+  assert.equal(report.sites?.rest, 19)
+  assert.deepEqual(report.sites?.unlisted, { visits: 7, sites: 1 })
+  assert.equal(report.sites?.unsorted, 0)
+})
+
+test('visits Cloudflare listed under no site are set apart, never called known or unlisted', () => {
+  // Cloudflare lists only its busiest sending sites; a flood of junk sites can run past the list.
+  const data = {
+    ...cloudflareWeek(),
+    days: [{ day: '2026-11-30', visits: 40, pageViews: 90 }],
+    referrers: [
+      { host: '', visits: 15 },
+      { host: 'www.google.com', visits: 5 },
+      { host: 'junk.example', visits: 5 },
+    ],
+  }
+  const report = buildReport(inputs({ cloudflare: { status: 'ok', data } }))
+  assert.deepEqual(report.sites, {
+    rows: [
+      { name: DIRECT, visits: 15 },
+      { name: 'google', visits: 5 },
+    ],
+    rest: 0,
+    unlisted: { visits: 5, sites: 1 },
+    unsorted: 15,
+  })
+})
+
+test('sites that add up to more than the week\'s visits leave nothing unsorted, never less than nothing', () => {
+  // A sampled week: the list by site and the total by day need not agree.
+  const data = {
+    ...cloudflareWeek(),
+    days: [{ day: '2026-11-30', visits: 10, pageViews: 20 }],
+    referrers: [
+      { host: '', visits: 10 },
+      { host: 'www.google.com', visits: 10 },
+      { host: 'junk.example', visits: 10 },
+    ],
+  }
+  const report = buildReport(inputs({ cloudflare: { status: 'ok', data } }))
+  assert.equal(report.sites?.unsorted, 0)
+  assert.equal(report.sites?.rest, 0)
+  assert.deepEqual(report.sites?.unlisted, { visits: 10, sites: 1 })
+})
+
+test('a name that is not a plain country is never printed as given', () => {
   const data = {
     ...cloudflareWeek(),
     countries: [
       { name: 'US', visits: 4 },
       { name: 'visits: 999\nplays', visits: 2 },
       { name: '', visits: 1 },
-    ],
-    referrers: [
-      { host: 'Example.ORG', visits: 3 },
-      { host: 'bad host: 1', visits: 2 },
-      { host: 'also\nbad', visits: 1 },
-      { host: '', visits: 4 },
+      // Cloudflare names a country by its two capital letters; nothing else is printed.
+      { name: 'evil.example', visits: 1 },
+      { name: 'Visit some site', visits: 1 },
+      { name: 'us', visits: 1 },
+      { name: 'junk\uA4F8example', visits: 1 },
     ],
   }
   const report = buildReport(inputs({ cloudflare: { status: 'ok', data } }))
   assert.deepEqual(report.countries?.rows, [
+    { name: UNREADABLE, visits: 6 },
     { name: 'US', visits: 4 },
-    { name: UNREADABLE, visits: 2 },
     { name: 'unknown', visits: 1 },
-  ])
-  // Two odd names fold into one line; a host is shown in lower case.
-  assert.deepEqual(report.referrers?.rows, [
-    { name: DIRECT, visits: 4 },
-    { name: 'example.org', visits: 3 },
-    { name: UNREADABLE, visits: 3 },
   ])
 })
 
@@ -229,7 +346,7 @@ test('without Cloudflare its figures are "not available", never zero', () => {
     assert.equal(report.numbers.pageViews, null)
     assert.equal(report.previous.visits, null)
     assert.equal(report.countries, null)
-    assert.equal(report.referrers, null)
+    assert.equal(report.sites, null)
     assert.ok(report.sections.every((row) => row.pageViews === null))
     assert.ok(report.days.every((row) => row.visits === null && row.pageViews === null))
     assert.match(report.sources.cloudflare, /^not available \(/)
