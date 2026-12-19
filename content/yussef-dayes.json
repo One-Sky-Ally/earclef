@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "slug": "yussef-dayes",
+  "tier": "on-the-radar",
+  "meta": {
+    "title": "Yussef Dayes — Ear Clef",
+    "description": "South London drummer, producer and composer — from Yussef Kamaal's Black Focus to Black Classical Music, the 2024 Ivor Novello Best Album, and live films from Malibu to Cape Town.",
+    "ogImage": "",
+    "canonicalUrl": "https://earclef.com/yussef-dayes"
+  },
+  "integrations": {
+    "spotify": {
+      "artistId": "2rspptKP0lPBdlJJAJHqht"
+    },
+    "youtube": {
+      "channelId": "UCKg5V9CoMPXC3NYtmDAUmrg"
+    },
+    "setlistfm": {
+      "mbid": "fdbffd97-c991-433c-9137-cafee3ded97a"
+    },
+    "itunes": {
+      "artistId": "1147722309"
+    },
+    "deezer": {
+      "artistIds": [
+        "10918548"
+      ]
+    }
+  },
+  "hero": {
+    "name": "Yussef Dayes",
+    "identity": "South London drummer, producer and composer — from Yussef Kamaal's Black Focus to Black Classical Music, the 2024 Ivor Novello Best Album.",
+    "tagline": "Hear here!",
+    "location": "London, England, UK",
+    "image": {
+      "src": "/images/hero-placeholder.svg",
+      "alt": "Placeholder artwork"
+    },
+    "socials": [
+      {
+        "platform": "website",
+        "url": "https://yussefdayes.com/"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/yussefdayes/"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/channel/UCKg5V9CoMPXC3NYtmDAUmrg"
+      }
+    ]
+  },
+  "listen": {
+    "enabled": true,
+    "platforms": [
+      {
+        "platform": "appleMusic",
+        "url": "https://music.apple.com/us/artist/yussef-dayes/1147722309"
+      },
+      {
+        "platform": "bandcamp",
+        "url": "https://yussefdayes.bandcamp.com/"
+      }
+    ],
+    "featuredAlbums": [
+      {
+        "title": "Black Classical Music",
+        "year": "2023",
+        "mbReleaseGroupId": "77dfcfc2-44b7-4265-9334-ddd6efc0d47f"
+      },
+      {
+        "title": "What Kinda Music",
+        "year": "2020",
+        "mbReleaseGroupId": "c39de90c-8da6-4b13-8374-c08791194b2a"
+      },
+      {
+        "title": "Live From Mt. Fuji",
+        "year": "2026",
+        "mbReleaseGroupId": "4c133e5f-fffb-4211-9c1b-90d0de07ef74"
+      }
+    ]
+  },
+  "watch": {
+    "enabled": true,
+    "videos": [
+      {
+        "youtubeId": "h0Ik2z7uq-E",
+        "title": "The Light feat. Bahia Dayes (Official Video)"
+      },
+      {
+        "youtubeId": "YASaUI9bhQY",
+        "title": "Rust feat. Tom Misch (Official Video)"
+      },
+      {
+        "youtubeId": "TAr-Rz5Jmkw",
+        "title": "Pon Di Plaza, with Chronixx"
+      },
+      {
+        "youtubeId": "BnEgnrUCXPY",
+        "title": "The Yussef Dayes Experience — Live From Malibu"
+      },
+      {
+        "youtubeId": "ApP8nC3aQPQ",
+        "title": "Yussef Dayes Live in Ethiopia: Back to the Origins"
+      }
+    ]
+  },
+  "story": {
+    "enabled": true,
+    "heading": "The Story",
+    "paragraphs": [
+      "Yussef Dayes grew up in south London, the youngest of four brothers. He started on drums at four — his father gave him his first kit after noticing him banging on pots and pans — and by 15 he was skipping school to play gigs with his older brothers Ahmad and Kareem in the Afrojazz band United Vibrations. The brothers hosted jam nights at Passing Clouds in Dalston, backed Aloe Blacc on tour and played on Later... with Jools Holland while Dayes was still a teenager.",
+      "Jam sessions at the Ritzy in Brixton introduced him to the keyboardist Kamaal Williams. As Yussef Kamaal they played a set at Gilles Peterson's Worldwide Awards in 2016 that led to a deal with Peterson's label, Brownswood Recordings, and their album Black Focus came out that November. In May 2017 the pair announced that the original line-up would no longer perform together.",
+      "In 2018 Dayes started his own label, Cashmere Thoughts Recordings. What Kinda Music, his 2020 album with Tom Misch, came out on Beyond the Groove and Blue Note, and in 2022 he made Live at Joshua Tree with Soulection. Alongside his own records he has produced for Kali Uchis and Kehlani, remixed Pa Salieu's Frontline and worked on Wizkid's Made in Lagos.",
+      "Black Classical Music, released in September 2023 with Brownswood and Cashmere Thoughts, was his debut solo studio album, with guests including Chronixx and Tom Misch, and in 2024 it won Best Album at the Ivor Novello Awards. His live band, the Yussef Dayes Experience, has since released concert albums and films recorded in Malibu, at Mt. Fuji and in Cape Town, and in November 2026 he appeared on GTA VI: The Album alongside Stanley Clarke and Robert Glasper on Overtown Lights."
+    ]
+  },
+  "shows": {
+    "enabled": true,
+    "upcomingNote": "No upcoming shows are listed right now. Yussef Dayes announces dates on yussefdayes.com.",
+    "upcoming": [],
+    "past": [
+      {
+        "date": "2026-10-22",
+        "venue": "Cork Opera House (Guinness Cork Jazz Festival)",
+        "city": "Cork, Ireland"
+      }
+    ]
+  },
+  "merch": {
+    "enabled": true,
+    "items": [
+      {
+        "name": "Live From Cape Town — Standard Black LP",
+        "description": "The Yussef Dayes Experience's Cape Town concert on 140g black vinyl, from his label Cashmere Thoughts; the first 1,000 copies are numbered.",
+        "image": {
+          "src": "https://cdn.shopify.com/s/files/1/0938/4335/7963/files/WhatsApp_Image_2026-10-20_at_16.52.46_1.jpg?v=1792581370",
+          "alt": "Live From Cape Town — Standard Black LP"
+        },
+        "url": "https://store.cashmerethoughts.com/products/the-yussef-dayes-experience-live-from-cape-town-black-lp"
+      },
+      {
+        "name": "Live From Cape Town — Limited Deluxe Edition",
+        "description": "A 180g edition with gold-foil jacket and obi strip, limited to 1,000 copies worldwide, from Cashmere Thoughts.",
+        "image": {
+          "src": "https://cdn.shopify.com/s/files/1/0938/4335/7963/files/mock_capetown_front_obi.png?v=1793199814",
+          "alt": "Live From Cape Town — Limited Deluxe Edition"
+        },
+        "url": "https://store.cashmerethoughts.com/products/the-yussef-dayes-experience-live-from-cape-town-standard-limited-deluxe-edition"
+      }
+    ]
+  },
+  "press": {
+    "enabled": true,
+    "items": [
+      {
+        "title": "Chasing the rhythm with Yussef Dayes",
+        "outlet": "Crack Magazine",
+        "url": "https://crackmagazine.net/article/profiles/chasing-the-rhythm-with-yussef-dayes/"
+      },
+      {
+        "title": "Yussef Dayes – Black Classical Music",
+        "outlet": "Clash",
+        "url": "https://www.clashmusic.com/reviews/yussef-dayes-black-classical-music/"
+      },
+      {
+        "title": "Tom Misch / Yussef Dayes: What Kinda Music",
+        "outlet": "Pitchfork",
+        "url": "https://pitchfork.com/reviews/albums/tom-misch-yussef-dayes-what-kinda-music/"
+      },
+      {
+        "title": "Yussef Dayes review: Drummer delights at Opera House for first night of Cork Jazz Festival",
+        "outlet": "Irish Examiner",
+        "url": "https://www.irishexaminer.com/lifestyle/artsandculture/arid-41928071.html"
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Behind the kit since he was four",
+    "attribution": "A One Sky Ally project"
+  }
+}

@@ -11170,6 +11170,152 @@
       "status": "published",
       "model": "claude-sonnet-5",
       "at": "2026-08-15T00:30:00Z"
+    },
+    {
+      "id": "yussef-dayes-74153d5f",
+      "slug": "yussef-dayes",
+      "artistName": "Yussef Dayes",
+      "type": "era",
+      "hook": "Yussef Dayes started drumming at four and was gigging with his brothers' band by 15",
+      "story": "Yussef Dayes started on drums at four — his father gave him his first kit after noticing him banging on pots and pans. By 15 he was skipping school to play gigs with his older brothers Ahmad and Kareem in the Afrojazz band United Vibrations. The brothers hosted jam nights at Passing Clouds in Dalston, backed Aloe Blacc on tour and played on Later... with Jools Holland.",
+      "media": [
+        {
+          "label": "United Vibrations — Galaxies Not Ghettos",
+          "url": "https://music.apple.com/us/search?term=United%20Vibrations%20Galaxies%20Not%20Ghettos"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Chasing the rhythm with Yussef Dayes",
+          "publisher": "Crack Magazine",
+          "url": "https://crackmagazine.net/article/profiles/chasing-the-rhythm-with-yussef-dayes/"
+        },
+        {
+          "title": "Yussef Dayes",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yussef_Dayes"
+        }
+      ],
+      "status": "published",
+      "model": "claude-opus-5-5 (in-session)",
+      "at": "2026-12-19T07:27:10.023Z"
+    },
+    {
+      "id": "yussef-dayes-352f88e1",
+      "slug": "yussef-dayes",
+      "artistName": "Yussef Dayes",
+      "type": "collab",
+      "hook": "Yussef Kamaal's Black Focus began with jam sessions at Brixton's Ritzy",
+      "story": "Yussef Dayes first met the keyboardist Kamaal Williams through jam sessions at the Ritzy in Brixton. Playing as Yussef Kamaal, the pair performed at Gilles Peterson's Worldwide Awards in 2016, which led to a deal with Peterson's label Brownswood Recordings, and Black Focus came out on 4 November 2016. In May 2017 they announced that the original line-up would no longer perform together.",
+      "media": [
+        {
+          "label": "Yussef Kamaal — Black Focus",
+          "url": "https://music.apple.com/us/search?term=Yussef%20Kamaal%20Black%20Focus"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Chasing the rhythm with Yussef Dayes",
+          "publisher": "Crack Magazine",
+          "url": "https://crackmagazine.net/article/profiles/chasing-the-rhythm-with-yussef-dayes/"
+        },
+        {
+          "title": "Yussef Dayes",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yussef_Dayes"
+        },
+        {
+          "title": "Black Focus — Yussef Kamaal",
+          "publisher": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/d3a2d680-b1b0-49b4-84b2-7f9cdfbce9f1"
+        },
+        {
+          "title": "Yussef Kamaal",
+          "publisher": "MusicBrainz",
+          "url": "https://musicbrainz.org/artist/72fd7688-8394-43b6-8f41-278657648a45"
+        }
+      ],
+      "status": "published",
+      "model": "claude-opus-5-5 (in-session)",
+      "at": "2026-12-19T07:27:10.023Z"
+    },
+    {
+      "id": "yussef-dayes-c735b159",
+      "slug": "yussef-dayes",
+      "artistName": "Yussef Dayes",
+      "type": "era",
+      "hook": "Yussef Dayes' debut solo studio album won Best Album at the 2024 Ivor Novello Awards",
+      "story": "Black Classical Music came out on 8 September 2023, released with Brownswood Recordings and Dayes' own label Cashmere Thoughts; his official biography calls it his debut solo studio album. Its guests include Chronixx on Pon di Plaza and Tom Misch on Rust. In May 2024 it won Best Album at the Ivor Novello Awards.",
+      "media": [
+        {
+          "label": "Yussef Dayes & Chronixx — Pon Di Plaza",
+          "url": "https://www.youtube.com/watch?v=TAr-Rz5Jmkw"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Biography",
+          "publisher": "Yussef Dayes (official site)",
+          "url": "https://yussefdayes.com/biography/"
+        },
+        {
+          "title": "Black Classical Music",
+          "publisher": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/77dfcfc2-44b7-4265-9334-ddd6efc0d47f"
+        },
+        {
+          "title": "Yussef Dayes – Black Classical Music",
+          "publisher": "Clash",
+          "url": "https://www.clashmusic.com/reviews/yussef-dayes-black-classical-music/"
+        },
+        {
+          "title": "RAYE, Yussef Dayes, Skepta and more win at 2024 Ivor Novello Awards",
+          "publisher": "NME",
+          "url": "https://www.nme.com/news/music/raye-yussef-dayes-and-skepta-and-more-win-at-2024-ivor-novello-awards-3759013"
+        },
+        {
+          "title": "Yussef Dayes",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yussef_Dayes"
+        }
+      ],
+      "status": "published",
+      "model": "claude-opus-5-5 (in-session)",
+      "at": "2026-12-19T07:27:10.023Z"
+    },
+    {
+      "id": "yussef-dayes-4704fe74",
+      "slug": "yussef-dayes",
+      "artistName": "Yussef Dayes",
+      "type": "news",
+      "hook": "Yussef Dayes plays on Overtown Lights, from GTA VI: The Album",
+      "story": "Overtown Lights, credited to Stanley Clarke, Yussef Dayes and Robert Glasper, came out in November 2026 as part of GTA VI: The Album. Earlier that month Dayes released a concert film, Yussef Dayes Live in Ethiopia: Back to the Origins, on his own YouTube channel.",
+      "media": [
+        {
+          "label": "Yussef Dayes Live In Ethiopia: Back To The Origins",
+          "url": "https://www.youtube.com/watch?v=ApP8nC3aQPQ"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Yussef Dayes (official site)",
+          "publisher": "Yussef Dayes",
+          "url": "https://yussefdayes.com/"
+        },
+        {
+          "title": "Yussef Dayes on Apple Music (catalogue lookup)",
+          "publisher": "Apple",
+          "url": "https://itunes.apple.com/lookup?id=1147722309&entity=album"
+        },
+        {
+          "title": "Yussef Dayes Live In Ethiopia: Back To The Origins",
+          "publisher": "YouTube (Yussef Dayes)",
+          "url": "https://www.youtube.com/watch?v=ApP8nC3aQPQ"
+        }
+      ],
+      "status": "published",
+      "model": "claude-opus-5-5 (in-session)",
+      "at": "2026-12-19T07:27:10.023Z"
     }
   ]
 }

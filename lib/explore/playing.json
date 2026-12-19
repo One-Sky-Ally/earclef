@@ -2710,6 +2710,113 @@
       ],
       "model": "claude-opus-5-5 (in-session, research agent + session re-count)",
       "at": "2026-12-08"
+    },
+    {
+      "country": "AT",
+      "from": 1968,
+      "to": 1979,
+      "era": "The monthly hit parade and the first dialect hits",
+      "kind": "charted",
+      "basis": "Positions and runs come from austriancharts.at's archive of the official Austrian singles chart (read from Web Archive copies, as the live site refuses automated reads), cross-read edition by edition against German Wikipedia's yearly No. 1 lists; in these years the chart came out once a month, so every count here is of monthly charts, not weeks. The Ö3 figures for “Da Hofa” and “A Glock'n” come from the same site's archive of the station's weekly postcard hit parade, a separate chart.",
+      "story": "Austria's official singles chart first appeared on 15 May 1964, and through these years it came out once a month, dated the 15th: a Top 20, then a Top 25 from 1977, with an album chart added in March 1970. There were pauses — no chart from June to October 1971, and none from February to December 1972. Alongside it the national pop station Ö3, on air since 1 October 1967, ran a weekly hit parade voted by postcard, the Disc Parade, called Die Großen 10 from 1972. Songs in Austrian dialect were starting to break through: [[Marianne Mendt]]'s “A Glock'n, die 24 Stunden läut'” reached 12 on the official chart in October 1970, and [[Wolfgang Ambros]]' “Da Hofa” never made the official chart at all, yet topped Ö3's postcard hit parade for four weeks at the turn of 1971–72. In 1975 Austrian songs took the top: Ambros' “Zwickt's mi” was No. 1 in May and June, with [[Udo Jürgens]]' “Griechischer Wein” second behind it in June, and [[Georg Danzer]]'s “Jö schau”, written in Viennese dialect, was No. 1 that December. [[Boney M.]] spent 14 months at No. 1 between 1976 and 1979, more than any other act, and two of their six No. 1s, “Daddy Cool” and “Rivers of Babylon”, held the top spot for four monthly charts each, the longest runs of these years.",
+      "items": [
+        {
+          "artist": "Peter Alexander",
+          "work": "Delilah",
+          "note": "No. 1 on the June 1968 chart — a German cover of Tom Jones' song, whose English original stood at 3 the same month"
+        },
+        {
+          "artist": "The Beatles",
+          "work": "Hey Jude",
+          "note": "No. 1 on the November 1968 chart, one of six Beatles No. 1s in 1968–1970"
+        },
+        {
+          "artist": "The Archies",
+          "work": "Sugar, Sugar",
+          "note": "No. 1 for three monthly charts, December 1969 to February 1970"
+        },
+        {
+          "artist": "Marianne Mendt",
+          "work": "A Glock'n, die 24 Stunden läut'",
+          "note": "No. 12 on the October 1970 chart, its only month there; on Ö3's weekly postcard hit parade it climbed to 4 that September"
+        },
+        {
+          "artist": "The Les Humphries Singers",
+          "work": "Mexico",
+          "note": "Entered at No. 1 on 15 January 1973, the first chart after an eleven-month pause, and held it for two months"
+        },
+        {
+          "artist": "Terry Jacks",
+          "work": "Seasons in the Sun",
+          "note": "Entered at No. 1 in April 1974 and held it for three monthly charts"
+        },
+        {
+          "artist": "Waterloo & Robinson",
+          "work": "Hollywood",
+          "note": "No. 1 on the November 1974 chart for the Austrian duo, who topped it again in May 1976 with “My Little World”"
+        },
+        {
+          "artist": "Wolfgang Ambros",
+          "work": "Zwickt's mi",
+          "note": "No. 1 on the May and June 1975 charts, seven months on the chart in all"
+        },
+        {
+          "artist": "Udo Jürgens",
+          "work": "Griechischer Wein",
+          "note": "Peaked at 2 and held it June to August 1975, kept off the top by “Zwickt's mi”, “Shame, Shame, Shame” and “Paloma Blanca”; 13 monthly charts from March 1975"
+        },
+        {
+          "artist": "Georg Danzer",
+          "work": "Jö schau",
+          "note": "No. 1 on the December 1975 and January 1976 charts"
+        },
+        {
+          "artist": "Boney M.",
+          "work": "Daddy Cool",
+          "note": "No. 1 for four monthly charts, November 1976 to February 1977 — the first of the group's six Austrian No. 1s by 1979"
+        },
+        {
+          "artist": "Boney M.",
+          "work": "Rivers of Babylon",
+          "note": "Entered at No. 1 in May 1978 and held it through August, tying “Daddy Cool” for the longest run of 1968–1979"
+        }
+      ],
+      "sources": [
+        {
+          "label": "austriancharts.at — No. 1 singles of the 1970s (Web Archive copy)",
+          "url": "https://web.archive.org/web/20260130183533/https://austriancharts.at/no1_single70.asp"
+        },
+        {
+          "label": "austriancharts.at — No. 1 singles of the 1960s (Web Archive copy)",
+          "url": "https://web.archive.org/web/20260309133328/https://austriancharts.at/no1_single60.asp"
+        },
+        {
+          "label": "Liste der Nummer-eins-Hits in Österreich (1975) — Wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_%C3%96sterreich_(1975)"
+        },
+        {
+          "label": "austriancharts.at — Udo Jürgens, “Griechischer Wein” (Web Archive copy)",
+          "url": "https://web.archive.org/web/20250831140519/https://austriancharts.at/showitem.asp?interpret=Udo+J%FCrgens&titel=Griechischer+Wein&cat=s"
+        },
+        {
+          "label": "austriancharts.at — Ö3 hit parade 1971 (Web Archive copy)",
+          "url": "https://web.archive.org/web/20260227150755/http://austriancharts.at/oe3_1971.asp"
+        },
+        {
+          "label": "austriancharts.at — the history of the Ö3 hit parade (Web Archive copy)",
+          "url": "https://web.archive.org/web/20260113063807/https://austriancharts.at/oe3.asp"
+        },
+        {
+          "label": "Die jazzige Mutter des Austropop: Marianne Mendt wird 80 — Der Standard",
+          "url": "https://www.derstandard.at/story/3000000288342/die-jazzige-mutter-des-austropop-marianne-mendt-wird-80"
+        },
+        {
+          "label": "Jö schau — Wikipedia",
+          "url": "https://de.wikipedia.org/wiki/J%C3%B6_schau"
+        }
+      ],
+      "model": "claude-opus-5-5 (in-session, research agent + session re-count)",
+      "at": "2026-12-19"
     }
   ]
 }
