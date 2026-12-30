@@ -31,6 +31,8 @@ export type ExplorePanel =
   | { kind: 'artist'; artist: SelectedArtist; year: number }
   | { kind: 'country'; country: SelectedCountry; year: number; lens: GenreLens | null }
   | { kind: 'journey'; culture: Culture }
+  /** Surprise me is choosing: nothing earlier may show meanwhile. */
+  | { kind: 'finding' }
   | { kind: 'empty' }
 
 export function panelKey(panel: ExplorePanel): string {
@@ -41,6 +43,8 @@ export function panelKey(panel: ExplorePanel): string {
       return `${panel.country.code}:${panel.year}:${panel.lens ?? ''}`
     case 'journey':
       return `j:${panel.culture.id}`
+    case 'finding':
+      return 'finding'
     default:
       return 'empty'
   }

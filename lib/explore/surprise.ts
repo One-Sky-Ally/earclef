@@ -19,6 +19,11 @@ import { SUBDIVIDED_REGIONS } from './states'
  *   20%  states — state uniform, year weighted by artist emergence
  *   10%  sparse wildcard — obscure-but-real combos (3–24 releases)
  *
+ * It lands where a song is likely ready at once (public/data/
+ * quick-start.json, built by scripts/build-quick-start.mjs; owner, Dec 30
+ * 2026: "something to start playing within 5 seconds tops"). Every other
+ * place stays a click away on the globe. Without that file, any place goes.
+ *
  * A branch that can't produce a fresh pick falls through to the next
  * roll; repeats are avoided per session via the caller's seen-set.
  */
@@ -35,15 +40,17 @@ export interface SurpriseTarget {
   year: number
 }
 
-interface SurpriseData {
+export interface SurpriseData {
   countryCounts: CountryYearCounts
   stateCounts: CountryYearCounts
   countryNames: Map<string, string>
+  /** `code:decade` where a song is likely ready; null = unknown. */
+  quickStarts: Set<string> | null
 }
 
 const SUBSTANTIAL_RELEASES = 25
 const SPARSE_MIN = 3
-const MAX_TRIES = 25
+const MAX_TRIES = 80
 
 /**
  * Everything the picker needs, loaded once on first tap. Every URL here
@@ -55,7 +62,7 @@ let dataPromise: Promise<SurpriseData> | null = null
 export function loadSurpriseData(): Promise<SurpriseData> {
   if (dataPromise) return dataPromise
   dataPromise = (async () => {
-    const [countryCounts, stateCounts, nationCounts, countryNames] =
+    const [countryCounts, stateCounts, nationCounts, countryNames, quickStarts] =
       await Promise.all([
         loadCounts([]).then((result) => result.counts),
         loadStateCounts(),
@@ -71,12 +78,25 @@ export function loadSurpriseData(): Promise<SurpriseData> {
             return names
           })
           .catch(() => new Map<string, string>()),
+        fetch('/data/quick-start.json')
+          .then((res) => (res.ok ? res.json() : null))
+          .then((places: Record<string, number[]> | null) =>
+            places
+              ? new Set(
+                  Object.entries(places).flatMap(([code, decades]) =>
+                    decades.map((decade) => `${code}:${decade}`),
+                  ),
+                )
+              : null,
+          )
+          .catch(() => null),
       ])
     // One region map — US state and UK nation codes never collide.
     return {
       countryCounts,
       stateCounts: { ...stateCounts, ...nationCounts },
       countryNames,
+      quickStarts,
     }
   })()
   dataPromise.catch(() => {
@@ -174,8 +194,10 @@ export function pickSurprise(
   eras: SurpriseEra[],
   seen: Set<string>,
 ): SurpriseTarget | null {
-  const { countryCounts, stateCounts, countryNames } = data
+  const { countryCounts, stateCounts, countryNames, quickStarts } = data
+  /** A repeat that would play at once; else a place that might not. */
   let fallback: SurpriseTarget | null = null
+  let slower: SurpriseTarget | null = null
 
   for (let attempt = 0; attempt < MAX_TRIES; attempt++) {
     const roll = Math.random()
@@ -188,9 +210,14 @@ export function pickSurprise(
             ? statePick(stateCounts)
             : sparsePick(countryCounts, countryNames)
     if (!target) continue
+    const decade = Math.floor(target.year / 10) * 10
+    if (quickStarts && !quickStarts.has(`${target.code}:${decade}`)) {
+      slower ??= target
+      continue
+    }
     if (!seen.has(`${target.code}:${target.year}`)) return target
     fallback = target
   }
   // Session so long every draw repeats? A repeat beats a dead button.
-  return fallback
+  return fallback ?? slower
 }

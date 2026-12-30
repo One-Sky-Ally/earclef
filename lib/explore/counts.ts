@@ -1,4 +1,4 @@
-import { generateMockCounts } from '@/lib/explore/mockCounts'
+import { generateMockCounts } from './mockCounts'
 
 export interface CountryYearCounts {
   [iso2: string]: Record<string, number>
