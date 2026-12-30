@@ -40,6 +40,7 @@ import {
   youtubeRel,
   ytJson,
   type Upload,
+  type VideoFacts,
 } from '../channelSongs'
 import { annotationOf, isNonSongUpload, isSelfTitled, namesTheSelfTitledRecord, nonMusicVerdict } from '../contentGates'
 import { discogsVideosFor, type DiscogsVideoRow } from '../discogsVideos'
@@ -78,7 +79,7 @@ export interface ResolveResult {
 
 type WorkKind = NonNullable<QueueTrack['how']>['work']
 
-interface Candidate {
+export interface Candidate {
   videoId: string
   title: string
   source: QueueTrack['source']
@@ -90,7 +91,7 @@ interface Candidate {
 }
 
 /** What a verified candidate is checked against: the artist's names. */
-interface Identity {
+export interface Identity {
   name: string
   aliases: ArtistAlias[]
   /** Release-group title keys — tells a release title from a song title. */
@@ -224,9 +225,21 @@ interface Verified {
 
 /** The check every candidate passes, in one batched videos.list. */
 async function verify(candidates: Candidate[], identity: Identity, apiKey: string): Promise<Verified> {
-  const { name, aliases } = identity
   if (candidates.length === 0) return { tracks: [], channels: [] }
-  const { playable, meta } = await playableSetAll(candidates.map((candidate) => candidate.videoId), apiKey)
+  return accept(candidates, identity, await playableSetAll(candidates.map((candidate) => candidate.videoId), apiKey))
+}
+
+/**
+ * The check itself, on facts already read — so the quick start
+ * (quickStart.ts) can read many artists' videos in one call and still
+ * hold each to exactly this bar.
+ */
+export function accept(
+  candidates: Candidate[],
+  identity: Identity,
+  { playable, meta }: { playable: Set<string>; meta: Map<string, VideoFacts> },
+): Verified {
+  const { name, aliases } = identity
   const works = new Set<string>()
   const videos = new Set<string>()
   const tracks: QueueTrack[] = []

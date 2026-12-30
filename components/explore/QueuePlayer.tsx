@@ -57,6 +57,19 @@ const QUEUE_FETCH_TIMEOUT_MS = 20_000
 /** No first track by this deadline → give up LOUDLY, never an eternal
  * spinner (Aug 29 fix: 40 sequential cache-miss resolves ran 10+ min). */
 const FIRST_TRACK_DEADLINE_MS = 60_000
+/**
+ * The start (owner, Dec 30 2026: "something to start playing within 5
+ * seconds tops"). The place is asked once, as a whole, for what it can
+ * play right now (/api/queue/start) — asked as the panel opens, so a tap
+ * on play usually finds the answer waiting. The walk waits this long for
+ * it at most, then starts regardless.
+ */
+const QUICK_WAIT_MS = 2_500
+const QUICK_TIMEOUT_MS = 6_000
+/** Gap-fill songs let in at once when nothing verified for the year is ready. */
+const QUICK_GAP_FILL = 3
+/** Still silent after this long: offer the place's other years, by name. */
+const SLOW_START_MS = 4_500
 /** Concurrent resolves: first hit plays sooner; same total API calls. */
 const QUEUE_CONCURRENCY = 4
 /**
@@ -122,6 +135,45 @@ function eraLabel(era: TrackEra): string {
   }
 }
 
+type QueueSong = { videoId: string; title: string; era?: TrackEra; eraTitle?: string }
+
+/** /api/queue/start's answer — see lib/play/queue/quickStart.ts. */
+interface QuickAnswer {
+  ready: { id: string; tracks: QueueSong[] }[]
+  settled: string[]
+  likely: string[]
+}
+
+/** What the place can play right now, or null: the walk goes on without it. */
+async function askQuickStart(
+  pool: QueuePoolArtist[],
+  decade: number,
+): Promise<QuickAnswer | null> {
+  // Gap-fill entries carry their own video and have no MusicBrainz id.
+  const artists = pool
+    .filter((artist) => !artist.playKey)
+    .slice(0, 300)
+    .map(({ id, name }) => ({ id, name }))
+  if (artists.length === 0) return null
+  const controller = new AbortController()
+  const timer = setTimeout(() => controller.abort(), QUICK_TIMEOUT_MS)
+  try {
+    const res = await fetch('/api/queue/start', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ decade, artists }),
+      signal: controller.signal,
+    })
+    return res.ok ? ((await res.json()) as QuickAnswer) : null
+  } catch {
+    return null
+  } finally {
+    clearTimeout(timer)
+  }
+}
+
+const sleep = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms))
+
 interface ResolvedTrack {
   videoId: string
   title: string
@@ -168,6 +220,8 @@ interface ArtistReserve {
  */
 export interface QueuePoolArtist extends PoolArtist {
   queueTrack?: { videoId: string; title: string }
+  /** Set on gap-fill entries only. */
+  playKey?: string
 }
 
 interface QueuePlayerProps {
@@ -315,6 +369,18 @@ export function QueuePlayer({
     }
   })
   const abortRef = useRef<AbortController | null>(null)
+  /** The quick start asked for as the panel opened (whole pool). */
+  const quickRef = useRef<Promise<QuickAnswer | null> | null>(null)
+  /** Artists to ask about first: they have a lead for this decade. */
+  const likelyRef = useRef(new Set<string>())
+  /** Works a quick-started artist already has in the queue, by artist. */
+  const quickWorksRef = useRef(new Map<string, Set<string>>())
+  /** The last track finished with nothing after it — see `advance`. */
+  const waitingForNextRef = useRef(false)
+  const deadlineRef = useRef<ReturnType<typeof setTimeout> | null>(null)
+  const slowRef = useRef<ReturnType<typeof setTimeout> | null>(null)
+  /** Nothing has played for SLOW_START_MS — see `offerOtherYears`. */
+  const [slowStart, setSlowStart] = useState(false)
   const firstPlayedRef = useRef(false)
   const tracksRef = useRef<ResolvedTrack[]>([])
   const currentRef = useRef(0)
@@ -408,9 +474,22 @@ export function QueuePlayer({
    */
   const [fillTick, setFillTick] = useState(0)
 
+  function stopStartTimers() {
+    if (deadlineRef.current) clearTimeout(deadlineRef.current)
+    if (slowRef.current) clearTimeout(slowRef.current)
+  }
+
+  // Ask as the panel opens, once: the visitor reads for a moment before
+  // tapping play, and that moment is where the looking-up can hide.
+  useEffect(() => {
+    if (preresolved || quickRef.current || pool.length < HONEST_MIN) return
+    quickRef.current = askQuickStart(pool, Math.floor(year / 10) * 10)
+  }, [pool, preresolved, year])
+
   useEffect(
     () => () => {
       abortRef.current?.abort()
+      stopStartTimers()
       try {
         playerRef.current?.destroy()
       } catch {
@@ -467,8 +546,19 @@ export function QueuePlayer({
     else playerRef.current?.cueVideoById?.(track.videoId)
   }
 
+  /**
+   * On to the next track by itself (one ended, or would not play). With
+   * none there yet — the first song can now start long before the second
+   * is found — remember it, and the next song to land plays at once.
+   */
+  function advance() {
+    waitingForNextRef.current = seekIncluded(currentRef.current + 1, 1) === -1
+    if (!waitingForNextRef.current) jumpTo(currentRef.current + 1, 1)
+  }
+
   /** The listener chose a track here (⏮ ⏭ or a row): it takes the sound. */
   function playTrack(index: number, step: 1 | -1 = 1) {
+    waitingForNextRef.current = false
     sound.claim()
     setYielded(false)
     jumpTo(index, step)
@@ -507,7 +597,7 @@ export function QueuePlayer({
           },
           onStateChange: (event) => {
             if (event.data === yt.PlayerState.ENDED) {
-              jumpTo(currentRef.current + 1, 1)
+              advance()
             } else if (event.data === yt.PlayerState.PLAYING) {
               // Sounding again — a next track, or YouTube's own ▶ on a
               // paused queue: whatever else plays stops.
@@ -523,7 +613,7 @@ export function QueuePlayer({
             const track = tracksRef.current[currentRef.current]
             if (!track) return
             markDead(track.videoId)
-            jumpTo(currentRef.current + 1, 1)
+            advance()
           },
         },
       })
@@ -540,6 +630,7 @@ export function QueuePlayer({
     setTracks((previous) => [...previous, ...fresh])
     if (!firstPlayedRef.current) {
       firstPlayedRef.current = true
+      stopStartTimers()
       void playFirst(fresh[0])
     }
   }
@@ -610,6 +701,12 @@ export function QueuePlayer({
         // that would be hidden the moment it arrived.
         genresIncluded(artist.tags, filterRef.current),
     )
+    // Artists with a lead for this decade first; those the quick start
+    // already gave a song from last, so new voices come before seconds.
+    // (sort is stable: the place's own order holds within each group.)
+    const turn = (artist: QueuePoolArtist) =>
+      quickWorksRef.current.has(artist.id) ? 2 : likelyRef.current.has(artist.id) ? 0 : 1
+    queue.sort((a, b) => turn(a) - turn(b))
     // Searches go where nothing free answered: once the free pass has
     // covered the whole pool, or sooner when the opening batch left
     // nothing to play (a silent start is the worst outcome).
@@ -642,6 +739,7 @@ export function QueuePlayer({
     allowSearch: boolean,
   ): Promise<void> {
     let nextIndex = 0
+    const done = new Set<string>()
     const worker = async () => {
       while (!controller.signal.aborted) {
         const index = nextIndex++
@@ -663,9 +761,11 @@ export function QueuePlayer({
             },
           ])
           setCheckedCount((count) => count + 1)
+          done.add(artist.id)
           continue
         }
         await resolveOne(artist, demoted, decade, controller, allowSearch)
+        if (!controller.signal.aborted) done.add(artist.id)
         // The search pass re-asks artists the free pass already counted.
         if (!controller.signal.aborted && !allowSearch) {
           setCheckedCount((count) => count + 1)
@@ -675,6 +775,11 @@ export function QueuePlayer({
     await Promise.all(
       Array.from({ length: QUEUE_CONCURRENCY }, () => worker()),
     )
+    // Cut off mid-walk: these were never answered, so "Keep looking" (or
+    // "other years") must be able to ask again.
+    if (controller.signal.aborted && !allowSearch) {
+      for (const { id } of slice) if (!done.has(id)) resolvedIdsRef.current.delete(id)
+    }
   }
 
   /**
@@ -719,19 +824,18 @@ export function QueuePlayer({
       }
       if (!res.ok) return
       const body = (await res.json()) as {
-        track: { videoId: string; title: string; era?: TrackEra } | null
-        tracks?: { videoId: string; title: string; era?: TrackEra }[]
+        track: QueueSong | null
+        tracks?: QueueSong[]
         deferred?: boolean
       }
       if (body.deferred) {
         needsSearchRef.current = [...needsSearchRef.current, artist]
         return
       }
-      const found = body.tracks?.length
-        ? body.tracks
-        : body.track
-          ? [body.track]
-          : []
+      const queuedWorks = quickWorksRef.current.get(artist.id)
+      const found = (
+        body.tracks?.length ? body.tracks : body.track ? [body.track] : []
+      ).filter((track) => !track.eraTitle || !queuedWorks?.has(track.eraTitle.toLowerCase()))
       if (found.length === 0) return
       admit(
         artist,
@@ -787,6 +891,94 @@ export function QueuePlayer({
       offEraRef.current = [...offEraRef.current, { ...reserve, tracks: later }]
       setOffEraCount((count) => count + 1)
     }
+  }
+
+  /**
+   * The quick start's songs, through the same door as every other song
+   * (`admit`): the year promise and the genre hold apply unchanged.
+   */
+  function applyQuick(answer: QuickAnswer | null) {
+    if (answer) {
+      const byId = new Map(pool.map((artist) => [artist.id, artist]))
+      likelyRef.current = new Set(answer.likely)
+      let settledNow = 0
+      for (const id of answer.settled) {
+        const artist = byId.get(id)
+        if (!artist || resolvedIdsRef.current.has(id)) continue
+        // Switched-off artists stay unasked, as the walk leaves them.
+        if (!genresIncluded(artist.tags, filterRef.current)) continue
+        resolvedIdsRef.current.add(id)
+        settledNow += 1
+      }
+      const settled = new Set(answer.settled)
+      for (const { id, tracks: songs } of answer.ready) {
+        const artist = byId.get(id)
+        if (!artist || !genresIncluded(artist.tags, filterRef.current)) continue
+        // The walk got here first (a slow answer): it has the full list.
+        if (!settled.has(id) && resolvedIdsRef.current.has(id)) continue
+        if (!settled.has(id)) {
+          quickWorksRef.current.set(
+            id,
+            new Set(songs.flatMap((song) => (song.eraTitle ? [song.eraTitle.toLowerCase()] : []))),
+          )
+        }
+        admit(
+          artist,
+          isDemotedArtist(artist.tags),
+          songs.map((song) => ({ ...song, era: song.era ?? 'unknown' })),
+        )
+      }
+      if (settledNow > 0) setCheckedCount((count) => count + settledNow)
+    }
+    if (firstPlayedRef.current) return
+    // Nothing dated to the year is ready: gap-fill songs carry their own
+    // verified video and play under the year, labelled (Oct 13 ruling).
+    const gapFill = pool
+      .filter(
+        (artist) =>
+          artist.queueTrack &&
+          !resolvedIdsRef.current.has(artist.id) &&
+          !isDemotedArtist(artist.tags) &&
+          genresIncluded(artist.tags, filterRef.current),
+      )
+      .slice(0, QUICK_GAP_FILL)
+    for (const artist of gapFill) {
+      if (!artist.queueTrack) continue
+      resolvedIdsRef.current.add(artist.id)
+      admit(artist, false, [{ ...artist.queueTrack, era: 'unknown' }])
+    }
+    setCheckedCount((count) => count + gapFill.length)
+  }
+
+  /**
+   * No first track by the deadline → stop and say so. Set per walk, and
+   * NOT tied to the first batch: before Dec 30 2026 it was cleared when
+   * that batch came back empty, so India 1957 searched for over five
+   * minutes with the deadline already switched off.
+   */
+  function startDeadline(controller: AbortController) {
+    stopStartTimers()
+    slowRef.current = setTimeout(() => setSlowStart(true), SLOW_START_MS)
+    deadlineRef.current = setTimeout(() => {
+      if (firstPlayedRef.current || controller.signal.aborted) return
+      // Never report "nothing found" while holding something back: a
+      // slow cold cache must not turn a demotion into a dead queue.
+      if (heldRef.current.length > 0) {
+        releaseHeld()
+        return
+      }
+      setGaveUp(true)
+      setBuilding(false)
+      controller.abort()
+    }, FIRST_TRACK_DEADLINE_MS)
+  }
+
+  /** After giving up: carry on from where the walk stopped. */
+  function keepLooking() {
+    const controller = new AbortController()
+    abortRef.current = controller
+    setGaveUp(false)
+    startDeadline(controller)
   }
 
   /**
@@ -893,6 +1085,7 @@ export function QueuePlayer({
               ).length,
             )
             setExhausted(true)
+            stopStartTimers()
           }
         }
       }
@@ -930,19 +1123,24 @@ export function QueuePlayer({
     setSyncedPanelGenre(panelGenre ?? null)
     const controller = new AbortController()
     abortRef.current = controller
-    const deadline = setTimeout(() => {
-      if (firstPlayedRef.current || controller.signal.aborted) return
-      // Never report "nothing found" while holding something back: a
-      // slow cold cache must not turn a demotion into a dead queue.
-      if (heldRef.current.length > 0) {
-        releaseHeld()
-        return
-      }
-      setGaveUp(true)
-      controller.abort()
-    }, FIRST_TRACK_DEADLINE_MS)
+    startDeadline(controller)
+    // Fetch YouTube's player code now, while the first song is found.
+    void loadYouTubeApi().catch(() => undefined)
+    // Held until the quick start answers (or its wait runs out), so the
+    // walk begins with the artists it says are likeliest.
+    fillingRef.current = true
+    setBuilding(true)
+    const decade = Math.floor(year / 10) * 10
+    const applied = (async () => {
+      // A genre chip narrows the place: ask again, for those artists only.
+      const answer = await (panelGenre
+        ? askQuickStart(pool.filter((artist) => artist.tags.includes(panelGenre)), decade)
+        : (quickRef.current ?? askQuickStart(pool, decade)))
+      if (!controller.signal.aborted) applyQuick(answer)
+    })()
+    await Promise.race([applied, sleep(QUICK_WAIT_MS)])
+    fillingRef.current = false
     await fill(INITIAL_BATCH)
-    clearTimeout(deadline)
   }
 
   /**
@@ -1009,6 +1207,13 @@ export function QueuePlayer({
     // releaseHeld is a stable helper reading refs.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [active, deferActive])
+
+  /** A song landed while the queue sat waiting for its next one. */
+  useEffect(() => {
+    if (waitingForNextRef.current) advance()
+    // advance is a stable helper reading refs.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [tracks])
 
   /**
    * Switching off the genre of what is PLAYING stops it. Anything else
@@ -1213,6 +1418,18 @@ export function QueuePlayer({
     !gaveUp &&
     tracks.length === 0 &&
     offEraCount === 0
+  /**
+   * Seconds in, still silent, and songs from other years are in hand:
+   * offer them by name while the search for this year goes on. Offered,
+   * never started alone — the year promise is the listener's to waive.
+   */
+  const offerOtherYears =
+    slowStart &&
+    !nowPlaying &&
+    !anyYear &&
+    !gaveUp &&
+    !noneForYear &&
+    offEraCount > 0
   /** The artists this walk will ask about, under the current filter. */
   const walkTotal = pool.filter((artist) =>
     genresIncluded(artist.tags, genreFilter),
@@ -1320,6 +1537,18 @@ export function QueuePlayer({
           )}
         </p>
       )}
+      {offerOtherYears && (
+        <p className={styles.buildNote}>
+          Want music now?{' '}
+          <button
+            type="button"
+            className={styles.widenQueueButton}
+            onClick={playAnyYear}
+          >
+            ▶ Play {placeName} from other years
+          </button>
+        </p>
+      )}
       {nothingFound && awaitingSearch > 0 && (
         <p className={styles.sparseNote}>
           Nothing verified to play for {placeName} {year} yet.{' '}
@@ -1342,7 +1571,14 @@ export function QueuePlayer({
       {gaveUp && tracks.length === 0 && offEraCount === 0 && (
         <p className={styles.sparseNote}>
           Couldn&rsquo;t find the sound of {placeName} {year} tonight —
-          the pills below still play one by one.
+          the pills below still play one by one.{' '}
+          <button
+            type="button"
+            className={styles.widenQueueButton}
+            onClick={keepLooking}
+          >
+            Keep looking
+          </button>
         </p>
       )}
       {/* The year promise, kept out loud: nothing verified for this year,

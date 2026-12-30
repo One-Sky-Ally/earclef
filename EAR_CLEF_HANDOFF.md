@@ -109,7 +109,14 @@ A famously exhaustive dimension list (100+ musical attributes: instrumentation, 
 
 ## 7. BUILD LOG (maintained by Claude Code — read this to resume cold)
 
-**Last updated: Dec 19, 2026 · v1 shipped and far surpassed — see Current state**
+**Last updated: Dec 30, 2026 · v1 shipped and far surpassed — see Current state**
+
+- **MUSIC WITHIN FIVE SECONDS (Dec 30, 2026; owner: "something to start playing within 5 seconds tops and then while the first song plays it can search for more songs"; branch, PR).** India 1957 via Surprise me searched 5+ minutes in silence at 35 of 257 artists.
+  - **CAUSES:** (1) the walk asks one artist at a time and each uncached one waits on MusicBrainz's 1 call/second; (2) the 60 s give-up timer was cleared when the first batch of 15 came back EMPTY, so it never fired.
+  - **QUICK START** (`POST /api/queue/start`, `lib/play/queue/quickStart.ts`, 9 tests): asks the whole place at once as the panel opens — queue cache + On this day's verified songs (`lib/play/ready-songs.json`), then Discogs leads dated to the decade (≤2 videos.list units), then ≤3 MusicBrainz date lookups. 3.5 s budget, never a search, nothing stored. Leads pass resolveArtist's own `accept()`; the year promise is unchanged.
+  - **PLAYER:** the walk then asks artists with a lead first; a queue that runs out before its next song resumes when one lands; after 4.5 s of silence it offers "▶ Play {place} from other years" if it holds any (offered, never automatic); the 60 s limit now fires, with "Keep looking".
+  - **SURPRISE ME** lands only on place-decades likely to start at once (`public/data/quick-start.json`: 1,177 in 186 places; ≥2 artists with ready songs or ≥6 with leads). Both files are rebuilt by `scripts/build-quick-start.mjs` in `npm run build`.
+  - **NOT VERIFIED LIVE:** the cloud container has no YouTube/MusicBrainz access; the lead and date steps were tested with stand-ins only.
 
 - **WEEKLY REFRESH RUN (Dec 18–19, 2026 — /refresh-earclef, zero wallet, one commit).** PRE-CHECKS: main = origin (3ca77eb), no other session mid-work; feed-status fresh (built 01:25 UTC Dec 19, 600 items, no progress, no lock; `releasesUnanswered: ["bjork"]`). The email window pushed 299a912 mid-run (handoff + lib/report only) — fast-forwarded before the build, no overlap.
   - **PHASE A:** **45 misses** (8 more Paco de Lucía visualisers, 5 Chance the Rapper, 4 Fred again.. — incl. the Lights Burn tour version with Sidhu Moose Wala and Steel Banglez — 4 Jacob Collier, 3 Queen, 2 each Jordan Rakei, The Beatles, John Coltrane, Pink Floyd, Esperanza Spalding, and 1 each for 11 more roster acts) written in-session, seeded (1 batch, 200, written 45) → lister **[]**.
