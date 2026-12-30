@@ -3,15 +3,16 @@ import { RG_DATING_VERSION, rgDatingFor } from '@/lib/explore/rgDating'
 import { matchKey } from '@/lib/play/artistMatch'
 import { playableSet } from '@/lib/play/channelSongs'
 import { discogsVideosFor } from '@/lib/play/discogsVideos'
+import { quickLeadsFor } from '@/lib/play/quickLeads'
 import { readCached } from '@/lib/play/queue/cacheEntry'
-import { quickStart, type QuickArtist } from '@/lib/play/queue/quickStart'
+import { datedLeads, quickStart, type QuickArtist } from '@/lib/play/queue/quickStart'
 import { readySongsFor } from '@/lib/play/readySongs'
 import { queueCacheKey } from '@/lib/play/resolve'
 import { userAgent } from '@/lib/userAgent'
 
 /**
  * POST { decade, artists: [{ id, name }] } → what this place can play
- * right now (lib/play/queue/quickStart.ts has the rules). At most 2
+ * right now (lib/play/queue/quickStart.ts has the rules). At most 4
  * YouTube units and 3 MusicBrainz calls, usually none; never a search.
  */
 
@@ -66,6 +67,7 @@ export async function POST(request: Request) {
   if (!artists || typeof decade !== 'number' || !/^(19|20)\d0$/.test(String(decade))) {
     return NextResponse.json({ error: 'Invalid request' }, { status: 400 })
   }
+  const names = new Map(artists.map(({ id, name }) => [id, name]))
   const apiKey = process.env.YOUTUBE_API_KEY
   try {
     const answer = await quickStart(
@@ -78,15 +80,16 @@ export async function POST(request: Request) {
             mbid: id,
             name,
             allowSearch: false,
-            redatedVersion: (await rgDatingFor(id)) ? RG_DATING_VERSION : null,
+            redatedVersion: async () => ((await rgDatingFor(id)) ? RG_DATING_VERSION : null),
             // No key = serve without the 30-day re-read: a visitor waiting
             // for sound is no time for it, and the nightly sweep and the
             // ordinary read both do it.
             apiKey: undefined,
           }),
         readySongs: readySongsFor,
-        leads: discogsVideosFor,
-        dating: rgDatingFor,
+        leads: (id) => quickLeadsFor(id, decade),
+        otherLeads: async (id) =>
+          datedLeads(await discogsVideosFor(id), decade, await rgDatingFor(id), names.get(id) ?? ''),
         videoFacts: apiKey ? (ids) => playableSet(ids, apiKey) : null,
         recordingYears,
       },

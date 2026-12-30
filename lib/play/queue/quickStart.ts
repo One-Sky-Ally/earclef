@@ -64,9 +64,12 @@ export interface QuickAnswer {
 /** Everything that reaches outside, passed in so the rules can be tested. */
 export interface QuickSources {
   cached: (artist: QuickArtist) => Promise<CacheVerdict>
+  /** Years already corrected (scripts/build-quick-start.mjs). */
   readySongs: (id: string) => ReadySong[]
-  leads: (id: string) => Promise<DiscogsVideoRow[]>
-  dating: (id: string) => Promise<ArtistDating | null>
+  /** Leads that may be from the decade, from one small prebuilt file. */
+  leads: (id: string) => Promise<Lead[]>
+  /** An artist's leads from other years: a file each, so asked last. */
+  otherLeads: (id: string) => Promise<Lead[]>
   /** One videos.list call, at most 50 ids. Null = no YouTube key. */
   videoFacts: ((ids: string[]) => Promise<{ playable: Set<string>; meta: Map<string, VideoFacts> }>) | null
   /** Song title key → earliest year MusicBrainz gives, for these titles. */
@@ -79,8 +82,13 @@ const ENOUGH_READY = 3
 const MAX_READY = 10
 const CACHE_READ_LIMIT = 120
 const VIDEOS_PER_CALL = 50
-const VIDEO_CALLS = 2
-const LEADS_PER_ARTIST = 3
+const VIDEO_CALLS = 3
+export const LEADS_PER_ARTIST = 3
+/** Artists read for other years' songs when this year has none. */
+const OTHER_YEARS_ARTISTS = 40
+/** Longest the start waits on saved answers; less with songs in hand. */
+const CACHE_WAIT_MS = 900
+const CACHE_WAIT_READY_MS = 350
 const DATE_LOOKUPS = 3
 /** MusicBrainz asks for no more than one call a second. */
 const MB_GAP_MS = 1100
@@ -104,7 +112,7 @@ export function within<T>(promise: Promise<T>, ms: number, fallback: T): Promise
   })
 }
 
-interface Lead {
+export interface Lead {
   videoId: string
   work: string
   /**
@@ -173,12 +181,17 @@ export async function quickStart(
   const readyCount = () => [...found.values()].filter((tracks) => tracks.some(isInEra)).length
 
   // 1. Verified earlier.
-  const datings = new Map(
-    await Promise.all(artists.map(async (artist) => [artist.id, await sources.dating(artist.id)] as const)),
+  const ready = new Map(
+    artists.map((artist) => [
+      artist.id,
+      sources.readySongs(artist.id).filter(([, , year]) => eraOfYear(year, decade) === 'in-era'),
+    ]),
   )
+  const inHand = [...ready.values()].filter((songs) => songs.length > 0).length
+  const cacheWait = inHand >= ENOUGH_READY ? CACHE_WAIT_READY_MS : CACHE_WAIT_MS
   await Promise.all(
     artists.slice(0, CACHE_READ_LIMIT).map(async (artist) => {
-      const verdict = await within<CacheVerdict>(sources.cached(artist), Math.min(1500, left()), { kind: 'miss' })
+      const verdict = await within<CacheVerdict>(sources.cached(artist), Math.min(cacheWait, left()), { kind: 'miss' })
       if (verdict.kind === 'deferred') spent.add(artist.id)
       if (verdict.kind !== 'serve') return
       settled.add(artist.id)
@@ -189,63 +202,58 @@ export async function quickStart(
   )
   for (const artist of artists) {
     if (settled.has(artist.id)) continue
-    for (const [videoId, song, year] of sources.readySongs(artist.id)) {
-      const era = eraOfYear(datings.get(artist.id)?.s[matchKey(song)] ?? year, decade)
-      if (era === 'in-era') add(artist.id, { videoId, title: song, era, eraTitle: song })
+    for (const [videoId, song] of ready.get(artist.id) ?? []) {
+      add(artist.id, { videoId, title: song, era: 'in-era', eraTitle: song })
     }
   }
 
   // 2. Discogs leads, many artists to a call.
   const open = artists.filter((artist) => !settled.has(artist.id) && !spent.has(artist.id))
-  const withLeads = (
-    await Promise.all(
-      open.map(async (artist) => ({
-        artist,
-        leads: datedLeads(await sources.leads(artist.id), decade, datings.get(artist.id) ?? null, artist.name),
-      })),
+  const read = async (from: QuickArtist[], leadsOf: (id: string) => Promise<Lead[]>) =>
+    (await Promise.all(from.map(async (artist) => ({ artist, leads: await leadsOf(artist.id) })))).filter(
+      ({ leads }) => leads.length > 0,
     )
-  ).filter(({ leads }) => leads.length > 0)
+  const withLeads = await read(open, sources.leads)
   const mayBeInEra = (lead: Lead) => lead.era === 'in-era' || lead.era === 'check'
   const likely = withLeads.filter(({ leads }) => leads.some(mayBeInEra)).map(({ artist }) => artist.id)
 
   /** Passed every check except its date. */
   const undated = new Map<string, { artist: QuickArtist; tracks: QuickTrack[] }>()
-  if (sources.videoFacts && readyCount() < ENOUGH_READY) {
-    const silent = withLeads.filter(({ artist }) => !found.has(artist.id))
-    const inEra = dealLeads(silent, mayBeInEra, VIDEOS_PER_CALL * VIDEO_CALLS)
-    // Room left in the call costs nothing: other years' songs fill it, so
-    // a place with none for this year has something honest to offer.
-    const chosen = [
-      ...inEra,
-      ...dealLeads(silent, (lead) => !mayBeInEra(lead), Math.max(0, VIDEOS_PER_CALL - inEra.length)),
-    ]
-    for (let at = 0; at < chosen.length && left() > 500; at += VIDEOS_PER_CALL) {
-      if (readyCount() > 0) break
-      const batch = chosen.slice(at, at + VIDEOS_PER_CALL)
-      const facts = await within(sources.videoFacts(batch.map(({ lead }) => lead.videoId)), left(), null)
-      if (!facts) break
-      for (const artist of new Set(batch.map((entry) => entry.artist))) {
-        const identity: Identity = { name: artist.name, aliases: [], releaseKeys: new Set() }
-        const leads = batch.filter((entry) => entry.artist === artist).map((entry) => entry.lead)
-        const candidates = leads.map(
-          (lead): Candidate => ({
-            videoId: lead.videoId,
-            title: lead.work,
-            source: 'discogs',
-            era: lead.era === 'check' ? 'catalog' : lead.era,
-            eraTitle: lead.work,
-            workKind: 'discogs',
-            trusted: false,
-          }),
-        )
-        const toCheck = new Set(leads.filter((lead) => lead.era === 'check').map((lead) => lead.videoId))
-        for (const { videoId, title, era, eraTitle } of accept(candidates, identity, facts).tracks) {
-          const track = { videoId, title, era, eraTitle }
-          if (!toCheck.has(videoId)) add(artist.id, track)
-          else undated.set(artist.id, { artist, tracks: [...(undated.get(artist.id)?.tracks ?? []), track] })
-        }
+  type Dealt = ReturnType<typeof dealLeads>
+  /** One videos.list call: each artist's leads held to accept()'s bar. */
+  const check = async (batch: Dealt) => {
+    if (!sources.videoFacts || batch.length === 0) return
+    const facts = await within(sources.videoFacts(batch.map(({ lead }) => lead.videoId)), left(), null)
+    if (!facts) return
+    for (const artist of new Set(batch.map((entry) => entry.artist))) {
+      const identity: Identity = { name: artist.name, aliases: [], releaseKeys: new Set() }
+      const leads = batch.filter((entry) => entry.artist === artist).map((entry) => entry.lead)
+      const candidates = leads.map(
+        (lead): Candidate => ({
+          videoId: lead.videoId,
+          title: lead.work,
+          source: 'discogs',
+          era: lead.era === 'check' ? 'catalog' : lead.era,
+          eraTitle: lead.work,
+          workKind: 'discogs',
+          trusted: false,
+        }),
+      )
+      const toCheck = new Set(leads.filter((lead) => lead.era === 'check').map((lead) => lead.videoId))
+      for (const { videoId, title, era, eraTitle } of accept(candidates, identity, facts).tracks) {
+        const track = { videoId, title, era, eraTitle }
+        if (!toCheck.has(videoId)) add(artist.id, track)
+        else undated.set(artist.id, { artist, tracks: [...(undated.get(artist.id)?.tracks ?? []), track] })
       }
     }
+  }
+  if (readyCount() < ENOUGH_READY) {
+    const silent = withLeads.filter(({ artist }) => !found.has(artist.id))
+    const dealt = dealLeads(silent, mayBeInEra, VIDEOS_PER_CALL * VIDEO_CALLS)
+    // Side by side: a second call after an empty first cost its whole wait.
+    const batches: Dealt[] = []
+    for (let at = 0; at < dealt.length; at += VIDEOS_PER_CALL) batches.push(dealt.slice(at, at + VIDEOS_PER_CALL))
+    await Promise.all(batches.map(check))
   }
 
   // 3. A date from MusicBrainz, only while there is still nothing to play.
@@ -266,14 +274,20 @@ export async function quickStart(
     }
   }
 
+  // 4. Nothing for this year: other years' songs, to offer by name.
+  if (found.size === 0 && sources.videoFacts && left() > 700) {
+    const others = await within(read(open.slice(0, OTHER_YEARS_ARTISTS), sources.otherLeads), left() - 400, [])
+    await check(dealLeads(others, (lead) => !mayBeInEra(lead), VIDEOS_PER_CALL))
+  }
+
   const ordered = [...found]
     .sort(([a], [b]) => (rank.get(a) ?? 0) - (rank.get(b) ?? 0))
     .map(([id, tracks]) => ({ id, tracks }))
   const inEra = ordered.filter(({ tracks }) => tracks.some(isInEra))
-  const ready = (inEra.length > 0 ? inEra : ordered).slice(0, MAX_READY)
-  const handed = new Set(ready.map(({ id }) => id))
+  const handing = (inEra.length > 0 ? inEra : ordered).slice(0, MAX_READY)
+  const handed = new Set(handing.map(({ id }) => id))
   return {
-    ready,
+    ready: handing,
     settled: [...settled].filter((id) => handed.has(id) || !found.has(id)),
     likely,
   }

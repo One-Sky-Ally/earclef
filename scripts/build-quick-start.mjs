@@ -1,5 +1,5 @@
 /**
- * BUILD — the two small files behind "music within five seconds"
+ * BUILD — the small files behind "music within five seconds"
  * (owner, Dec 30 2026):
  *
  *   lib/play/ready-songs.json   { mbid: [[videoId, song, year], …] }
@@ -13,11 +13,17 @@
  *     (Hand-checked sample, Nov 19 2026: about 4 in 10 artists with a lead
  *     for the decade resolve to a song from it, so 6 leads ≈ 95%.)
  *
+ *   lib/play/quick-leads/<decade>.json   { mbid: [[videoId, work, 1?], …] }
+ *     The Discogs leads that may be from that decade, date corrections
+ *     applied, at most three an artist (lib/play/quickLeads.ts).
+ *
  * Reads committed data only; no network, no quota.
- *   node scripts/build-quick-start.mjs
+ *   node --import ./scripts/test/resolve-ts.mjs scripts/build-quick-start.mjs
  */
-import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
+import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { matchKey } from '../lib/play/artistMatch.ts'
+import { datedLeads, LEADS_PER_ARTIST } from '../lib/play/queue/quickStart.ts'
 import { loadPlaces, POOL_LIMIT, UNDATED_FLOOR } from './lib/placePools.mjs'
 
 const ROOT = process.cwd()
@@ -30,6 +36,14 @@ const LAST_YEAR = 2026
 const readJson = (path) => JSON.parse(readFileSync(join(ROOT, path), 'utf8'))
 const decadeOf = (year) => Math.floor(year / 10) * 10
 
+/** mbid → era-date corrections (lib/explore/rgDating.ts). */
+const dating = Object.assign(
+  {},
+  ...readdirSync(join(ROOT, 'lib/explore/rg-dating'))
+    .filter((file) => file !== 'index.json')
+    .map((file) => readJson(`lib/explore/rg-dating/${file}`)),
+)
+
 function readySongs() {
   const songs = new Map()
   for (const file of readdirSync(join(ROOT, 'lib/explore/on-this-day')).sort()) {
@@ -39,7 +53,8 @@ function readySongs() {
         if (!item.v || !item.a) continue
         const held = songs.get(item.a) ?? []
         if (held.some(([videoId]) => videoId === item.v)) continue
-        held.push([item.v, item.vs ?? item.t, item.y])
+        const song = item.vs ?? item.t
+        held.push([item.v, song, dating[item.a]?.s[matchKey(song)] ?? item.y])
         songs.set(item.a, held)
       }
     }
@@ -47,14 +62,25 @@ function readySongs() {
   return songs
 }
 
-/** mbid → decades a Discogs lead is dated to. */
-function leadDecades() {
+/** decade → mbid → its leads that may be from that decade. */
+function leadsByDecade(names) {
   const decades = new Map()
   const dir = 'lib/play/discogs-videos'
-  for (const file of readdirSync(join(ROOT, dir))) {
+  for (const file of readdirSync(join(ROOT, dir)).sort()) {
     if (file === 'index.json') continue
     for (const [mbid, rows] of Object.entries(readJson(`${dir}/${file}`))) {
-      decades.set(mbid, new Set(rows.flatMap(([, , year]) => (year ? [decadeOf(year)] : []))))
+      const corrections = dating[mbid] ?? null
+      const years = rows.map(([, work, year]) => corrections?.s[matchKey(work)] ?? year)
+      for (const decade of new Set(years.flatMap((year) => (year ? [decadeOf(year)] : [])))) {
+        const leads = datedLeads(rows, decade, corrections, names.get(mbid) ?? '')
+        const usable = [...leads.filter((lead) => lead.era === 'in-era'), ...leads.filter((lead) => lead.era === 'check')]
+        if (usable.length === 0) continue
+        if (!decades.has(decade)) decades.set(decade, new Map())
+        decades.get(decade).set(
+          mbid,
+          usable.slice(0, LEADS_PER_ARTIST).map(({ videoId, work, era }) => (era === 'check' ? [videoId, work, 1] : [videoId, work])),
+        )
+      }
     }
   }
   return decades
@@ -75,18 +101,22 @@ function poolIn(ordered, year) {
 
 const songs = readySongs()
 const songDecades = new Map([...songs].map(([mbid, rows]) => [mbid, new Set(rows.map(([, , year]) => decadeOf(year)))]))
-const leads = leadDecades()
+const places = loadPlaces(ROOT)
+const leads = leadsByDecade(new Map([...places.values()].flatMap((place) => place.artists.map(({ id, name }) => [id, name]))))
 
 const quick = {}
-for (const [code, place] of loadPlaces(ROOT)) {
+for (const [code, place] of places) {
   const byWeight = [...place.artists].sort((a, b) => b.w - a.w)
   const ordered = [...byWeight.filter((a) => a.cs !== null), ...byWeight.filter((a) => a.cs === null)]
   const decades = []
   for (let decade = 1900; decade <= LAST_YEAR; decade += 10) {
     const starts = SAMPLE_OFFSETS.map((offset) => Math.min(decade + offset, LAST_YEAR)).every((year) => {
       const pool = poolIn(ordered, year)
-      const count = (index) => pool.filter((artist) => index.get(artist.id)?.has(decade)).length
-      return count(songDecades) >= READY_MIN || count(leads) >= LEADS_MIN
+      const count = (has) => pool.filter((artist) => has(artist.id)).length
+      return (
+        count((id) => songDecades.get(id)?.has(decade)) >= READY_MIN ||
+        count((id) => leads.get(decade)?.has(id)) >= LEADS_MIN
+      )
     })
     if (starts) decades.push(decade)
   }
@@ -95,6 +125,10 @@ for (const [code, place] of loadPlaces(ROOT)) {
 
 const sorted = (entries) => Object.fromEntries([...entries].sort(([a], [b]) => (a < b ? -1 : 1)))
 writeFileSync(join(ROOT, 'lib/play/ready-songs.json'), `${JSON.stringify(sorted(songs))}\n`)
+mkdirSync(join(ROOT, 'lib/play/quick-leads'), { recursive: true })
+for (const [decade, artists] of leads) {
+  writeFileSync(join(ROOT, `lib/play/quick-leads/${decade}.json`), `${JSON.stringify(sorted(artists))}\n`)
+}
 writeFileSync(join(ROOT, 'public/data/quick-start.json'), `${JSON.stringify(sorted(Object.entries(quick)))}\n`)
 console.log(
   `quick-start: ${[...songs.values()].flat().length} ready songs, ${songs.size} artists; ` +

@@ -16,8 +16,8 @@ function sources(over: Partial<QuickSources> & { rows?: Record<string, DiscogsVi
   return {
     cached: async () => ({ kind: 'miss' }),
     readySongs: () => [],
-    leads: async (id) => over.rows?.[id] ?? [],
-    dating: async () => null,
+    leads: async (id) => datedLeads(over.rows?.[id] ?? [], 1950, null, '').filter((lead) => lead.era === 'in-era' || lead.era === 'check'),
+    otherLeads: async (id) => datedLeads(over.rows?.[id] ?? [], 1950, null, ''),
     videoFacts: async () => facts([]),
     recordingYears: async () => new Map(),
     ...over,

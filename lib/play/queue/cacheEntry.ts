@@ -117,7 +117,8 @@ interface ReadOptions {
   mbid: string
   name: string
   allowSearch: boolean
-  redatedVersion: string | null
+  /** Asked only once an entry exists: the answer costs a file read. */
+  redatedVersion: string | null | (() => Promise<string | null>)
   apiKey: string | undefined
 }
 
@@ -133,7 +134,8 @@ export async function readCached(options: ReadOptions): Promise<CacheVerdict> {
   if (!entry) return { kind: 'miss' }
   const poisoned = entry.track?.source === 'search' && !entry.track.corroborated
   const ungated = (entry.pass ?? 0) < GATE_PASS
-  const redated = redatedVersion !== null && entry.cv !== redatedVersion
+  const version = typeof redatedVersion === 'function' ? await redatedVersion() : redatedVersion
+  const redated = version !== null && entry.cv !== version
   if (poisoned || ungated || redated) return { kind: 'miss' }
 
   const held = tracksOf(entry)

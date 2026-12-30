@@ -134,6 +134,9 @@ export function ExploreClient({
   // "Surprise me": combos already landed on this session, the pending
   // year tween, and which panel gets the artist spotlight.
   const [surpriseBusy, setSurpriseBusy] = useState(false)
+  // From the tap until the new place opens. Clearing the old place alone
+  // let the day's featured journey (France, Dec 30 2026) show in between.
+  const [finding, setFinding] = useState(false)
   const [spotlightKey, setSpotlightKey] = useState<string | null>(null)
   const surpriseSeen = useRef(new Set<string>())
   const yearTween = useRef<ReturnType<typeof setInterval> | null>(null)
@@ -168,7 +171,7 @@ export function ExploreClient({
     journeyRef.current = journey
   }, [journey])
   const highlight =
-    journey && !selected && !artist
+    journey && !selected && !artist && !finding
       ? { code: journey.code, name: journey.place }
       : null
 
@@ -280,13 +283,16 @@ export function ExploreClient({
   async function onSurprise() {
     if (surpriseBusy) return
     setSurpriseBusy(true)
+    setFinding(true)
+    setArtist(null)
+    setSelected(null)
+    let landing = false
     try {
       const data = await loadSurpriseData()
       const target = pickSurprise(data, surpriseEras, surpriseSeen.current)
       if (!target) return
       surpriseSeen.current.add(`${target.code}:${target.year}`)
-      setArtist(null)
-      setSelected(null)
+      landing = true
       setSpotlightKey(`${target.code}:${target.year}`)
       tweenYearTo(year, target.year, () => {
         // The panel opens NOW — no settle wait after a programmatic jump.
@@ -300,6 +306,7 @@ export function ExploreClient({
     } catch {
       // Data didn't load — the next tap retries from scratch.
     } finally {
+      if (!landing) setFinding(false)
       setSurpriseBusy(false)
     }
   }
@@ -422,6 +429,7 @@ export function ExploreClient({
   function onSearchResolved(
     result: Exclude<SearchChoice, { kind: 'roster' }>,
   ) {
+    stopFinding()
     if (result.kind === 'artist') {
       setSelected(null)
       setArtist(result.artist)
@@ -433,6 +441,11 @@ export function ExploreClient({
       name: result.area,
       nonce: (focusRequest?.nonce ?? 0) + 1,
     })
+  }
+
+  /** Something else was opened (or the surprise landed): stop waiting. */
+  function stopFinding() {
+    setFinding(false)
   }
 
   /** Turn the globe toward a culture's place, without opening it. */
@@ -463,6 +476,7 @@ export function ExploreClient({
 
   /** A culture card, a link or "Another journey": feature it. */
   function featureCulture(culture: Culture) {
+    stopFinding()
     setArtist(null)
     setSelected(null)
     setJourneyId(culture.id)
@@ -496,13 +510,16 @@ export function ExploreClient({
   }
 
   function onCountryClick(country: SelectedCountry) {
+    stopFinding()
     setArtist(null)
     setSelected(country)
   }
 
   // What the panel column is showing now — the place, journey or artist
   // being looked at. The playing panel (if any) is kept beside it.
-  const browse: ExplorePanel = artist
+  const browse: ExplorePanel = finding
+    ? { kind: 'finding' }
+    : artist
     ? { kind: 'artist', artist, year: panelYear }
     : selected
       ? { kind: 'country', country: selected, year: panelYear, lens }
@@ -522,6 +539,7 @@ export function ExploreClient({
 
   /** "Open" on the playing panel: look at that place and year again. */
   function openPlaying(panel: ExplorePanel) {
+    stopFinding()
     if (panel.kind === 'country') {
       setArtist(null)
       setLens(panel.lens)
@@ -577,6 +595,15 @@ export function ExploreClient({
               role !== 'playing' && featuredPool.length > 1 ? nextJourney : undefined
             }
           />
+        )
+      case 'finding':
+        return (
+          <div className={styles.findingPanel} role="status">
+            <span className={styles.findingIcon} aria-hidden="true">
+              <Icon name="shuffle" size={26} />
+            </span>
+            <p className={styles.findingText}>Finding you a surprise…</p>
+          </div>
         )
       default:
         return <div className={styles.panelPlaceholder} aria-hidden="true" />
@@ -789,7 +816,7 @@ export function ExploreClient({
         <div className={styles.cultures}>
           <MusicCultures
             cultures={cultures}
-            currentId={!selected && !artist ? journeyId : null}
+            currentId={!selected && !artist && !finding ? journeyId : null}
             onSelect={featureCulture}
           />
         </div>
