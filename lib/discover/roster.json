@@ -740,6 +740,19 @@
     "membership": false
   },
   {
+    "slug": "imarhan",
+    "name": "Imarhan",
+    "identity": "Tuareg band from Tamanrasset, Algeria — electric assouf sung in Tamasheq, recorded at Aboogi, the studio they built at home.",
+    "tier": "on-the-radar",
+    "mbid": "edf62daa-1425-44bb-8fe3-07499b519472",
+    "channelId": "UCFHc5EGOrK1uqAMJncG9qPA",
+    "itunesId": "569291582",
+    "deezerIds": [
+      "7981694"
+    ],
+    "membership": false
+  },
+  {
     "slug": "immortal-technique",
     "name": "Immortal Technique",
     "identity": "Peruvian-born, Harlem-raised political rap, funded and released entirely outside the major-label system.",

@@ -940,7 +940,7 @@
     {
       "country": "US",
       "from": 2020,
-      "to": 2026,
+      "to": 2027,
       "era": "The chart at feed speed",
       "kind": "charted",
       "basis": "Anchored to the Billboard Hot 100 archive, documented week by week through the present.",
@@ -990,6 +990,11 @@
           "artist": "Taylor Swift",
           "work": "Patient Zero",
           "note": "debuted at #1 on the 10 October 2026 chart and held it for three weeks through 24 October — her fourth Hot 100 number one of the year, the most of any artist in 2026"
+        },
+        {
+          "artist": "Mariah Carey",
+          "work": "All I Want for Christmas Is You",
+          "note": "Hot 100 #1 for a 26th week in all on the 2 January 2027 chart — second only to Choosin' Texas among the longest runs in the chart's history"
         }
       ],
       "sources": [
@@ -1008,15 +1013,19 @@
         {
           "label": "Billboard — Choosin' Texas, No. 1 on the 2026 year-end Hot 100",
           "url": "https://www.billboard.com/lists/ella-langley-choosin-texas-hot-100-year-end-2026/"
+        },
+        {
+          "label": "Billboard — All I Want for Christmas Is You, 26th week atop the Hot 100 (Dec 28, 2026)",
+          "url": "https://www.billboard.com/lists/mariah-carey-all-i-want-for-christmas-tops-hot-100-26-weeks/"
         }
       ],
       "model": "claude-fable-5 (in-session)",
-      "at": "2026-12-02T01:14:24.076Z"
+      "at": "2027-01-01T07:05:00.000Z"
     },
     {
       "country": "GB",
       "from": 2020,
-      "to": 2026,
+      "to": 2027,
       "era": "Streaming Britain, homegrown edition",
       "kind": "charted",
       "basis": "Anchored to the Official Charts Company archive, documented week by week through the present.",
@@ -1084,12 +1093,12 @@
         }
       ],
       "model": "claude-fable-5 (in-session)",
-      "at": "2026-10-12T05:03:26.434Z"
+      "at": "2027-01-01T07:05:00.000Z"
     },
     {
       "country": "DE",
       "from": 2020,
-      "to": 2026,
+      "to": 2027,
       "era": "Shanties, party schlager, and rap royalty",
       "kind": "charted",
       "basis": "Anchored to Germany's official chart archives (GfK Entertainment), via the year-by-year number-one lists.",
@@ -1144,12 +1153,12 @@
         }
       ],
       "model": "claude-fable-5 (in-session)",
-      "at": "2026-10-12T05:03:14.227Z"
+      "at": "2027-01-01T07:05:00.000Z"
     },
     {
       "country": "ES",
       "from": 2020,
-      "to": 2026,
+      "to": 2027,
       "era": "The Bizarrap decade",
       "kind": "charted",
       "basis": "Anchored to Promusicae's official charts — the Top 100 Canciones (streaming, downloads and sales) and the Top 50 radio-airplay list — via the archived year-by-year number-one lists; each note names the chart it comes from.",
@@ -1210,7 +1219,7 @@
         }
       ],
       "model": "claude-fable-5 (in-session)",
-      "at": "2026-10-12T05:03:14.227Z"
+      "at": "2027-01-01T07:05:00.000Z"
     },
     {
       "country": "CU",
@@ -2817,6 +2826,134 @@
       ],
       "model": "claude-opus-5-5 (in-session, research agent + session re-count)",
       "at": "2026-12-19"
+    },
+    {
+      "country": "CH",
+      "from": 1968,
+      "to": 1979,
+      "era": "The radio hit parade and its home-grown hits",
+      "kind": "charted",
+      "basis": "Positions and runs come from hitparade.ch's archive of the official Swiss singles chart (read from Web Archive copies, as the live site refuses automated reads), recounted across all 599 charts of 1968–1979 and cross-read against German Wikipedia's yearly No. 1 lists. This is the chart of Swiss German-language radio. It skipped the year-end holidays and a few single weeks, so every count here is of published charts, not calendar weeks.",
+      "story": "Swiss radio broadcast the country's first hit parade on 2 January 1968, with a German singer, [[Roland W.]], at No. 1 with “Monja”. Radio staff compiled it by telephone, asking around 50 record shops each week what they had sold; the list was a Top 10 until March 1976 and a Top 15 after that. The first host, Christoph Schwegler, has recalled being called a traitor for playing foreign music. Swiss acts soon had their own hits on it. [[Les Sauterelles]] became the first Swiss band at No. 1 that July with “Heavenly Club”, and in October 1969 [[Die Minstrels]] pushed “Je t'aime... moi non plus” off the top with “Grüezi wohl, Frau Stirnimaa!”, a dialect song that went on to sell 1.5 million copies in 27 countries. [[Rumpelstilz]]'s “Kiosk”, with a chorus borrowed from the American band Little Feat, spent four charts at No. 2 in 1976. [[Pepe Lienhard Band]]'s “Swiss Lady” topped the chart in the spring of 1977 and came sixth at Eurovision; no Swiss song would reach No. 1 again until 1993. The longest stays at the top belong to [[Jean-Claude Borelly]]'s trumpet tune “Dolannes Melodie” and [[Boney M.]]'s “Rivers Of Babylon”, with 14 charts each. Boney M. spent 40 charts at No. 1 in these years, more than any other act, while [[ABBA]] and [[The Beatles]] had the most No. 1 songs, six apiece.",
+      "items": [
+        {
+          "artist": "Tom Jones",
+          "work": "Delilah",
+          "note": "No. 1 for eight charts, April to June 1968"
+        },
+        {
+          "artist": "Les Sauterelles",
+          "work": "Heavenly Club",
+          "note": "No. 1 for six charts from 30 July 1968 — the first Swiss act to top the chart"
+        },
+        {
+          "artist": "Jane Birkin & Serge Gainsbourg",
+          "work": "Je t'aime... moi non plus",
+          "note": "No. 1 for eight charts, September and October 1969"
+        },
+        {
+          "artist": "Die Minstrels",
+          "work": "Grüezi wohl, Frau Stirnimaa!",
+          "note": "Entered at 2 in October 1969, then held No. 1 for ten charts to the end of the year"
+        },
+        {
+          "artist": "Simon & Garfunkel",
+          "work": "El condor pasa",
+          "note": "Entered at No. 1 in June 1970 and held it for nine charts"
+        },
+        {
+          "artist": "Monica Morell",
+          "work": "Ich fange nie mehr was an einem Sonntag an",
+          "note": "No. 1 for five charts, January and February 1973, for the Swiss schlager singer"
+        },
+        {
+          "artist": "Demis Roussos",
+          "work": "Goodbye, My Love, Goodbye",
+          "note": "No. 1 for twelve charts, June to September 1973"
+        },
+        {
+          "artist": "Cash And Carry",
+          "work": "Tchip Tchip",
+          "note": "No. 1 for five charts, March and April 1974 — a Belgian-made record of the tune Swiss accordionist Werner Thomas wrote in 1957, known in English as the chicken dance"
+        },
+        {
+          "artist": "Jean-Claude Borelly",
+          "work": "Dolannes Melodie",
+          "note": "No. 1 for 14 charts, October 1975 to January 1976, tied for the most of 1968–1979"
+        },
+        {
+          "artist": "Rumpelstilz",
+          "work": "Kiosk",
+          "note": "Peaked at 2 for four charts in September and October 1976, behind Ricky King's “Verde” each time"
+        },
+        {
+          "artist": "Pepe Lienhard Band",
+          "work": "Swiss Lady",
+          "note": "No. 1 for eight charts, April and May 1977 — Switzerland's Eurovision entry that year, sixth in London"
+        },
+        {
+          "artist": "Boney M.",
+          "work": "Rivers Of Babylon",
+          "note": "No. 1 for 14 charts, April to July 1978, tied for the most of 1968–1979"
+        },
+        {
+          "artist": "Alan Sorrenti",
+          "work": "Tu sei l'unica donna per me",
+          "note": "No. 1 for nine charts, August to October 1979"
+        }
+      ],
+      "sources": [
+        {
+          "label": "hitparade.ch — No. 1 singles of 1968 (Web Archive copy)",
+          "url": "https://web.archive.org/web/20150109040306/http://www.hitparade.ch:80/charts/number-1/1968"
+        },
+        {
+          "label": "hitparade.ch — No. 1 singles of 1969 (Web Archive copy)",
+          "url": "https://web.archive.org/web/20151102214156/http://www.hitparade.ch:80/charts/number-1/1969"
+        },
+        {
+          "label": "hitparade.ch — No. 1 singles of 1975 (Web Archive copy)",
+          "url": "https://web.archive.org/web/20190704201856/https://hitparade.ch/charts/number-1/1975"
+        },
+        {
+          "label": "hitparade.ch — No. 1 singles of 1978 (Web Archive copy)",
+          "url": "https://web.archive.org/web/20150628140130/http://hitparade.ch/charts/number-1/1978"
+        },
+        {
+          "label": "hitparade.ch — Rumpelstilz, “Kiosk” (Web Archive copy)",
+          "url": "https://web.archive.org/web/20171026094857/http://hitparade.ch/song/Rumpelstilz/Kiosk-408"
+        },
+        {
+          "label": "hitparade.ch — Pepe Lienhard Band, “Swiss Lady” (Web Archive copy)",
+          "url": "https://web.archive.org/web/20171106120726/http://hitparade.ch/song/Pepe-Lienhard-Band/Swiss-Lady-435"
+        },
+        {
+          "label": "SRF — Die Schweizer Hitparade feiert",
+          "url": "https://www.srf.ch/radio-srf-1/radio-srf-1-wo-stars-geboren-werden-die-schweizer-hitparade-feiert"
+        },
+        {
+          "label": "SRF — Die erfolgreichsten Schweizer Nummer-1-Hits",
+          "url": "https://www.srf.ch/radio-srf-3/musik/schweizer-musiktag-2026-das-sind-die-erfolgreichsten-schweizer-nummer-1-hits"
+        },
+        {
+          "label": "SRF — Mario Feurer, Komponist von «Grüezi wohl, Frau Stirnimaa!»",
+          "url": "https://www.srf.ch/radio-srf-musikwelle/mario-feurer-komponist-von-grueezi-wohl-frau-stirnimaa-ist-gestorben"
+        },
+        {
+          "label": "SRF — Mundart in der Musik",
+          "url": "https://www.srf.ch/kultur/gesellschaft-religion/mundart-in-der-musik-heimat-pop-ist-eine-importware"
+        },
+        {
+          "label": "Schweizer Hitparade — Wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Schweizer_Hitparade"
+        },
+        {
+          "label": "Ententanz — Wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Ententanz"
+        }
+      ],
+      "model": "claude-opus-5-6 (in-session, research agent + session re-count)",
+      "at": "2027-01-01"
     }
   ]
 }

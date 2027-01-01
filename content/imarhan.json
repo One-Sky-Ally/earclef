@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "slug": "imarhan",
+  "tier": "on-the-radar",
+  "meta": {
+    "title": "Imarhan — Ear Clef",
+    "description": "Tuareg band from Tamanrasset, Algeria — electric assouf sung in Tamasheq, from their 2016 debut to Essam, recorded at the studio they built at home.",
+    "ogImage": "",
+    "canonicalUrl": "https://earclef.com/imarhan"
+  },
+  "integrations": {
+    "spotify": {
+      "artistId": "1KQ1687z0hWSabx0YswG54"
+    },
+    "youtube": {
+      "channelId": "UCFHc5EGOrK1uqAMJncG9qPA"
+    },
+    "setlistfm": {
+      "mbid": "edf62daa-1425-44bb-8fe3-07499b519472"
+    },
+    "itunes": {
+      "artistId": "569291582"
+    },
+    "deezer": {
+      "artistIds": [
+        "7981694"
+      ]
+    }
+  },
+  "hero": {
+    "name": "Imarhan",
+    "identity": "Tuareg band from Tamanrasset, Algeria — electric assouf sung in Tamasheq, recorded at Aboogi, the studio they built at home.",
+    "tagline": "Hear here!",
+    "location": "Tamanrasset, Algeria",
+    "image": {
+      "src": "/images/hero-placeholder.svg",
+      "alt": "Placeholder artwork"
+    },
+    "socials": [
+      {
+        "platform": "website",
+        "url": "https://www.imarhanband.com/"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/imarhan_band/"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/imarhan1"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/channel/UCFHc5EGOrK1uqAMJncG9qPA"
+      }
+    ]
+  },
+  "listen": {
+    "enabled": true,
+    "platforms": [
+      {
+        "platform": "appleMusic",
+        "url": "https://music.apple.com/us/artist/imarhan/569291582"
+      },
+      {
+        "platform": "bandcamp",
+        "url": "https://imarhan.bandcamp.com/"
+      }
+    ],
+    "featuredAlbums": [
+      {
+        "title": "Essam",
+        "year": "2026",
+        "mbReleaseGroupId": "50d9b0e7-4e5e-41d0-aba0-81bed92c74c8"
+      },
+      {
+        "title": "Aboogi",
+        "year": "2022",
+        "mbReleaseGroupId": "08386606-62b6-4b78-89d9-c57845f698b0"
+      },
+      {
+        "title": "Temet",
+        "year": "2018",
+        "mbReleaseGroupId": "33eb9415-9f43-45d5-8aa8-943135bcea09"
+      }
+    ]
+  },
+  "watch": {
+    "enabled": true,
+    "videos": [
+      {
+        "youtubeId": "cxwOtboRw3w",
+        "title": "Tellalt (Official Video)"
+      },
+      {
+        "youtubeId": "H8tOs9ZVoQc",
+        "title": "Derhan N'Oulhine (Official Video)"
+      },
+      {
+        "youtubeId": "zX9V838P76I",
+        "title": "Adar Newlan feat. Gruff Rhys (Official Video)"
+      },
+      {
+        "youtubeId": "Vr3t2Gmenww",
+        "title": "Essam (Live from Aboogi Studio)"
+      },
+      {
+        "youtubeId": "kq0VPBBXFaI",
+        "title": "Children of Tam — full film by Vincent Moon (2018)"
+      }
+    ]
+  },
+  "story": {
+    "enabled": true,
+    "heading": "The Story",
+    "paragraphs": [
+      "Imarhan are a Tuareg band from Tamanrasset, in the far south of Algeria. Iyad Moussa Ben Abderahmane, known as Sadam, and his friends formed the group in 2006 as Imarhan N'Tinezraf. Sadam has explained that Imarhan means the ones who care about me, and N'Tinezraf the desert; the shorter name is the one they kept. They sing in Tamasheq and call their music assouf, a word he translates as nostalgia.",
+      "Their ties to Tinariwen run through the family. Tinariwen's bassist Eyadou Ag Leche is Sadam's cousin, and he co-wrote and produced on Imarhan's self-titled debut, released by City Slang in 2016. Sadam also joined Tinariwen's touring line-up when conflict in northern Mali kept some of its members off the road. Temet, whose title means connections, followed in 2018, the same year as Children of Tam, Vincent Moon's documentary about the band at home.",
+      "In 2019 the band built a studio in Tamanrasset, with help from Africa Express, and named it Aboogi after the first houses built in the town. Their third album, released in January 2022, took the same name. Its guests include Gruff Rhys, who sings in Welsh on Adar Newlan, the Sudanese singer Sulafa Elyas, and two voices from Tinariwen's story: Abdallah Ag Alhousseyni and Mohamed Ag Itlale, known as Japonais, who died in February 2021.",
+      "Essam, from January 2026, takes its title from the Tamasheq word for lightning. The band recorded it at Aboogi with their longtime engineer Maxime Kosinetz producing, while Emile Papandreou of the French duo UTO processed their instruments live through a modular synthesizer. Tinariwen came to the same studio to record their 2026 album Hoggar."
+    ]
+  },
+  "shows": {
+    "enabled": true,
+    "upcomingNote": "Dates from the tour page on imarhanband.com.",
+    "upcoming": [
+      {
+        "date": "2027-10-06",
+        "venue": "Concorde 2",
+        "city": "Brighton, England",
+        "ticketUrl": "https://www.imarhanband.com/tour"
+      },
+      {
+        "date": "2027-10-07",
+        "venue": "Trinity Centre",
+        "city": "Bristol, England",
+        "ticketUrl": "https://www.trinitybristol.org.uk/whats-on/2027/imarhan"
+      },
+      {
+        "date": "2027-10-08",
+        "venue": "Band on the Wall",
+        "city": "Manchester, England",
+        "ticketUrl": "https://www.imarhanband.com/tour"
+      },
+      {
+        "date": "2027-10-09",
+        "venue": "Digital",
+        "city": "Newcastle upon Tyne, England",
+        "ticketUrl": "https://www.imarhanband.com/tour"
+      },
+      {
+        "date": "2027-10-10",
+        "venue": "Saint Luke's",
+        "city": "Glasgow, Scotland",
+        "ticketUrl": "https://www.imarhanband.com/tour"
+      },
+      {
+        "date": "2027-10-12",
+        "venue": "XOYO Birmingham",
+        "city": "Birmingham, England",
+        "ticketUrl": "https://www.imarhanband.com/tour"
+      },
+      {
+        "date": "2027-10-13",
+        "venue": "Electric Ballroom",
+        "city": "London, England",
+        "ticketUrl": "https://www.imarhanband.com/tour"
+      },
+      {
+        "date": "2027-10-16",
+        "venue": "Le Trianon",
+        "city": "Paris, France",
+        "ticketUrl": "https://www.letrianon.fr/fr/programmation/imarhan/"
+      }
+    ],
+    "past": [
+      {
+        "date": "2026-11-03",
+        "venue": "Locomotiv Club",
+        "city": "Bologna, Italy"
+      },
+      {
+        "date": "2026-10-30",
+        "venue": "Cosmopolite (Oslo World)",
+        "city": "Oslo, Norway"
+      },
+      {
+        "date": "2026-04-15",
+        "venue": "Gretchen",
+        "city": "Berlin, Germany"
+      },
+      {
+        "date": "2026-04-04",
+        "venue": "Moods",
+        "city": "Zurich, Switzerland"
+      },
+      {
+        "date": "2026-03-21",
+        "venue": "229",
+        "city": "London, England"
+      }
+    ]
+  },
+  "merch": {
+    "enabled": true,
+    "items": [
+      {
+        "name": "Essam — Coloured LP",
+        "description": "The 2026 album on transparent petrol vinyl in a gatefold sleeve, from the City Slang shop.",
+        "image": {
+          "src": "https://cdn.shopify.com/s/files/1/2530/0142/files/imarhan_essam_LP-LTD.jpg?v=1768554205",
+          "alt": "Essam — Coloured LP"
+        },
+        "url": "https://shop.cityslang.com/products/essam-coloured-lp"
+      },
+      {
+        "name": "Aboogi — Limited Coloured LP",
+        "description": "The 2022 album on transparent blue vinyl, from the City Slang shop.",
+        "image": {
+          "src": "https://cdn.shopify.com/s/files/1/2530/0142/products/aboogi_blue_vinyl.png?v=1643360044",
+          "alt": "Aboogi — Limited Coloured LP"
+        },
+        "url": "https://shop.cityslang.com/products/aboogi-limited-coloured-lp"
+      }
+    ]
+  },
+  "press": {
+    "enabled": true,
+    "items": [
+      {
+        "title": "New Generation: An Interview With Imarhan",
+        "outlet": "The Quietus",
+        "url": "https://thequietus.com/interviews/imarhan-interview/"
+      },
+      {
+        "title": "Imarhan: the Tuareg blues group building an autonomous space on their own terms",
+        "outlet": "Loud And Quiet",
+        "url": "https://www.loudandquiet.com/interview/imarhan-the-tuareg-blues-group-building-an-autonomous-space-on-their-own-terms/"
+      },
+      {
+        "title": "Imarhan's Aboogi Desert Music",
+        "outlet": "Mix",
+        "url": "https://www.mixonline.com/recording/imarhans-aboogi-desert-music"
+      },
+      {
+        "title": "Five Questions With Imarhan",
+        "outlet": "Magnet",
+        "url": "https://magnetmagazine.com/2026/03/13/five-questions-with-imarhan/"
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Lightning over Tamanrasset",
+    "attribution": "A One Sky Ally project"
+  }
+}

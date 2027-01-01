@@ -4765,6 +4765,152 @@
       "at": "2026-07-18T15:53:11.912Z"
     },
     {
+      "id": "imarhan-ed8b27a8",
+      "slug": "imarhan",
+      "artistName": "Imarhan",
+      "type": "era",
+      "hook": "Tamanrasset had no professional recording studio, so Imarhan built one themselves",
+      "story": "Tamanrasset, in the far south of Algeria, is full of guitar players, but it had no professional studio until Imarhan built one in 2019. The five members worked on the building themselves with local materials, and some of the support came through Africa Express. They called it Aboogi, after the first houses built in the town, and gave the same name to their 2022 album. Tinariwen later recorded their 2026 album Hoggar there.",
+      "media": [
+        {
+          "label": "Imarhan — Essam (Live from Aboogi Studio)",
+          "url": "https://www.youtube.com/watch?v=Vr3t2Gmenww"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Imarhan: the Tuareg blues group building an autonomous space on their own terms",
+          "publisher": "Loud And Quiet",
+          "url": "https://www.loudandquiet.com/interview/imarhan-the-tuareg-blues-group-building-an-autonomous-space-on-their-own-terms/"
+        },
+        {
+          "title": "Imarhan's Aboogi Desert Music",
+          "publisher": "Mix",
+          "url": "https://www.mixonline.com/recording/imarhans-aboogi-desert-music"
+        },
+        {
+          "title": "Q&A with Imarhan – Saharan Rockers",
+          "publisher": "Rhythm Passport",
+          "url": "https://rhythmpassport.com/?p=122499"
+        },
+        {
+          "title": "Tinariwen’s New Album ‘Hoggar’ is a Call for Tuareg Unity",
+          "publisher": "OkayAfrica",
+          "url": "https://www.okayafrica.com/tinariwens-new-album-hoggar-reunites-the-tuareg-community-to-preserve-its-resistance/1425425"
+        },
+        {
+          "title": "Tinariwen Preps New Album 'Hoggar' & Shares 'Sagherat Assani' Single Featuring Sulafa Elyas",
+          "publisher": "JamBase",
+          "url": "https://www.jambase.com/article/tinariwen-new-album-hoggar-sagharet-assan-single-sulafa-elyas"
+        }
+      ],
+      "status": "published",
+      "model": "claude-opus-5-6 (in-session)",
+      "at": "2027-01-01T07:03:00.990Z"
+    },
+    {
+      "id": "imarhan-b5c2cce1",
+      "slug": "imarhan",
+      "artistName": "Imarhan",
+      "type": "collab",
+      "hook": "Tinariwen's bass player bought Imarhan's singer his first guitar, and taught him to play it",
+      "story": "Eyadou Ag Leche, the bassist of Tinariwen, is the cousin of Imarhan's frontman Sadam. Tamanrasset had no music shops, and Sadam has said it was Eyadou who bought him his first guitar and taught him to play. Eyadou went on to co-write and produce on Imarhan's 2016 debut and helped produce Temet two years later. Sadam has helped out on the road too, stepping into Tinariwen's touring line-up when conflict in northern Mali kept some members from traveling.",
+      "media": [
+        {
+          "label": "Imarhan — Tahabort",
+          "url": "https://music.apple.com/us/search?term=Imarhan%20Tahabort"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Imarhan ne chantera pas à votre mariage",
+          "publisher": "Vice France",
+          "url": "https://www.vice.com/fr/article/imarhan-interview-2016/"
+        },
+        {
+          "title": "New Generation: An Interview With Imarhan",
+          "publisher": "The Quietus",
+          "url": "https://thequietus.com/interviews/imarhan-interview/"
+        },
+        {
+          "title": "Album Review: Temet, Imarhan",
+          "publisher": "Hot Press",
+          "url": "https://www.hotpress.com/music/album-review-itemeti-imarhan-21854668"
+        }
+      ],
+      "status": "published",
+      "model": "claude-opus-5-6 (in-session)",
+      "at": "2027-01-01T07:03:00.990Z"
+    },
+    {
+      "id": "imarhan-fb81208d",
+      "slug": "imarhan",
+      "artistName": "Imarhan",
+      "type": "song",
+      "hook": "Gruff Rhys sings in Welsh with a Tuareg band on Imarhan's Adar Newlan",
+      "story": "Adar Newlan closes Imarhan's 2022 album Aboogi with a guest from far outside the Sahara: Gruff Rhys of Super Furry Animals, singing in Welsh. He is one of several voices on the record. The Sudanese singer Sulafa Elyas leads Taghadart, Abdallah Ag Alhousseyni of Tinariwen leads Tindjatan, and the poet Mohamed Ag Itlale, known as Japonais, sings Tamiditin. Japonais died in February 2021, before the album came out.",
+      "media": [
+        {
+          "label": "Imarhan — Adar Newlan feat. Gruff Rhys (Official Video)",
+          "url": "https://www.youtube.com/watch?v=zX9V838P76I"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Imarhan – Aboogi – Album Review",
+          "publisher": "Loud And Quiet",
+          "url": "https://loudandquiet.com/reviews/imarhan-aboogi"
+        },
+        {
+          "title": "Aboogi review",
+          "publisher": "DownBeat",
+          "url": "https://downbeat.com/reviews/detail/aboogi"
+        },
+        {
+          "title": "Imarhan's Aboogi Desert Music",
+          "publisher": "Mix",
+          "url": "https://www.mixonline.com/recording/imarhans-aboogi-desert-music"
+        }
+      ],
+      "status": "published",
+      "model": "claude-opus-5-6 (in-session)",
+      "at": "2027-01-01T07:03:00.990Z"
+    },
+    {
+      "id": "imarhan-bc011989",
+      "slug": "imarhan",
+      "artistName": "Imarhan",
+      "type": "era",
+      "hook": "Imarhan's album named after lightning was made in a studio where wind could cut the power mid-song",
+      "story": "Essam, Imarhan's 2026 album, takes its title from the Tamasheq word for lightning, a nod to the electronic sounds entering their music. At the band's own studio in Tamanrasset, Emile Papandreou of the French duo UTO processed their instruments live through a modular synthesizer while everyone played in the same room. Recording that way had its risks: Sadam has said the wind sometimes cut the power in the middle of a song, and they had to start over.",
+      "media": [
+        {
+          "label": "Imarhan — Derhan N'Oulhine (Official Video)",
+          "url": "https://www.youtube.com/watch?v=H8tOs9ZVoQc"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Imarhan on SRV tapes and the go-to Peavey amp for the desert",
+          "publisher": "Guitar World",
+          "url": "https://www.guitarworld.com/artists/guitarists/imarhan-essam"
+        },
+        {
+          "title": "Five Questions With Imarhan",
+          "publisher": "Magnet",
+          "url": "https://magnetmagazine.com/2026/03/13/five-questions-with-imarhan/"
+        },
+        {
+          "title": "Essam",
+          "publisher": "Imarhan on Bandcamp",
+          "url": "https://imarhan.bandcamp.com/album/essam"
+        }
+      ],
+      "status": "published",
+      "model": "claude-opus-5-6 (in-session)",
+      "at": "2027-01-01T07:03:00.990Z"
+    },
+    {
       "id": "immortal-technique-eee3a945",
       "slug": "immortal-technique",
       "artistName": "Immortal Technique",
