@@ -1,7 +1,11 @@
 'use client'
 
 import { useEffect, useMemo, useState } from 'react'
-import { countInRange, type CountryYearCounts } from '@/lib/explore/counts'
+import {
+  countInRange,
+  releaseCountLabel,
+  type CountryYearCounts,
+} from '@/lib/explore/counts'
 import { isoOf } from '@/lib/explore/geo'
 import { loadCountryShapes, loadSharedCounts } from '@/lib/explore/worldData'
 import type { SelectedCountry } from '@/components/explore/CountryPanel'
@@ -130,7 +134,7 @@ export function CountryList({ year, selected, onCountryClick }: CountryListProps
               >
                 <span className={styles.name}>{row.name}</span>
                 <span className={styles.count}>
-                  {counts ? `${row.count.toLocaleString()} releases` : '…'}
+                  {counts ? releaseCountLabel(counts, row.code, year) : '…'}
                 </span>
               </button>
             </li>

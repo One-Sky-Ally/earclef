@@ -32,7 +32,7 @@ export function generateMockCounts(
     const byYear: Record<string, number> = {}
 
     for (let year = yearMin; year <= yearMax; year++) {
-      const t = (year - 1900) / (2026 - 1900)
+      const t = (year - yearMin) / (yearMax - yearMin)
       const growth = Math.pow(t, 2.4) * 3200
       const jitter = 0.55 + hash(`${code}:${year}`) * 0.9
       const emerges = hash(code) * 0.35 // smaller scenes appear later

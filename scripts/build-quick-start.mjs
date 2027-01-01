@@ -23,6 +23,7 @@
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { matchKey } from '../lib/play/artistMatch.ts'
+import { YEAR_MAX } from '../lib/explore/counts.ts'
 import { datedLeads, LEADS_PER_ARTIST } from '../lib/play/queue/quickStart.ts'
 import { loadPlaces, POOL_LIMIT, UNDATED_FLOOR } from './lib/placePools.mjs'
 
@@ -31,7 +32,7 @@ const READY_MIN = 2
 const LEADS_MIN = 6
 /** Years sampled in each decade: a place counts only if both would start. */
 const SAMPLE_OFFSETS = [2, 7]
-const LAST_YEAR = 2026
+const LAST_YEAR = YEAR_MAX
 
 const readJson = (path) => JSON.parse(readFileSync(join(ROOT, path), 'utf8'))
 const decadeOf = (year) => Math.floor(year / 10) * 10

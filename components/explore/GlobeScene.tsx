@@ -17,6 +17,7 @@ import {
   loadNationCounts,
   loadStateCounts,
   maxForRange,
+  releaseCountLabel,
   type CountryYearCounts,
   type DataSource,
 } from '@/lib/explore/counts'
@@ -924,15 +925,13 @@ export function GlobeScene({
               : 0
             return `<div class="globe-tooltip"><span class="globe-tooltip-name">${props.ADMIN}</span><span class="globe-tooltip-count">${count.toLocaleString()} ${activeLens.label} artists emerged · ${span}</span></div>`
           }
-          const count = code
-            ? countInRange(countsRef.current[code], start, end)
-            : 0
+          const count = releaseCountLabel(countsRef.current, code, end)
           // The US carries a second life at close zoom — say so.
           const stateHint =
             code === 'US'
               ? '<span class="globe-tooltip-count">zoom in for the fifty states</span>'
               : ''
-          return `<div class="globe-tooltip"><span class="globe-tooltip-name">${props.ADMIN}</span><span class="globe-tooltip-count">${count.toLocaleString()} releases · ${span}</span>${stateHint}</div>`
+          return `<div class="globe-tooltip"><span class="globe-tooltip-name">${props.ADMIN}</span><span class="globe-tooltip-count">${count} · ${span}</span>${stateHint}</div>`
         })
         .onPolygonHover((hovered) => {
           hoverRef.current = hovered ?? null

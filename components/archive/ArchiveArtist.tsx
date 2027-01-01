@@ -7,19 +7,17 @@ import type {
   ArtistEraDetails,
   ArtistLinks,
 } from '@/lib/explore/panelData'
+import { YEAR_MAX, YEAR_MIN } from '@/lib/explore/counts'
 import { useLikes } from '@/components/fans/LikesProvider'
 import { QueuePlayer } from '@/components/explore/QueuePlayer'
 import styles from './ArchiveArtist.module.css'
-
-/** The globe's own bounds — a link outside them would land nowhere. */
-const YEAR_MIN = 1900
-const YEAR_MAX = 2026
 
 type FactsState =
   | { status: 'loading' }
   | { status: 'error'; message: string }
   | { status: 'ready'; facts: ArchiveArtistFacts }
 
+/** The globe's own bounds — a link outside them would land nowhere. */
 function clampYear(year: number): number {
   return Math.min(YEAR_MAX, Math.max(YEAR_MIN, year))
 }

@@ -9,6 +9,9 @@
 import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 
+/** YEAR_MAX in lib/explore/counts.ts, which plain node cannot import here; counts.test.ts keeps them equal. */
+const LAST_YEAR = 2027
+
 export const POOL_LIMIT = 300
 export const UNDATED_FLOOR = 1980
 
@@ -45,7 +48,7 @@ export function walkPools(places, visit) {
       ...place.artists.filter((artist) => artist.cs !== null).sort((a, b) => b.w - a.w),
       ...place.artists.filter((artist) => artist.cs === null).sort((a, b) => b.w - a.w),
     ]
-    for (let year = 1900; year <= 2026; year++) {
+    for (let year = 1900; year <= LAST_YEAR; year++) {
       const pool = []
       for (const artist of ordered) {
         if (pool.length >= POOL_LIMIT) break

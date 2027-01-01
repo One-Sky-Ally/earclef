@@ -66,10 +66,12 @@ Only this phase ever writes blurbs, so whatever it leaves stays missing.
    Sanity-check era matching with the node snippet pattern from the
    handoff (overlap boundaries, full-range sweeps). No code changes
    needed — the route serves the committed file.
-4. YEAR-ROLL PASS: the four 2020–2026 "through the present" combos
+4. YEAR-ROLL PASS: the four 2020-on "through the present" combos
    (US, GB, DE, ES) — check the Wikipedia number-one list tables for
    new #1 records/milestones since the last refresh; extend `to:` at
    year boundaries. Table-greps only, no invention. Most weeks: no-op.
+   At a year boundary also raise YEAR_MAX in lib/explore/counts.ts (the
+   year slider's last year; counts.test.ts fails while a card runs past it).
 
 ## Phase C — story cards for new artists (optional, own session if big)
 

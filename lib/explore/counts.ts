@@ -7,7 +7,7 @@ export interface CountryYearCounts {
 export type DataSource = 'live' | 'simulated'
 
 export const YEAR_MIN = 1900
-export const YEAR_MAX = 2026
+export const YEAR_MAX = 2027
 export const DEFAULT_YEAR = 1969
 
 /**
@@ -148,4 +148,19 @@ export function maxForRange(
     if (value > max) max = value
   }
   return max
+}
+
+/**
+ * "3,774 releases" for a place in one year. A year nobody has counted
+ * yet (the newest one, until the dataset is rebuilt) is zero everywhere:
+ * say that, rather than claim the place released nothing.
+ */
+export function releaseCountLabel(
+  counts: CountryYearCounts,
+  code: string | null | undefined,
+  year: number,
+): string {
+  const count = code ? countInRange(counts[code], year, year) : 0
+  if (count === 0 && maxForRange(counts, year, year) === 0) return 'not counted yet'
+  return `${count.toLocaleString()} releases`
 }

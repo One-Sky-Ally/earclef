@@ -7,6 +7,7 @@ import {
   heatColor,
   heatValue,
   maxForRange,
+  releaseCountLabel,
   type CountryYearCounts,
 } from '@/lib/explore/counts'
 import { featureCode, isoOf, type CountryFeature } from '@/lib/explore/geo'
@@ -383,7 +384,7 @@ export function FlatMap({
         >
           <span className={styles.tooltipName}>{hovered.name}</span>
           <span className={styles.tooltipCount}>
-            {countFor(hovered).toLocaleString()} releases · {year}
+            {counts ? releaseCountLabel(counts, hovered.countsCode, year) : '…'} · {year}
           </span>
         </div>
       )}
